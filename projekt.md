@@ -149,7 +149,7 @@ tests/smoke_test.js           Node VM DOM regression & smoke test suite
   - Added all 13 missing `grafik()` SVG templates (121/121 topics covered), all 22 `symb()` icons, dynamic subject colors and zero-card guard in `renderHeute()`.
   - Added umlaut-normalized search, custom-card search + "Üben" action, shared `verbuchen(k, ok)` in *Probe-Arbeit*, strict JSON import validation + `bild` sanitization, `localStorage` quota error surfacing, and global card-ID collision checks in `tools/build.py`.
   - Fixed content typos across `tools/*.py`, added `.gitignore` and `.github/workflows/ci.yml`, expanded `tests/smoke_test.js`, and translated repository documentation to English.
-- **2026-12-10 (8)** — **UI/UX improvements & Windows `.exe` release pipeline:**
+- **2026-12-10 (8)** — **UI/UX improvements & web-only cleanup:**
   - Added desktop keyboard shortcuts (`Enter` Phase 1→2, `1`–`3` for MC & self-rating, `Ctrl/Cmd+Enter` in free-text mode), auto-focus on `#antwortfeld`, session progress bar, and keyboard-accessible topic tiles (`tabindex="0"`).
-  - Placed core sections above the 22-subject list in the sidebar with live due/gap badges, added a `"🎯 Lücken üben"` quick-start button on `Heute`, turned the 22-subject learning path into an even responsive grid, added subject color accents on topic tiles, and added `@media print` + `"Drucken / PDF"` on topic sheets.
-  - Added `tools/launcher.py`, `tools/lernpfad.ico`, and `.github/workflows/release.yml` to build a standalone `Lernpfad.exe` on `windows-latest` and attach `Lernpfad.exe` + `index.html` to GitHub Releases.
+  - Placed core sections above the 22-subject list in the sidebar with live due/gap badges, added a `"🎯 Lücken üben"` quick-start button on `Heute`, arranged the 22-subject learning path in an even responsive grid, added subject color accents on topic tiles, and added `@media print` + `"Drucken / PDF"` on topic sheets.
+  - Removed temporary Windows `.exe` launcher/release files and reverted to pure standalone web app (`index.html`).
