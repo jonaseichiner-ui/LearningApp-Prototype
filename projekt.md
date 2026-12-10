@@ -88,7 +88,7 @@ Because no private OneNote material was shared, the curriculum is built from pub
 | Chemie | 9 | 43 | `tools/karten.py`, `stoff2.py`, `stoff4.py` |
 | 15 additional subjects (Englisch → Sport) | 58 | 93 | `tools/stoff3.py` |
 
-**Total: 22 subjects · 121 topics · 376 questions.** Topic overview: `docs/stoff-uebersicht.md`. Machine-readable database: `data/karten.json`. Readable subject modules: `stoff/*.md`.
+**Total: 22 subjects · 138 topics · 419 questions (WPFG I Grade 8 full-year coverage via `tools/stoff5.py`).** Topic overview: `docs/stoff-uebersicht.md`. Machine-readable database: `data/karten.json`. Readable subject modules: `stoff/*.md`.
 
 ---
 
@@ -125,10 +125,10 @@ tests/smoke_test.js           Node VM DOM regression & smoke test suite
 
 ---
 
-## 8. STATUS (2026-12-10, Version 3)
+## 8. STATUS (2026-12-10, Version 4)
 
 - **Fully built, hardened, and tested** (`python3 tools/build.py` + `node tests/smoke_test.js` passing, CI workflow in `.github/workflows/ci.yml`).
-- **Curriculum:** All 22 Bavarian Realschule Grade 8 subjects · 121 topics · 376 questions.
+- **Curriculum:** All 22 Bavarian Realschule Grade 8 subjects · 138 topics · 419 questions, with full-year WPFG I chapters (`BEREICHE_MAP` in `tools/stoff5.py`), 3-level navigation (`Fach -> Themenbereich -> Unterthemen & Modi`), Arena.ai Research Dark-Mode default (+ Light toggle), and interactive offline Mini-Erklärvideos.
 - **Open:** Teacher-specific phrasing and formulas from the student's notebook/OneNote (must be supplied by the learner); upcoming exam dates noted in earlier sessions (Physics 11.12., German 14.12., Chemistry 18.12.).
 - **Next step:** Use daily (2 × 25 min), refine cards from class notebooks after exams.
 
@@ -153,3 +153,6 @@ tests/smoke_test.js           Node VM DOM regression & smoke test suite
   - Added desktop keyboard shortcuts (`Enter` Phase 1→2, `1`–`3` for MC & self-rating, `Ctrl/Cmd+Enter` in free-text mode), auto-focus on `#antwortfeld`, session progress bar, and keyboard-accessible topic tiles (`tabindex="0"`).
   - Placed core sections above the 22-subject list in the sidebar with live due/gap badges, added a `"🎯 Lücken üben"` quick-start button on `Heute`, arranged the 22-subject learning path in an even responsive grid, added subject color accents on topic tiles, and added `@media print` + `"Drucken / PDF"` on topic sheets.
   - Removed temporary Windows `.exe` launcher/release files and reverted to pure standalone web app (`index.html`).
+- **2026-12-10 (9)** — **Version 4: WPFG I Grade 8 completion, 3-level hierarchy, Arena.ai Dark Mode & Mini-Erklärvideos:**
+  - Added `tools/stoff5.py` with LehrplanPLUS Grade 8 WPFG I expansion (+17 topics, +43 cards across Physics I, Math I, English, IT, Chemistry I, German, Geography) and full-year `BEREICHE_MAP` chapters → **138 topics, 419 questions across 22 subjects**.
+  - Added 3-level navigation (`Fach -> Themenbereich -> Unterthemen & Modi`), WPFG I sidebar filter (`Alle 22` toggleable), Arena.ai Research Dark-Mode default (+ Light toggle), structured reading texts with highlighted formulas, upgraded bespoke SVGs for all 57 diagram keys, and interactive 4-step offline Mini-Erklärvideo players.

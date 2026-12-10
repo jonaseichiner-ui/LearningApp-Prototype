@@ -10,8 +10,55 @@
    "id": "physik",
    "name": "Physik",
    "farbe": "#3b6ea5",
-   "thema": "Thermodynamik I (Kapitel seit Schuljahresbeginn)",
+   "wpfg1": true,
+   "thema": "Klasse 8 (WPFG I): Thermodynamik, Mechanik & Energie, Elektrizitätslehre, Wahlbereich",
    "hinweis": "Pruefungsrelevant laut Ansage der Lehrkraft: Temperatur, innere Energie, Temperaturmessung/-geraete, Waermestroemung, -leitung, -strahlung. Aufgabenarten: Merksaetze, Definitionen, Teilchenmodell-Erklaerungen, Versuche, Beobachtungen, Versuchsskizzen.",
+   "bereiche": [
+    {
+     "id": "ph-thermo",
+     "titel": "Thermodynamik (Wärmelehre)",
+     "beschreibung": "Teilchenmodell, innere Energie, Temperaturmessung, Ausdehnung & Anomalie des Wassers, Wärmetransport und Schülerversuche.",
+     "topics": [
+      "ph-teilchen",
+      "ph-energie",
+      "ph-messen",
+      "ph-anomalie",
+      "ph-leitung",
+      "ph-stroemung",
+      "ph-strahlung",
+      "ph-versuche"
+     ]
+    },
+    {
+     "id": "ph-mech",
+     "titel": "Mechanik & Energie",
+     "beschreibung": "Kraftwandler (Hebel, Flaschenzug, schiefe Ebene), Arbeit, Leistung, Energieformen, Energieerhaltung & Wirkungsgrad.",
+     "topics": [
+      "ph-mechanik",
+      "ph-kraftwandler",
+      "ph-leistung"
+     ]
+    },
+    {
+     "id": "ph-el",
+     "titel": "Elektrizitätslehre",
+     "beschreibung": "Elektrostatik, elektrisches Feld & Influenz, gerichteter Stromfluss, Stromstärke I und elektrische Sicherheit.",
+     "topics": [
+      "ph-elektrizitaet",
+      "ph-elektrostatik",
+      "ph-stromkreis"
+     ]
+    },
+    {
+     "id": "ph-wahl",
+     "titel": "Wahlbereich: Astronomie & Akustik",
+     "beschreibung": "Weltbilder, Sonnensystem und Milchstraße oder Schallausbreitung, Frequenz, Amplitude & Gehörschutz.",
+     "topics": [
+      "ph-astronomie",
+      "ph-akustik"
+     ]
+    }
+   ],
    "themen": [
     {
      "id": "ph-teilchen",
@@ -121,6 +168,56 @@
      "beispiel": "Je schneller die Schwingung, desto höher der Ton; je größer der Ausschlag, desto lauter.",
      "grafik": "leitung",
      "dauer": 8,
+     "niveau": 2
+    },
+    {
+     "id": "ph-anomalie",
+     "titel": "Ausdehnung & Anomalie des Wassers",
+     "lernziel": "Längen-/Volumenänderung von Körpern und die Besonderheit von Wasser bei 4 °C erklären.",
+     "text": "Fast alle festen, flüssigen und gasförmigen Stoffe dehnen sich beim Erwärmen aus, weil die Teilchen heftiger schwingen und mehr Platz brauchen.\nBeim Abkühlen ziehen sie sich wieder zusammen – Gase deutlich stärker als Flüssigkeiten und Feststoffe.\nWasser ist eine wichtige Ausnahme (Anomalie): Es hat bei +4 °C seine größte Dichte. Kühlt es weiter von 4 °C auf 0 °C ab, dehnt es sich wieder aus!\nDarum schwimmt Eis oben auf dem See, und am Grund bleibt flüssiges 4-°C-Wasser für Fische übrig.",
+     "beispiel": "Eine im Gefrierfach vergessene volle Glasflasche platzt, weil sich Wasser beim Gefrieren zu Eis um ca. 9 % ausdehnt.",
+     "grafik": "anomalie",
+     "dauer": 9,
+     "niveau": 2
+    },
+    {
+     "id": "ph-kraftwandler",
+     "titel": "Kraftwandler: Hebel, Flaschenzug & schiefe Ebene",
+     "lernziel": "Wirkungsweise von Kraftwandlern beschreiben und die Goldene Regel der Mechanik anwenden.",
+     "text": "Kraftwandler wie Hebel, schiefe Ebene oder Flaschenzug verändern Betrag oder Richtung einer Kraft – sie sparen aber niemals Arbeit!\nGoldene Regel der Mechanik: Was man an Kraft spart, muss man an Weg zusetzen (W = F · s).\nBeim zweiseitigen Hebel gilt im Gleichgewicht das Hebelgesetz: Kraft · Kraftarm = Last · Lastarm (F₁ · l₁ = F₂ · l₂).\nBeim Flaschenzug teilt sich die Gewichtskraft auf n tragende Seilstücke: Zugkraft F = F_G / n, dafür ist der Zugweg n-mal so lang.",
+     "beispiel": "Um eine 400 N schwere Kiste mit einem 4-Seil-Flaschenzug 1 m hochzuheben, braucht man ideal nur 100 N Zugkraft – zieht aber 4 m Seil durch.",
+     "grafik": "kraftwandler",
+     "dauer": 10,
+     "niveau": 2
+    },
+    {
+     "id": "ph-leistung",
+     "titel": "Arbeit, Leistung & Wirkungsgrad",
+     "lernziel": "Die physikalischen Größen Arbeit W, Leistung P und Wirkungsgrad η sauber unterscheiden und berechnen.",
+     "text": "Mechanische Arbeit W wird verrichtet, wenn eine Kraft F längs eines Weges s wirkt: W = F · s (Einheit: 1 J = 1 N·m).\nLeistung P gibt an, wie schnell Arbeit verrichtet bzw. Energie übertragen wird: P = W / t (Einheit: 1 Watt = 1 J/s).\nEnergie ist eine Speichergröße, Arbeit eine Übertragungsgröße. Energie geht nie verloren, wird aber oft teilweise in unerwünschte innere Energie (Reibung) entwertet.\nDer Wirkungsgrad η = E_nutz / E_zu (zwischen 0 und 1 bzw. 0 %–100 %) beschreibt die Effizienz einer Maschine.",
+     "beispiel": "Hebt ein Kran 500 N in 5 s um 4 m, leistet er W = 2000 J und P = 2000 J / 5 s = 400 W.",
+     "grafik": "messung",
+     "dauer": 10,
+     "niveau": 2
+    },
+    {
+     "id": "ph-elektrostatik",
+     "titel": "Elektrostatik, elektrisches Feld & Influenz",
+     "lernziel": "Ladungstrennung, elektrisches Feld und Ladungsverschiebung (Influenz) mit dem Kern-Hülle-Modell erklären.",
+     "text": "Atome bestehen aus einem positiv geladenen Kern und negativ geladenen Elektronen in der Hülle. Reiben bewegt äußere Elektronen – nicht die Atomkerne!\nGleichnamige Ladungen stoßen sich ab, ungleichnamige ziehen sich an. Jede Ladung ist ein Vielfaches der Elementarladung e.\nUm einen geladenen Körper existiert ein elektrisches Feld, das Kräfte auf andere Ladungen ausübt.\nNähert man einen geladenen Stab einem ungeladenen Leiter, werden dort Elektronen verschoben (Influenz) – ohne direkte Berührung.",
+     "beispiel": "Ein geriebener Kunststoffstab zieht Papierschnipsel an, weil er in den Schnipseln Ladungen durch Influenz verschiebt.",
+     "grafik": "elektrostatik",
+     "dauer": 9,
+     "niveau": 2
+    },
+    {
+     "id": "ph-stromkreis",
+     "titel": "Elektrischer Stromkreis, Stromstärke & Sicherheit",
+     "lernziel": "Elektrischen Strom als gerichtete Teilchenbewegung beschreiben, Stromstärke I messen und Schutzmaßnahmen nennen.",
+     "text": "Elektrischer Strom ist die gerichtete Bewegung freier Ladungsträger: in Metallen freie Elektronen, in Flüssigkeiten und Gasen Ionen.\nDie elektrische Stromstärke I gibt an, wie viel Ladung Q pro Zeit t durch den Leiterquerschnitt fließt: I = Q / t (Einheit: Ampere, A).\nEin Stromstärkemessgerät (Amperemeter) wird stets in Reihe zum Verbraucher geschaltet.\nAb wenigen zehn Milliampere (ca. 30–50 mA) durch den Körper droht Lebensgefahr; FI-Schutzschalter und Sicherungen schalten bei Fehlern blitzschnell ab.",
+     "beispiel": "Fließen 6 C Ladung in 2 s durch ein Kabel, beträgt die Stromstärke I = 6 C / 2 s = 3 A.",
+     "grafik": "stromkreis",
+     "dauer": 9,
      "niveau": 2
     }
    ],
@@ -710,6 +807,116 @@
      "erklaerung": "Anwendungen: Ultraschallbildgebung, Sonar, Doppler-Effekt.",
      "topic": "ph-akustik",
      "unterthema": "Vertiefung"
+    },
+    {
+     "id": "w8_ph01",
+     "typ": "warum",
+     "thema": "Ausdehnung & Anomalie des Wassers",
+     "unterthema": "Anomalie des Wassers",
+     "frage": "Warum schwimmt Eis auf flüssigem Wasser und wieso gefriert ein tiefer See meist nicht bis zum Grund?",
+     "antwort": "Weil Wasser bei +4 °C seine größte Dichte hat; beim weiteren Abkühlen bis 0 °C dehnt es sich aus, sodass Eis geringere Dichte besitzt und oben schwimmt, während unten 4 °C warmes Wasser bleibt.",
+     "erklaerung": "Diese Anomalie des Wassers schützt Fische im Winter vor dem Erfrieren.",
+     "topic": "ph-anomalie"
+    },
+    {
+     "id": "w8_ph02",
+     "typ": "fehler",
+     "thema": "Ausdehnung & Anomalie des Wassers",
+     "unterthema": "Anomalie des Wassers",
+     "frage": "Typischer Fehler: Dehnen sich alle Flüssigkeiten beim Abkühlen immer weiter zusammen?",
+     "antwort": "Nein – Wasser zieht sich nur bis +4 °C zusammen und dehnt sich zwischen +4 °C und 0 °C wieder aus (Anomalie des Wassers).",
+     "erklaerung": "Darum platzen volle Wasserflaschen im Gefrierfach.",
+     "topic": "ph-anomalie"
+    },
+    {
+     "id": "w8_ph03",
+     "typ": "merksatz",
+     "thema": "Kraftwandler: Hebel, Flaschenzug & schiefe Ebene",
+     "unterthema": "Kraftwandler",
+     "frage": "Wie lautet die Goldene Regel der Mechanik für Kraftwandler?",
+     "antwort": "Was man an Kraft spart, muss man an Weg zusetzen (die verrichtete Arbeit W = F · s bleibt im Idealfall gleich).",
+     "erklaerung": "Kein Hebel und kein Flaschenzug kann Arbeit einsparen.",
+     "topic": "ph-kraftwandler"
+    },
+    {
+     "id": "w8_ph04",
+     "typ": "rechnen",
+     "thema": "Kraftwandler: Hebel, Flaschenzug & schiefe Ebene",
+     "unterthema": "Flaschenzug",
+     "frage": "Eine Kiste mit Gewichtskraft 600 N soll mit einem 3-Seil-Flaschenzug um 2 m gehoben werden. Wie groß sind Zugkraft F und Zugweg s (ohne Reibung)?",
+     "antwort": "Zugkraft F = 600 N / 3 = 200 N; Zugweg s = 3 · 2 m = 6 m.",
+     "erklaerung": "W = F · s = 200 N · 6 m = 1200 J, genau wie 600 N · 2 m.",
+     "topic": "ph-kraftwandler"
+    },
+    {
+     "id": "w8_ph05",
+     "typ": "rechnen",
+     "thema": "Kraftwandler: Hebel, Flaschenzug & schiefe Ebene",
+     "unterthema": "Hebelgesetz",
+     "frage": "Ein zweiseitiger Hebel hat links Kraftarm l₁ = 0,6 m und rechts Lastarm l₂ = 0,2 m mit Last F₂ = 300 N. Welche Kraft F₁ hält ihn im Gleichgewicht?",
+     "antwort": "F₁ = (F₂ · l₂) / l₁ = (300 N · 0,2 m) / 0,6 m = 100 N.",
+     "erklaerung": "Dreimal längerer Kraftarm bedeutet nur ein Drittel der Kraft.",
+     "topic": "ph-kraftwandler"
+    },
+    {
+     "id": "w8_ph06",
+     "typ": "definition",
+     "thema": "Arbeit, Leistung & Wirkungsgrad",
+     "unterthema": "Arbeit & Leistung",
+     "frage": "Wie grenzt man Arbeit W und Leistung P voneinander ab, und wie lauten ihre Formeln?",
+     "antwort": "Arbeit W = F · s (Einheit Joule, J) beschreibt die übertragene Energie; Leistung P = W / t (Einheit Watt, W) beschreibt, wie schnell diese Arbeit verrichtet wird.",
+     "erklaerung": "Große Leistung bedeutet viel Energieumsatz in kurzer Zeit.",
+     "topic": "ph-leistung"
+    },
+    {
+     "id": "w8_ph07",
+     "typ": "rechnen",
+     "thema": "Arbeit, Leistung & Wirkungsgrad",
+     "unterthema": "Wirkungsgrad",
+     "frage": "Ein Motor erhält 500 J elektrische Energie und gibt 350 J nutzbare Hubarbeit ab. Wie groß ist sein Wirkungsgrad η?",
+     "antwort": "η = E_nutz / E_zu = 350 J / 500 J = 0,70 = 70 %.",
+     "erklaerung": "Die restlichen 150 J gehen z. B. durch Reibung als Wärme an die Umgebung.",
+     "topic": "ph-leistung"
+    },
+    {
+     "id": "w8_ph08",
+     "typ": "warum",
+     "thema": "Elektrostatik, elektrisches Feld & Influenz",
+     "unterthema": "Elektrostatik",
+     "frage": "Was passiert auf Teilchenebene, wenn ein Kunststoffstab durch Reiben negativ aufgeladen wird?",
+     "antwort": "Reibung überträgt Elektronen aus der Atomhülle auf den Stab; der Stab hat dann Elektronenüberschuss, während der Reibungspartner Elektronenmangel (positive Ladung) behält.",
+     "erklaerung": "Positive Atomkerne bleiben im Festkörper an ihrem Platz.",
+     "topic": "ph-elektrostatik"
+    },
+    {
+     "id": "w8_ph09",
+     "typ": "definition",
+     "thema": "Elektrostatik, elektrisches Feld & Influenz",
+     "unterthema": "Influenz",
+     "frage": "Was versteht man unter elektrischer Influenz?",
+     "antwort": "Die Verschiebung freier Ladungen innerhalb eines Leiters durch ein äußeres elektrisches Feld, ohne dass ein direkter Kontakt stattfindet.",
+     "erklaerung": "Dadurch werden z. B. leichte Papierschnipsel von einem geladenen Kamm angezogen.",
+     "topic": "ph-elektrostatik"
+    },
+    {
+     "id": "w8_ph10",
+     "typ": "rechnen",
+     "thema": "Elektrischer Stromkreis, Stromstärke & Sicherheit",
+     "unterthema": "Stromstärke",
+     "frage": "Durch einen Draht fließt in 4 Sekunden eine Ladung von 12 C. Wie groß ist die elektrische Stromstärke I?",
+     "antwort": "I = Q / t = 12 C / 4 s = 3 A.",
+     "erklaerung": "1 Ampere entspricht 1 Coulomb Ladung pro Sekunde.",
+     "topic": "ph-stromkreis"
+    },
+    {
+     "id": "w8_ph11",
+     "typ": "fehler",
+     "thema": "Elektrischer Stromkreis, Stromstärke & Sicherheit",
+     "unterthema": "Stromstärkemessung",
+     "frage": "Wie muss ein Stromstärkemessgerät (Amperemeter) in den Stromkreis geschaltet werden, und warum darf es nie parallel zur Quelle angeschlossen werden?",
+     "antwort": "Es wird in Reihe zum Verbraucher geschaltet; parallel zur Quelle würde wegen des sehr kleinen Innenwiderstands ein gefährlicher Kurzschluss entstehen.",
+     "erklaerung": "Stromstärke fließt DURCH das Amperemeter – daher Reihenschaltung.",
+     "topic": "ph-stromkreis"
     }
    ]
   },
@@ -717,8 +924,51 @@
    "id": "mathematik",
    "name": "Mathematik",
    "farbe": "#2f7d6f",
+   "wpfg1": true,
    "thema": "Klasse 8: Vierecke bis Daten und Zufall",
    "hinweis": "Rechenweg immer selbst aufschreiben. Lernbereiche 1-7 laut LehrplanPLUS.",
+   "bereiche": [
+    {
+     "id": "ma-geo",
+     "titel": "Geometrie: Vierecke, Drehung & Raum",
+     "beschreibung": "Eigenschaften spezieller Vierecke, Drehung & Punktspiegelung (Mathe I), Raumgeometrie, Axialschnitte & Schrägbilder.",
+     "topics": [
+      "ma-vierecke",
+      "ma-drehung",
+      "ma-raum",
+      "ma-dreiecke",
+      "ma-konstruktion"
+     ]
+    },
+    {
+     "id": "ma-alg",
+     "titel": "Terme, Gleichungen & Bruchterme",
+     "beschreibung": "Binomische Formeln, quadratische Extremwerte (Mathe I), lineare Gleichungen/Ungleichungen & Bruchterme mit Definitionsmenge.",
+     "topics": [
+      "ma-terme",
+      "ma-extremwerte",
+      "ma-gleichungen",
+      "ma-brueche"
+     ]
+    },
+    {
+     "id": "ma-fkt",
+     "titel": "Lineare Funktionen & Determinanten",
+     "beschreibung": "y = mx + t, Steigungsdreiecke, parallele/orthogonale Geraden & Flächenberechnung mit Determinanten (Mathe I).",
+     "topics": [
+      "ma-funktionen",
+      "ma-determinante"
+     ]
+    },
+    {
+     "id": "ma-stoch",
+     "titel": "Daten & Zufall",
+     "beschreibung": "Ergebnis, Ereignis, Baumdiagramme, Vierfeldertafeln und relative Häufigkeiten.",
+     "topics": [
+      "ma-zufall"
+     ]
+    }
+   ],
    "themen": [
     {
      "id": "ma-vierecke",
@@ -817,6 +1067,26 @@
      "text": "Ein allgemeines Viereck ist durch fünf Bestimmungsstücke eindeutig konstruierbar. Vorgehen: Planfigur skizzieren, ein Teildreieck mit einem Kongruenzsatz konstruieren, dann die fehlenden Stücke antragen.\nSchrägbild: Schrägbildachse zeichnen, in der Zeichenebene senkrecht dazu verlaufende Strecken verkürzt (Verzerrungsmaßstab q, z. B. 0,5) und unter einem Verzerrungswinkel (z. B. 45°) eintragen.\nImmer zuerst Planfigur, dann Reihenfolge der Schritte notieren.",
      "beispiel": "Rechteck als Grundfläche einer Pyramide: zuerst AB, dann AD/BC verzerrt, dann Spitze S über dem Diagonalenschnittpunkt M.",
      "grafik": "koerper",
+     "dauer": 10,
+     "niveau": 3
+    },
+    {
+     "id": "ma-extremwerte",
+     "titel": "Quadratische Terme & Extremwerte (Mathe I)",
+     "lernziel": "Extremwerte quadratischer Terme der Form ax² + bx + c durch quadratische Ergänzung bestimmen.",
+     "text": "Ein quadratischer Term T(x) = a·(x − x_S)² + y_S heißt Scheitelform – an ihr liest man den Extremwert direkt ab.\nIst a > 0, besitzt der Term ein Minimum T_min = y_S für x = x_S (Parabel nach oben offen).\nIst a < 0, besitzt der Term ein Maximum T_max = y_S für x = x_S (Parabel nach unten offen).\nLiegt T(x) = ax² + bx + c vor, klammert man zuerst a aus den x-Gliedern aus und ergänzt quadratisch mit +(p/2)² − (p/2)².",
+     "beispiel": "T(x) = 2(x − 3)² + 5 hat für x = 3 das Minimum T_min = 5, weil 2(x − 3)² ≥ 0 ist.",
+     "grafik": "koordinaten",
+     "dauer": 10,
+     "niveau": 3
+    },
+    {
+     "id": "ma-determinante",
+     "titel": "Geraden & Flächeninhalt mit Determinanten (Mathe I)",
+     "lernziel": "Parallele/orthogonale Geraden aufstellen und Dreiecks-/Vierecksflächen im Koordinatensystem berechnen.",
+     "text": "Zwei Geraden g₁ und g₂ sind genau dann parallel, wenn ihre Steigungen gleich sind (m₁ = m₂).\nSie stehen senkrecht aufeinander (orthogonal), wenn das Produkt ihrer Steigungen −1 ergibt: m₁ · m₂ = −1.\nDen Flächeninhalt eines Dreiecks ABC berechnet man im Koordinatensystem aus zwei aufspannenden Vektoren u = AB und v = AC per Determinante:\nA = ½ · |det(u, v)| = ½ · |u_x · v_y − u_y · v_x| (Vektoren gegen den Uhrzeigersinn ordnen!).",
+     "beispiel": "Für u = (4|1) und v = (2|5) gilt A = ½ · |4·5 − 1·2| = ½ · 18 = 9 FE.",
+     "grafik": "koordinaten",
      "dauer": 10,
      "niveau": 3
     }
@@ -1247,6 +1517,56 @@
      "erklaerung": "Saubere Hilfslinien dünn, Ergebnislinien kräftig zeichnen.",
      "topic": "ma-konstruktion",
      "unterthema": "Vertiefung"
+    },
+    {
+     "id": "w8_ma01",
+     "typ": "rechnen",
+     "thema": "Quadratische Terme & Extremwerte (Mathe I)",
+     "unterthema": "Quadratische Terme",
+     "frage": "Bestimme Extremwertart, Extremwert und zugehöriges x für T(x) = −3(x + 2)² + 7.",
+     "antwort": "Maximum T_max = 7 für x = −2.",
+     "erklaerung": "Da der Faktor a = −3 < 0 ist, öffnet die Parabel nach unten → Maximum bei x = −2.",
+     "topic": "ma-extremwerte"
+    },
+    {
+     "id": "w8_ma02",
+     "typ": "rechnen",
+     "thema": "Quadratische Terme & Extremwerte (Mathe I)",
+     "unterthema": "Quadratische Ergänzung",
+     "frage": "Bringe T(x) = 2x² − 12x + 23 durch quadratische Ergänzung in Scheitelform und lies das Minimum ab.",
+     "antwort": "T(x) = 2(x² − 6x) + 23 = 2[(x − 3)² − 9] + 23 = 2(x − 3)² + 5 → T_min = 5 für x = 3.",
+     "erklaerung": "Erst den Vorfaktor 2 aus den x-Gliedern ausklammern, dann mit (6/2)² = 9 ergänzen.",
+     "topic": "ma-extremwerte"
+    },
+    {
+     "id": "w8_ma03",
+     "typ": "fehler",
+     "thema": "Quadratische Terme & Extremwerte (Mathe I)",
+     "unterthema": "Scheitelform",
+     "frage": "Worauf muss man achten, wenn man aus T(x) = 4(x − 1)² − 9 das Minimum abliest?",
+     "antwort": "Das Minimum liegt bei x = +1 (Vorzeichen in der Klammer umkehren!), und der Minimalwert ist −9.",
+     "erklaerung": "Für x = 1 wird die Klammer (x − 1)² gleich 0.",
+     "topic": "ma-extremwerte"
+    },
+    {
+     "id": "w8_ma04",
+     "typ": "rechnen",
+     "thema": "Geraden & Flächeninhalt mit Determinanten (Mathe I)",
+     "unterthema": "Orthogonale Geraden",
+     "frage": "Eine Gerade g hat die Steigung m₁ = 2. Welche Steigung m₂ hat jede zu g senkrechte (orthogonale) Gerade?",
+     "antwort": "m₂ = −0,5 (bzw. −1/2), weil m₁ · m₂ = −1 gelten muss.",
+     "erklaerung": "Negativer Kehrwert: Vorzeichen umdrehen und Zähler/Nenner tauschen.",
+     "topic": "ma-determinante"
+    },
+    {
+     "id": "w8_ma05",
+     "typ": "rechnen",
+     "thema": "Geraden & Flächeninhalt mit Determinanten (Mathe I)",
+     "unterthema": "Determinante",
+     "frage": "Berechne den Flächeninhalt des Dreiecks mit den aufspannenden Vektoren u = (5|1) und v = (2|4).",
+     "antwort": "A = ½ · |5 · 4 − 1 · 2| = ½ · |20 − 2| = 9 FE.",
+     "erklaerung": "Mit der zweireihigen Determinante |u_x · v_y − u_y · v_x| spart man aufwendige Höhenberechnungen.",
+     "topic": "ma-determinante"
     }
    ]
   },
@@ -1254,8 +1574,41 @@
    "id": "deutsch",
    "name": "Deutsch",
    "farbe": "#8a5a8f",
+   "wpfg1": true,
    "thema": "Klasse 8: Sprechen, Texte, Schreiben, Sprache",
    "hinweis": "Selbst schreiben statt Mustertexte lesen: 3 Saetze, eine Analyse, eine Einleitung.",
+   "bereiche": [
+    {
+     "id": "de-lesen-lit",
+     "titel": "Lesen, Literatur & Medien",
+     "beschreibung": "Lesestrategien, pragmatische Texte & Medienkritik sowie Epochen (Aufklärung/Klassik) und Zitiertechnik.",
+     "topics": [
+      "de-lesen",
+      "de-pragmatisch",
+      "de-epochen"
+     ]
+    },
+    {
+     "id": "de-schreiben-sprechen",
+     "titel": "Schreiben, Argumentieren & Präsentieren",
+     "beschreibung": "Inhaltsangabe, Stellungnahme, Argumentationsaufbau, sprachliche Mittel, Debatte, Vortrag & szenisches Spiel.",
+     "topics": [
+      "de-schreiben",
+      "de-sprache",
+      "de-sprechen",
+      "de-szenisch"
+     ]
+    },
+    {
+     "id": "de-sprache-rs",
+     "titel": "Grammatik, Konjunktiv & Rechtschreibung",
+     "beschreibung": "Konjunktiv I/II, Satzbau, Infinitiv-/Partizipgruppen, Kommasetzung, Fremdwörter und Textüberarbeitung.",
+     "topics": [
+      "de-grammatik",
+      "de-ueberarbeiten"
+     ]
+    }
+   ],
    "themen": [
     {
      "id": "de-lesen",
@@ -1335,6 +1688,16 @@
      "beispiel": "‚Der Bericht behauptet …' (objektiv) vs. ‚Leider behauptet der Bericht …' (subjektiv).",
      "grafik": "korrektur",
      "dauer": 9,
+     "niveau": 2
+    },
+    {
+     "id": "de-epochen",
+     "titel": "Aufklärung, Klassik & Zitieren in Textuntersuchungen",
+     "lernziel": "Ideale der Aufklärung (Lessing) und Klassik (Goethe) einordnen und Textbelege sauber zitieren.",
+     "text": "Die Epoche der Aufklärung (18. Jh.) betont Vernunft, Toleranz und Eigenverantwortung („Habe Mut, dich deines eigenen Verstandes zu bedienen“ – Kant).\nIm Sturm und Drang sowie der Weimarer Klassik (z. B. Goethe) stehen das Spannungsfeld von Gefühl vs. Vernunft und Humanität im Mittelpunkt.\nBei Textanalysen und Stellungnahmen werden Behauptungen immer mit wörtlichen oder sinngemäßen Belegen gestützt.\nWörtliche Zitate stehen in Anführungszeichen und erhalten die genaue Zeilen-/Seitenangabe in Klammern (z. B. Z. 12–14).",
+     "beispiel": "In Lessings Ringparabel (Nathan der Weise) steht religiöse Toleranz statt Ausgrenzung im Zentrum.",
+     "grafik": "text",
+     "dauer": 8,
      "niveau": 2
     }
    ],
@@ -1671,6 +2034,26 @@
      "erklaerung": "Zitat = wörtlich mit Anführungszeichen und Quellenangabe.",
      "topic": "de-grammatik",
      "unterthema": "Vertiefung"
+    },
+    {
+     "id": "w8_de01",
+     "typ": "merksatz",
+     "thema": "Aufklärung, Klassik & Zitieren in Textuntersuchungen",
+     "unterthema": "Aufklärung",
+     "frage": "Welche Grundideen prägen die Epoche der Aufklärung im 18. Jahrhundert?",
+     "antwort": "Vertrauen auf den eigenen Verstand, religiöse und menschliche Toleranz sowie eigenverantwortliches Handeln.",
+     "erklaerung": "Leitsatz nach Kant: „Habe Mut, dich deines eigenen Verstandes zu bedienen!“",
+     "topic": "de-epochen"
+    },
+    {
+     "id": "w8_de02",
+     "typ": "anwendung",
+     "thema": "Aufklärung, Klassik & Zitieren in Textuntersuchungen",
+     "unterthema": "Zitiertechnik",
+     "frage": "Wie belegt man eine Textaussage in einer Textuntersuchung formal richtig?",
+     "antwort": "Behauptung formulieren, genaues wörtliches Zitat in Anführungszeichen (oder sinngemäßen Beleg mit „vgl.“) anfügen und Zeilen- oder Seitenzahl in Klammern angeben.",
+     "erklaerung": "Ohne Beleg bleibt jede Deutung nur eine unbewiesene Behauptung.",
+     "topic": "de-epochen"
     }
    ]
   },
@@ -1678,8 +2061,49 @@
    "id": "geschichte",
    "name": "Geschichte",
    "farbe": "#a5693f",
+   "wpfg1": true,
    "thema": "Klasse 8: Aufklaerung bis Kaiserreich",
    "hinweis": "Immer Ursache -> Ereignis -> kurzfristige Folge -> langfristige Folge -> Bewertung.",
+   "bereiche": [
+    {
+     "id": "gs-rev",
+     "titel": "Aufklärung & Revolutionen (1776–1789)",
+     "beschreibung": "Ideen der Aufklärung, Unabhängigkeit der USA 1776 und die Französische Revolution 1789.",
+     "topics": [
+      "ge-aufklaerung",
+      "ge-amerika",
+      "ge-frankreich"
+     ]
+    },
+    {
+     "id": "gs-nat",
+     "titel": "Napoleon, Restauration & 1848",
+     "beschreibung": "Napoleon und Bayern 1806, Wiener Kongress, Hambacher Fest 1832 und Märzrevolution 1848.",
+     "topics": [
+      "ge-napoleon",
+      "ge-restauration"
+     ]
+    },
+    {
+     "id": "gs-reich",
+     "titel": "Industrialisierung & Kaiserreich 1871",
+     "beschreibung": "Technischer Wandel, Soziale Frage und Gründung des Deutschen Kaiserreichs 1871.",
+     "topics": [
+      "ge-industrie",
+      "ge-kaiserreich"
+     ]
+    },
+    {
+     "id": "gs-meth",
+     "titel": "Methoden, Längsschnitt & Bilingual",
+     "beschreibung": "Quellen, Karikaturen, Zeitstrahl und Längsschnitt zu Kriegen & Freiheitskämpfen.",
+     "topics": [
+      "ge-methoden",
+      "ge-kriege",
+      "ge-bilingual"
+     ]
+    }
+   ],
    "themen": [
     {
      "id": "ge-aufklaerung",
@@ -2183,8 +2607,41 @@
    "id": "geographie",
    "name": "Geographie",
    "farbe": "#4a7f55",
+   "wpfg1": true,
    "thema": "Klasse 8: Amerika, China/Indien, Russland, Globalisierung",
    "hinweis": "Karte aus dem Kopf skizzieren, dann Lage -> Prozess -> Folge -> Vergleich.",
+   "bereiche": [
+    {
+     "id": "ge-am",
+     "titel": "Doppelkontinent Amerika",
+     "beschreibung": "Naturraum & Naturrisiken, Besiedlung & Stadtentwicklung, Landwirtschaft/Rohstoffe sowie USA vs. Brasilien & Grenzen.",
+     "topics": [
+      "eo-amerika",
+      "eo-staedte",
+      "eo-wirtschaft",
+      "ge-grenzen"
+     ]
+    },
+    {
+     "id": "ge-as",
+     "titel": "Asien: China, Indien & Russland",
+     "beschreibung": "Monsun & Naturräume, Weltwirtschaftsmächte China & Indien, Lebensbedingungen sowie Russland (Taiga, Tundra, Permafrost).",
+     "topics": [
+      "eo-asien",
+      "eo-russland"
+     ]
+    },
+    {
+     "id": "ge-gl",
+     "titel": "Globalisierung & Aktuelle Raumfragen",
+     "beschreibung": "Globale Lieferketten im Alltag, aktuelle geographische Fragestellungen und bilinguale Grundlagen.",
+     "topics": [
+      "eo-global",
+      "eo-aktuell",
+      "eo-bilingual"
+     ]
+    }
+   ],
    "themen": [
     {
      "id": "eo-amerika",
@@ -2264,6 +2721,16 @@
      "beispiel": "ecological footprint = ökologischer Fußabdruck; fair trade = fairer Handel.",
      "grafik": "sprache",
      "dauer": 7,
+     "niveau": 2
+    },
+    {
+     "id": "ge-grenzen",
+     "titel": "USA vs. Brasilien: Wirtschaft, Grenzen & Lebensweisen",
+     "lernziel": "Wirtschaftskraft sowie äußere und innere Grenzen in Nord- und Südamerika vergleichen.",
+     "text": "Die USA sind eine führende Hochtechnologie- und Dienstleistungsnation mit weltweitem kulturellem Einfluss; Brasilien ist das größte Schwellenland Südamerikas mit starken Rohstoff- und Agrarexporten.\nIn beiden Großräumen gibt es starke soziale Gegensätze zwischen Arm und Reich sowie räumliche Abgrenzungen.\nMan unterscheidet äußere politische Grenzen (z. B. USA–Mexiko mit Grenzsicherung und Migration) von inneren sozialen Grenzen wie Gated Communities neben Favelas in Metropolen wie São Paulo.",
+     "beispiel": "Gated Communities sind abgeschottete, bewachte Wohnanlagen reicher Bewohner inmitten sozial ungleicher Großstädte.",
+     "grafik": "globus",
+     "dauer": 8,
      "niveau": 2
     }
    ],
@@ -2621,6 +3088,26 @@
      "erklaerung": "Weitere: fair trade, eco-labels, globalisation, hurricanes and tornadoes.",
      "topic": "eo-bilingual",
      "unterthema": "Vertiefung"
+    },
+    {
+     "id": "w8_ge01",
+     "typ": "definition",
+     "thema": "USA vs. Brasilien: Wirtschaft, Grenzen & Lebensweisen",
+     "unterthema": "Grenzen in Amerika",
+     "frage": "Was unterscheidet äußere politische Grenzen von inneren sozialen Grenzen am Beispiel Amerikas?",
+     "antwort": "Äußere Grenzen trennen Staaten politisch (z. B. USA–Mexiko); innere Grenzen entstehen innerhalb von Städten zwischen Arm und Reich (z. B. Gated Communities neben Favelas).",
+     "erklaerung": "Beide Grenzformen zeigen wirtschaftliche und soziale Ungleichheiten im Raum.",
+     "topic": "ge-grenzen"
+    },
+    {
+     "id": "w8_ge02",
+     "typ": "warum",
+     "thema": "USA vs. Brasilien: Wirtschaft, Grenzen & Lebensweisen",
+     "unterthema": "USA vs. Brasilien",
+     "frage": "Warum zählt Brasilien trotz großer Städte und Industrie als Schwellenland statt als Industrieland wie die USA?",
+     "antwort": "Trotz starker Rohstoff- und Agrarexporte gibt es große regionale und soziale Gegensätze (Armut, informelle Siedlungen, geringeres Pro-Kopf-Einkommen).",
+     "erklaerung": "Die USA hingegen sind geprägt von Hochtechnologie, Dienstleistungen und hohem Wohlstandsniveau – bei dennoch spürbarer sozialer Spannbreite.",
+     "topic": "ge-grenzen"
     }
    ]
   },
@@ -2628,8 +3115,39 @@
    "id": "biologie",
    "name": "Biologie",
    "farbe": "#6b8e3f",
+   "wpfg1": true,
    "thema": "Klasse 8: Mikroorganismen, Immunsystem, Arbeitsweisen",
    "hinweis": "Schemata aus dem Kopf zeichnen: Bau -> Funktion -> Zusammenhang.",
+   "bereiche": [
+    {
+     "id": "bi-klein",
+     "titel": "Mikroorganismen & Viren",
+     "beschreibung": "Aufbau und Vermehrung von Bakterien, Pilzen/Hefen und Viren sowie Rolle in Biotechnologie & Stoffkreisläufen.",
+     "topics": [
+      "bi-mikro",
+      "bi-viren"
+     ]
+    },
+    {
+     "id": "bi-abw",
+     "titel": "Immunsystem, Impfen & Medizin",
+     "beschreibung": "Äußere Abwehr, Blut, spezifische Immunreaktion, aktive/passive Immunisierung, Allergien, Antibiotika & HIV.",
+     "topics": [
+      "bi-immun",
+      "bi-medizin"
+     ]
+    },
+    {
+     "id": "bi-ev",
+     "titel": "Mensch, Evolution & Erkenntnisgewinnung",
+     "beschreibung": "Entwicklung & Identität, Evolution & Vorläufigkeit biologischen Wissens sowie naturwissenschaftliches Arbeiten.",
+     "topics": [
+      "bi-entwicklung",
+      "bi-evolution",
+      "bi-arbeiten"
+     ]
+    }
+   ],
    "themen": [
     {
      "id": "bi-mikro",
@@ -3043,8 +3561,42 @@
    "id": "chemie",
    "name": "Chemie",
    "farbe": "#b0762f",
+   "wpfg1": true,
    "thema": "Klasse 8: Stoffe, Aufbau der Materie, chemische Reaktion",
    "hinweis": "Stoffebene und Teilchenebene immer getrennt aufschreiben.",
+   "bereiche": [
+    {
+     "id": "ch-praxis",
+     "titel": "Arbeitsweisen, Stoffe & Trennverfahren",
+     "beschreibung": "Gefahrstoffe, Laborsicherheit, Kenngrößen, Nachweise (Glimmspan, Knallgas, Kalkwasser) & Trennverfahren.",
+     "topics": [
+      "ch-labor",
+      "ch-stoffe",
+      "ch-trennen"
+     ]
+    },
+    {
+     "id": "ch-aufbau",
+     "titel": "Teilchen, Atombau & Bindungen",
+     "beschreibung": "Kern-Hülle-Modell, Periodensystem, Ionengitter, Moleküle, Metallgitter & chemische Formeln.",
+     "topics": [
+      "ch-atome",
+      "ch-atom",
+      "ch-bindung"
+     ]
+    },
+    {
+     "id": "ch-reakt",
+     "titel": "Chemische Reaktion, Katalyse & Stoffumsatz",
+     "beschreibung": "Energieumsatz, Katalyse, Verbrennung & Brandschutz sowie Stoffmenge (Mol), molare Masse und Alkane.",
+     "topics": [
+      "ch-reaktion",
+      "ch-katalyse",
+      "ch-verbrennung",
+      "ch-stoffumsatz"
+     ]
+    }
+   ],
    "themen": [
     {
      "id": "ch-labor",
@@ -3135,6 +3687,16 @@
      "grafik": "reaktion",
      "dauer": 12,
      "niveau": 3
+    },
+    {
+     "id": "ch-katalyse",
+     "titel": "Katalyse & chemische Fachsprache vertieft",
+     "lernziel": "Wirkungsweise von Katalysatoren erklären sowie Summenformeln und binäre Verbindungen benennen.",
+     "text": "Ein Katalysator beschleunigt eine chemische Reaktion, indem er einen neuen Reaktionsweg mit geringerer Aktivierungsenergie eröffnet.\nWichtig: Der Katalysator nimmt zwar an Zwischenschritten teil, liegt am Ende aber unverändert wieder vor (er wird nicht verbraucht!).\nFür Reaktionsgleichungen unterscheidet man konsequent zwischen Stoffebene (Wortgleichung) und Teilchenebene (Formelgleichung mit angepassten Koeffizienten).\nBinäre Verbindungen aus Metall + Nichtmetall erhalten die Endung „-id“ (z. B. Natriumchlorid, Magnesiumoxid).",
+     "beispiel": "Im Auto-Katalysator setzen Edelmetalle wie Platin schädliche Abgase schon bei niedrigeren Temperaturen in ungiftigere Stoffe um.",
+     "grafik": "reaktion",
+     "dauer": 8,
+     "niveau": 2
     }
    ],
    "quellen": [
@@ -3571,6 +4133,36 @@
      "erklaerung": "Abhängig von Mischungsverhältnis (Explosionsbereich) und Oberfläche; deshalb vor dem Zünden Luft verdrängen.",
      "topic": "ch-stoffumsatz",
      "unterthema": "Vertiefung"
+    },
+    {
+     "id": "w8_ch01",
+     "typ": "definition",
+     "thema": "Katalyse & chemische Fachsprache vertieft",
+     "unterthema": "Katalyse",
+     "frage": "Wie wirkt ein Katalysator und warum wird er in einer Reaktionsgleichung nicht als Ausgangsstoff verbraucht?",
+     "antwort": "Er setzt die Aktivierungsenergie herab, indem er einen günstigeren Reaktionsweg ermöglicht, und geht aus der Reaktion chemisch unverändert wieder hervor.",
+     "erklaerung": "Deshalb steht der Katalysator oft über dem Reaktionspfeil statt auf der Eduktseite.",
+     "topic": "ch-katalyse"
+    },
+    {
+     "id": "w8_ch02",
+     "typ": "anwendung",
+     "thema": "Katalyse & chemische Fachsprache vertieft",
+     "unterthema": "Formelgleichung",
+     "frage": "Wie lautet die Formelgleichung für die Reaktion von Wasserstoff und Sauerstoff zu Wasser?",
+     "antwort": "2 H₂ + O₂ → 2 H₂O.",
+     "erklaerung": "Links und rechts müssen gleich viele Atome jeder Sorte stehen (4 H-Atome, 2 O-Atome).",
+     "topic": "ch-katalyse"
+    },
+    {
+     "id": "w8_ch03",
+     "typ": "definition",
+     "thema": "Katalyse & chemische Fachsprache vertieft",
+     "unterthema": "Formelsprache",
+     "frage": "Worin unterscheidet sich eine Verhältnisformel (z. B. NaCl) von einer Molekülformel (z. B. CO₂)?",
+     "antwort": "Die Molekülformel gibt die genaue Atomzahl in einem einzelnen Molekül an; die Verhältnisformel gibt das kleinste Zahlenverhältnis der Ionen im Ionengitter an.",
+     "erklaerung": "Bei Salzen wie NaCl gibt es keine einzelnen Moleküle, sondern riesige Ionengitter.",
+     "topic": "ch-katalyse"
     }
    ]
   },
@@ -3578,8 +4170,49 @@
    "id": "englisch",
    "name": "Englisch",
    "farbe": "#3f6fa8",
-   "thema": "Pflichtfach · USA, Kanada, Grammatik, Medien",
+   "wpfg1": true,
+   "thema": "Klasse 8: Grammar (Passiv, If-Clauses Typ 3), AE vs. BE, USA, Kanada & Skills",
    "hinweis": "Wichtig: Vokabeln und Grammatik nur durch Anwenden lernen, nicht durch Lesen. Schreib eigene Saetze.",
+   "bereiche": [
+    {
+     "id": "en-gr",
+     "titel": "Grammar: Passiv, If-Clauses, Pronomen & Fragen",
+     "beschreibung": "Passive & Personal Passive, If-Clauses Typ 3, Reflexive/Each Other, Verbs with two objects & Subject/Object Questions.",
+     "topics": [
+      "en-grammatik",
+      "en-if3",
+      "en-pronomen",
+      "en-fragen"
+     ]
+    },
+    {
+     "id": "en-voc",
+     "titel": "Wortschatz & AE vs. BE",
+     "beschreibung": "Unterschiede zwischen American & British English, Wortbildung, Phrasal Verbs und Verbkonstruktionen.",
+     "topics": [
+      "en-aebe"
+     ]
+    },
+    {
+     "id": "en-land",
+     "titel": "USA, Kanada & Jugendliteratur",
+     "beschreibung": "Nordamerika-Geschichte, USA & Metropolen, zweisprachiges Kanada, interkulturelle Kompetenzen & Literatur.",
+     "topics": [
+      "en-usa",
+      "en-kanada",
+      "en-interkulturell"
+     ]
+    },
+    {
+     "id": "en-skill",
+     "titel": "Skills: Reading, Writing & Mediation",
+     "beschreibung": "Lesetechniken (skimming/scanning), Textproduktion mit Linking Words, Sprachmittlung & Lernstrategien.",
+     "topics": [
+      "en-fertigkeiten",
+      "en-methoden"
+     ]
+    }
+   ],
    "themen": [
     {
      "id": "en-grammatik",
@@ -3630,6 +4263,56 @@
      "grafik": "methode",
      "dauer": 8,
      "niveau": 1
+    },
+    {
+     "id": "en-if3",
+     "titel": "If-Clauses Type 3 (und Typ 0–2 im Überblick)",
+     "lernziel": "Hypothetische Bedingungen in der Vergangenheit korrekt bilden (If + Past Perfect, would have + 3. Form).",
+     "text": "Mit If-Sätzen Typ 3 spricht man über etwas, das in der Vergangenheit nicht mehr geändert werden kann (unerfüllbare Bedingung).\nAufbau: If-Teil im Past Perfect (had + past participle), Hauptsatz mit would/could/might + have + past participle.\nWichtige Falle: Im If-Satz selbst steht niemals „would“!\nZur Abgrenzung: Typ 1 (real: Simple Present / will), Typ 2 (unwahrscheinlich jetzt: Simple Past / would + Infinitiv), Typ 3 (verpasst: Past Perfect / would have + 3. Form).",
+     "beispiel": "If I had revised the rules, I would have passed the test. (Nicht: *If I would have revised…*)",
+     "grafik": "englisch_grammar",
+     "dauer": 9,
+     "niveau": 2
+    },
+    {
+     "id": "en-pronomen",
+     "titel": "Reflexive Pronouns, Each Other & Two Objects",
+     "lernziel": "Reflexive/emphatische Pronomen von each other unterscheiden und Verben mit zwei Objekten umstellen.",
+     "text": "Reflexivpronomen (myself, yourself, himself/herself/itself, ourselves, yourselves, themselves) nutzt man, wenn Subjekt und Objekt dieselbe Person sind.\nAls emphatic pronoun betonen sie „selbst / höchstpersönlich“ (I repaired the bike myself).\nAchtung: „each other“ bedeutet „einander / sich gegenseitig“ (Tom and Mia helped each other ≠ helped themselves!). Manche deutschen reflexiven Verben sind im Englischen nicht reflexiv (to meet, to remember, to feel).\nVerben mit zwei Objekten (give, send, show, tell): Entweder „give + Person + Sache“ ODER „give + Sache + to/for + Person“.",
+     "beispiel": "We wrote each other messages. / She gave her friend a ticket = She gave a ticket to her friend.",
+     "grafik": "sprache",
+     "dauer": 8,
+     "niveau": 2
+    },
+    {
+     "id": "en-fragen",
+     "titel": "Subject/Object Questions, Negative Questions & Participles",
+     "lernziel": "Fragen nach dem Subjekt ohne do/did bilden, verneinte Fragen verstehen und Partizipien (-ing/-ed) unterscheiden.",
+     "text": "Bei einer Object Question fragt man nach dem Objekt → mit Hilfsverb do/does/did (Who did Maya call?).\nBei einer Subject Question fragt man nach dem Handelnden (Subjekt) → KEIN do/does/did (Who called Maya?).\nNegative Questions (Don't you like…?, Didn't he tell you?) drücken Erstaunen aus oder erwarten Zustimmung.\nPartizipien als Adjektive: -ing beschreibt die Wirkung auf andere (The film was boring), -ed beschreibt das Gefühl einer Person (I was bored).",
+     "beispiel": "Who won the match? (Subject Question, kein did) vs. Who did you meet? (Object Question).",
+     "grafik": "sprache",
+     "dauer": 8,
+     "niveau": 2
+    },
+    {
+     "id": "en-aebe",
+     "titel": "American vs. British English & Wortbildung",
+     "lernziel": "Typische Unterschiede zwischen AE und BE in Wortschatz und Rechtschreibung erkennen und Wortfamilien nutzen.",
+     "text": "Im Fokus der 8. Klasse liegen die USA und Kanada – daher begegnet dir häufig American English (AE) im Vergleich zu British English (BE).\nTypische Wortpaare (AE / BE): elevator/lift, sidewalk/pavement, fall/autumn, soccer/football, truck/lorry, vacation/holiday, movie/film.\nTypische Schreibweisen (AE / BE): color/colour, center/centre, traveled/travelled, program/programme.\nWortbildung hilft beim Textverstehen: Präfixe (un-, dis-, re-), Suffixe (-tion, -able, -ful, -less) und Konversion (to offer → the offer).",
+     "beispiel": "AE: „We took the elevator in the fall.“ = BE: „We took the lift in autumn.“",
+     "grafik": "zeitung",
+     "dauer": 8,
+     "niveau": 1
+    },
+    {
+     "id": "en-kanada",
+     "titel": "Kanada, Nordamerika-Geschichte & Jugendliteratur",
+     "lernziel": "Zentrale historische und kulturelle Themen zu den USA und Kanada auf Englisch sicher beschreiben.",
+     "text": "Der Themenbereich Nordamerika verbindet Landeskunde und Geschichte: indigene Bevölkerung (First Nations / Native Americans), europäische Besiedlung, Sklaverei und Bürgerrechtsbewegung.\nKanada ist zweisprachig (Englisch und Französisch als Amtssprachen), flächenmäßig das zweitgrößte Land der Erde und stark durch Einwanderung geprägt.\nIn der amerikanischen Jugendliteratur untersucht man Raum, Zeit, Handlung (plot) und Figurenbeziehungen sowie Perspektiven (narrative perspective).",
+     "beispiel": "In Canada both English and French are official languages; Ottawa is the capital, Toronto the largest city.",
+     "grafik": "zeitung",
+     "dauer": 8,
+     "niveau": 2
     }
    ],
    "quellen": [
@@ -3735,6 +4418,146 @@
      "erklaerung": "Selbst Sätze schreiben wirkt zusätzlich besser als mehrmals Lesen.",
      "topic": "en-methoden",
      "unterthema": "Vertiefung"
+    },
+    {
+     "id": "w8_en01",
+     "typ": "merksatz",
+     "thema": "If-Clauses Type 3 (und Typ 0–2 im Überblick)",
+     "unterthema": "If-Clauses Typ 3",
+     "frage": "Wie bildet man einen If-Clause Type 3 und wann benutzt man ihn?",
+     "antwort": "If + Past Perfect (had + 3. Verbform), Hauptsatz: would/could/might + have + 3. Verbform – für unerfüllbare Bedingungen in der Vergangenheit.",
+     "erklaerung": "Beispiel: If she had left earlier, she would have caught the train.",
+     "topic": "en-if3"
+    },
+    {
+     "id": "w8_en02",
+     "typ": "rechnen",
+     "thema": "If-Clauses Type 3 (und Typ 0–2 im Überblick)",
+     "unterthema": "If-Clauses Typ 3",
+     "frage": "Ergänze korrekt (Type 3): „If we ____ (check) the map, we ____ (not get) lost.“",
+     "antwort": "If we had checked the map, we would not have got(ten) lost.",
+     "erklaerung": "Niemals „would“ im if-Teil verwenden!",
+     "topic": "en-if3"
+    },
+    {
+     "id": "w8_en03",
+     "typ": "fehler",
+     "thema": "If-Clauses Type 3 (und Typ 0–2 im Überblick)",
+     "unterthema": "If-Clauses Typ 3",
+     "frage": "Was ist falsch an dem Satz: „If Tom would have studied more, he passed the exam“?",
+     "antwort": "Im if-Teil steht Past Perfect (had studied) statt would have; im Hauptsatz steht would have passed: „If Tom had studied more, he would have passed the exam.“",
+     "erklaerung": "Typ-3-Regel: had + 3. Form im if-Teil, would have + 3. Form im Hauptsatz.",
+     "topic": "en-if3"
+    },
+    {
+     "id": "w8_en04",
+     "typ": "definition",
+     "thema": "Grammatik: Passiv, Fragen, If-Clauses",
+     "unterthema": "Personal Passive",
+     "frage": "Wann verwendet man das Personal Passive (z. B. „He is said to be…“) statt des normalen Passivs?",
+     "antwort": "Wenn man Meinungen, Gerüchte oder Berichte über eine Person wiedergibt: Subjekt + is/are said/believed/known + to-Infinitiv.",
+     "erklaerung": "Statt „People say that he lives in NYC“ schreibt man „He is said to live in NYC“.",
+     "topic": "en-grammatik"
+    },
+    {
+     "id": "w8_en05",
+     "typ": "rechnen",
+     "thema": "Grammatik: Passiv, Fragen, If-Clauses",
+     "unterthema": "Passiv",
+     "frage": "Setze ins Passiv: „Someone stole my bike yesterday.“",
+     "antwort": "My bike was stolen yesterday.",
+     "erklaerung": "Das Objekt „my bike“ wird Subjekt; da „yesterday“ Simple Past verlangt, nutzt man was + 3. Form (stolen).",
+     "topic": "en-grammatik"
+    },
+    {
+     "id": "w8_en06",
+     "typ": "fehler",
+     "thema": "Reflexive Pronouns, Each Other & Two Objects",
+     "unterthema": "Pronomen",
+     "frage": "Worin liegt der Bedeutungsunterschied zwischen „They blamed themselves“ und „They blamed each other“?",
+     "antwort": "„themselves“ bedeutet: jeder gab sich selbst die Schuld; „each other“ bedeutet: sie gaben sich gegenseitig die Schuld.",
+     "erklaerung": "each other = einander (wechselseitig); themselves = sich selbst.",
+     "topic": "en-pronomen"
+    },
+    {
+     "id": "w8_en07",
+     "typ": "fehler",
+     "thema": "Reflexive Pronouns, Each Other & Two Objects",
+     "unterthema": "Reflexivverben",
+     "frage": "Warum ist „We met us at the station“ falsches Englisch?",
+     "antwort": "„to meet“ wird im Englischen ohne Reflexivpronomen verwendet – richtig heißt es „We met at the station“ (oder „met each other“).",
+     "erklaerung": "Typische Übersetzungsfalle aus dem Deutschen („wir trafen uns“).",
+     "topic": "en-pronomen"
+    },
+    {
+     "id": "w8_en08",
+     "typ": "anwendung",
+     "thema": "Reflexive Pronouns, Each Other & Two Objects",
+     "unterthema": "Verbs with two objects",
+     "frage": "Forme mit zwei Objekten um (mit Präposition): „My uncle sent me a postcard from Toronto.“",
+     "antwort": "My uncle sent a postcard to me from Toronto.",
+     "erklaerung": "Steht das Sachobjekt vor dem Personenobjekt, braucht man meist „to“ (give/send/show) oder „for“ (buy/cook).",
+     "topic": "en-pronomen"
+    },
+    {
+     "id": "w8_en09",
+     "typ": "merksatz",
+     "thema": "Subject/Object Questions, Negative Questions & Participles",
+     "unterthema": "Subject/Object Questions",
+     "frage": "Wann braucht man bei englischen Fragen KEIN Hilfsverb do/does/did?",
+     "antwort": "Bei Subject Questions, in denen who oder what selbst das Subjekt (der Handelnde) ist – z. B. „Who broke the window?“.",
+     "erklaerung": "Fragt man nach dem Objekt („Who did you call?“), bleibt do/does/did nötig.",
+     "topic": "en-fragen"
+    },
+    {
+     "id": "w8_en10",
+     "typ": "fehler",
+     "thema": "Subject/Object Questions, Negative Questions & Participles",
+     "unterthema": "Partizipien",
+     "frage": "Erkläre den Unterschied zwischen „an exciting book“ und „an excited reader“.",
+     "antwort": "Das -ing-Partizip (exciting) beschreibt, welche Wirkung etwas hat; das -ed-Partizip (excited) beschreibt, wie sich jemand fühlt.",
+     "erklaerung": "Ebenso: boring (langweilig) vs. bored (gelangweilt).",
+     "topic": "en-fragen"
+    },
+    {
+     "id": "w8_en11",
+     "typ": "definition",
+     "thema": "American vs. British English & Wortbildung",
+     "unterthema": "AE vs. BE",
+     "frage": "Nenne vier typische Vokabelpaare zwischen American English (AE) und British English (BE).",
+     "antwort": "elevator / lift · sidewalk / pavement · fall / autumn · truck / lorry (auch vacation / holiday, soccer / football).",
+     "erklaerung": "AE und BE unterscheiden sich in Wortschatz, Rechtschreibung (color/colour) und Aussprache.",
+     "topic": "en-aebe"
+    },
+    {
+     "id": "w8_en12",
+     "typ": "anwendung",
+     "thema": "American vs. British English & Wortbildung",
+     "unterthema": "AE vs. BE",
+     "frage": "Wie lautet die britische Schreibweise zu den AE-Wörtern „center“, „color“ und „traveled“?",
+     "antwort": "centre, colour, travelled.",
+     "erklaerung": "AE nutzt oft -er, -or und einfaches -l; BE nutzt -re, -our und doppeltes -ll.",
+     "topic": "en-aebe"
+    },
+    {
+     "id": "w8_en13",
+     "typ": "definition",
+     "thema": "Kanada, Nordamerika-Geschichte & Jugendliteratur",
+     "unterthema": "Kanada",
+     "frage": "Welche beiden Amtssprachen hat Kanada, wie heißt seine Hauptstadt und warum spielt Französisch dort eine wichtige Rolle?",
+     "antwort": "Amtssprachen sind Englisch und Französisch; Hauptstadt ist Ottawa; besonders in Québec prägen Nachfahren französischer Siedler Kultur und Sprache.",
+     "erklaerung": "Toronto ist die größte Stadt, Ottawa die Hauptstadt.",
+     "topic": "en-kanada"
+    },
+    {
+     "id": "w8_en14",
+     "typ": "merksatz",
+     "thema": "Hör-, Lese- & Schreibkompetenz",
+     "unterthema": "Lesetechniken",
+     "frage": "Wofür stehen die Lesetechniken skimming und scanning?",
+     "antwort": "Skimming = überfliegend lesen, um die Hauptaussage (gist) zu erfassen; Scanning = gezielt nach einzelnen Fakten, Zahlen oder Namen suchen.",
+     "erklaerung": "Vor dem Detail-Lesen spart skimming/scanning viel Zeit in Tests.",
+     "topic": "en-fertigkeiten"
     }
    ]
   },
@@ -3742,8 +4565,21 @@
    "id": "franzoesisch",
    "name": "Französisch",
    "farbe": "#5a6fb0",
+   "wpfg1": false,
    "thema": "WPFG IIIa · 2. Fremdsprache, Alltag & Sprachmittlung",
    "hinweis": "Nur wer Französisch gewählt hat. Kurze Saetze selbst bilden statt Vokabellisten lesen.",
+   "bereiche": [
+    {
+     "id": "franzoesisch-alle",
+     "titel": "Themenbereich Klasse 8",
+     "beschreibung": "Alle Lernbereiche und Unterthemen dieses Faches im Überblick.",
+     "topics": [
+      "fr-alltag",
+      "fr-mittlung",
+      "fr-sprachmittel"
+     ]
+    }
+   ],
    "themen": [
     {
      "id": "fr-alltag",
@@ -3846,8 +4682,23 @@
    "id": "wirtschaft-und-recht",
    "name": "Wirtschaft & Recht",
    "farbe": "#8a6b3f",
+   "wpfg1": false,
    "thema": "WPFG II · Markt, Verbraucherschutz, Vertragsrecht, Beruf",
    "hinweis": "WPFG II (und z. T. IIIa). Fachbegriffe immer an einem Alltagsbeispiel erklaeren.",
+   "bereiche": [
+    {
+     "id": "wirtschaft-und-recht-alle",
+     "titel": "Themenbereich Klasse 8",
+     "beschreibung": "Alle Lernbereiche und Unterthemen dieses Faches im Überblick.",
+     "topics": [
+      "wr-markt",
+      "wr-kreislauf",
+      "wr-verbraucher",
+      "wr-recht",
+      "wr-beruf"
+     ]
+    }
+   ],
    "themen": [
     {
      "id": "wr-markt",
@@ -4010,8 +4861,22 @@
    "id": "bwl-rechnungswesen",
    "name": "BwR / Rechnungswesen",
    "farbe": "#7a6a4a",
+   "wpfg1": false,
    "thema": "WPFG II · Buchführung, Kalkulation, Jahresabschluss",
    "hinweis": "Profilfach der WPFG II (3 Std.). Buchungssaetze muessen selbst geschrieben werden – Zuschauen bringt nichts.",
+   "bereiche": [
+    {
+     "id": "bwl-rechnungswesen-alle",
+     "titel": "Themenbereich Klasse 8",
+     "beschreibung": "Alle Lernbereiche und Unterthemen dieses Faches im Überblick.",
+     "topics": [
+      "bwr-grundlagen",
+      "bwr-abschluss",
+      "bwr-kalkulation",
+      "bwr-personal"
+     ]
+    }
+   ],
    "themen": [
     {
      "id": "bwr-grundlagen",
@@ -4135,8 +5000,22 @@
    "id": "ethik",
    "name": "Ethik",
    "farbe": "#8b5f8f",
+   "wpfg1": true,
    "thema": "Alternative zu Religionslehre · Sinn, Glück, digitale Medien, Konsum",
    "hinweis": "Hier gibt es oft keine falsche Antwort, aber eine begruendete und eine unbegruendete. Immer begruenden.",
+   "bereiche": [
+    {
+     "id": "ethik-alle",
+     "titel": "Themenbereich Klasse 8",
+     "beschreibung": "Alle Lernbereiche und Unterthemen dieses Faches im Überblick.",
+     "topics": [
+      "eth-sinn",
+      "eth-grenzen",
+      "eth-glueck",
+      "eth-digital"
+     ]
+    }
+   ],
    "themen": [
     {
      "id": "eth-sinn",
@@ -4259,8 +5138,23 @@
    "id": "religion-katholisch",
    "name": "Religion (kath.)",
    "farbe": "#a07a4a",
+   "wpfg1": true,
    "thema": "Liebe, Gottesbilder, Propheten, Sakramente, Weltreligionen",
    "hinweis": "Alternative zu Ethik / evangelischer Religionslehre. Bibelstellen und Fachbegriffe gehoeren dazu.",
+   "bereiche": [
+    {
+     "id": "religion-katholisch-alle",
+     "titel": "Themenbereich Klasse 8",
+     "beschreibung": "Alle Lernbereiche und Unterthemen dieses Faches im Überblick.",
+     "topics": [
+      "rk-liebe",
+      "rk-gott",
+      "rk-propheten",
+      "rk-sakramente",
+      "rk-asien"
+     ]
+    }
+   ],
    "themen": [
     {
      "id": "rk-liebe",
@@ -4383,8 +5277,22 @@
    "id": "religion-evangelisch",
    "name": "Religion (ev.)",
    "farbe": "#7d8a55",
+   "wpfg1": true,
    "thema": "Reformation, Ökumene, Propheten, Buddhismus",
    "hinweis": "Alternative zu Ethik / katholischer Religionslehre.",
+   "bereiche": [
+    {
+     "id": "religion-evangelisch-alle",
+     "titel": "Themenbereich Klasse 8",
+     "beschreibung": "Alle Lernbereiche und Unterthemen dieses Faches im Überblick.",
+     "topics": [
+      "re-luther",
+      "re-oekumene",
+      "re-propheten",
+      "re-buddhismus"
+     ]
+    }
+   ],
    "themen": [
     {
      "id": "re-luther",
@@ -4487,8 +5395,39 @@
    "id": "informationstechnologie",
    "name": "Informationstechnologie",
    "farbe": "#4b7f8c",
-   "thema": "Modular über Jgst. 5–10 · Programmierung, Tabellen, Netze, Grafik",
+   "wpfg1": true,
+   "thema": "Klasse 8 (WPFG I): Algorithmen, Tabellen, Datenbanken, CAD & Datennetze",
    "hinweis": "Der Lehrplan ist modular und nicht nach Jahrgangsstufen sortiert – die Schule waehlt die Module aus.",
+   "bereiche": [
+    {
+     "id": "it-code",
+     "titel": "Algorithmen & Programmierung",
+     "beschreibung": "EVA-Prinzip, Sequenz, Verzweigung, Schleifen, Variablen und Operatoren.",
+     "topics": [
+      "it-algorithmen"
+     ]
+    },
+    {
+     "id": "it-office",
+     "titel": "Tabellenkalkulation & Datenbanken",
+     "beschreibung": "Formeln, Zellbezüge & WENN-Funktion sowie relationale Tabellen, Primär-/Fremdschlüssel und Abfragen.",
+     "topics": [
+      "it-tabellen",
+      "it-db"
+     ]
+    },
+    {
+     "id": "it-prax",
+     "titel": "Textverarbeitung, CAD & Datennetze",
+     "beschreibung": "Dokumentgestaltung, Technisches Zeichnen / CAD (WPFG I), Datennetze, IP und Datenschutz.",
+     "topics": [
+      "it-text",
+      "it-cad",
+      "it-grafik",
+      "it-netze"
+     ]
+    }
+   ],
    "themen": [
     {
      "id": "it-algorithmen",
@@ -4538,6 +5477,26 @@
      "beispiel": "Ein Foto wird beim Vergroessern pixelig, eine Vektorgrafik nicht.",
      "grafik": "bild",
      "dauer": 10,
+     "niveau": 2
+    },
+    {
+     "id": "it-db",
+     "titel": "Datenbanksysteme: Tabellen, Schlüssel & Abfragen",
+     "lernziel": "Relationale Datenbanken aus Tabellen, Datensätzen, Feldern und Primärschlüsseln aufbauen und abfragen.",
+     "text": "Eine Datenbank speichert große Datenmengen strukturiert, widerspruchsfrei und schnell durchsuchbar in Tabellen (Relationen).\nJede Zeile ist ein Datensatz (Objekt), jede Spalte ein Attribut (Feld mit festgelegtem Datentyp wie Text, Zahl, Datum).\nDer Primärschlüssel identifiziert jeden Datensatz eindeutig (z. B. KundenNr oder SchülerID – niemals doppelt!).\nMit einem Fremdschlüssel verknüpft man zwei Tabellen (Beziehung, z. B. 1:n); Abfragen filtern gezielt (SELECT … FROM … WHERE …).",
+     "beispiel": "In einer Ausleih-Datenbank verweist der Fremdschlüssel „BuchID“ in der Ausleih-Tabelle auf den Primärschlüssel der Tabelle „Bücher“.",
+     "grafik": "computer",
+     "dauer": 9,
+     "niveau": 2
+    },
+    {
+     "id": "it-cad",
+     "titel": "Technisches Zeichnen & CAD (WPFG I)",
+     "lernziel": "Dreitafelprojektion, Bemaßung und Grundkörper im CAD-System korrekt anwenden.",
+     "text": "Im technischen Zeichnen und CAD (Computer Aided Design) werden Werkstücke eindeutig in Vorderansicht, Draufsicht und Seitenansicht dargestellt.\nSichtbare Kanten zeichnet man als Volllinie, verdeckte Kanten als Strichlinie, Symmetrieachsen als Strichpunktlinie.\nMaßzahlen stehen immer in Millimeter (ohne „mm“ dahinter) mittig über bzw. links neben der Maßlinie.\nIm 3D-CAD entstehen Körper oft aus einer 2D-Skizze durch Extrusion (Herausziehen) oder Rotation sowie boolesche Operationen (Vereinigen, Abziehen).",
+     "beispiel": "Ein Quader 60 × 40 × 20 mit durchgehender Bohrung Ø 12 wird im CAD durch Extrusion und Abziehen eines Zylinders modelliert.",
+     "grafik": "werk",
+     "dauer": 9,
      "niveau": 2
     }
    ],
@@ -4624,6 +5583,66 @@
      "erklaerung": "Nicht vorlesen, was auf der Folie steht.",
      "topic": "it-grafik",
      "unterthema": "Vertiefung"
+    },
+    {
+     "id": "w8_it01",
+     "typ": "definition",
+     "thema": "Datenbanksysteme: Tabellen, Schlüssel & Abfragen",
+     "unterthema": "Datenbanksysteme",
+     "frage": "Was ist der Unterschied zwischen Datensatz, Attribut und Primärschlüssel in einer Datenbanktabelle?",
+     "antwort": "Ein Datensatz ist eine Zeile (ein Objekt), ein Attribut ist eine Spalte (eine Eigenschaft), und der Primärschlüssel identifiziert jeden Datensatz eindeutig.",
+     "erklaerung": "Zwei Schüler können gleich heißen – daher braucht man eine eindeutige SchülerID als Primärschlüssel.",
+     "topic": "it-db"
+    },
+    {
+     "id": "w8_it02",
+     "typ": "warum",
+     "thema": "Datenbanksysteme: Tabellen, Schlüssel & Abfragen",
+     "unterthema": "Fremdschlüssel",
+     "frage": "Wozu braucht man in relationalen Datenbanken einen Fremdschlüssel?",
+     "antwort": "Er verknüpft Datensätze einer Tabelle eindeutig mit dem Primärschlüssel einer anderen Tabelle, um doppelte Datenspeicherung (Redundanz) zu vermeiden.",
+     "erklaerung": "Beispiel: In der Bestelltabelle steht nur die KundenNr, nicht jedes Mal Name und Adresse.",
+     "topic": "it-db"
+    },
+    {
+     "id": "w8_it03",
+     "typ": "anwendung",
+     "thema": "Datenbanksysteme: Tabellen, Schlüssel & Abfragen",
+     "unterthema": "SQL-Abfragen",
+     "frage": "Was bewirkt die Abfrage „SELECT Name FROM Schueler WHERE Klasse = '8a'“?",
+     "antwort": "Sie gibt aus der Tabelle „Schueler“ die Namen aller Datensätze aus, bei denen im Feld „Klasse“ der Wert „8a“ steht.",
+     "erklaerung": "SELECT wählt Spalten, FROM die Tabelle und WHERE filtert Zeilen.",
+     "topic": "it-db"
+    },
+    {
+     "id": "w8_it04",
+     "typ": "merksatz",
+     "thema": "Technisches Zeichnen & CAD (WPFG I)",
+     "unterthema": "Technisches Zeichnen",
+     "frage": "Welche drei Linienarten unterscheidet man beim Technischen Zeichnen für sichtbare Kanten, verdeckte Kanten und Symmetrieachsen?",
+     "antwort": "Volllinie für sichtbare Kanten, Strichlinie für verdeckte Kanten, Strichpunktlinie für Symmetrie- bzw. Mittelachsen.",
+     "erklaerung": "Ohne diese Normung könnten Werkstätten Baupläne missverstehen.",
+     "topic": "it-cad"
+    },
+    {
+     "id": "w8_it05",
+     "typ": "fehler",
+     "thema": "Technisches Zeichnen & CAD (WPFG I)",
+     "unterthema": "Bemaßung",
+     "frage": "Was ist beim Bemaßen technischer Zeichnungen an Maßzahlen unbedingt zu beachten?",
+     "antwort": "Maßzahlen stehen in Millimeter (ohne Einheit „mm“), zentriert über waagerechten bzw. links neben senkrechten Maßlinien.",
+     "erklaerung": "Einheit „mm“ weglassen, weil Millimeter der verbindliche Standard im Maschinenbau/CAD ist.",
+     "topic": "it-cad"
+    },
+    {
+     "id": "w8_it06",
+     "typ": "definition",
+     "thema": "Programmierung & Algorithmen",
+     "unterthema": "EVA-Prinzip",
+     "frage": "Was beschreibt das EVA-Prinzip in der Datenverarbeitung?",
+     "antwort": "Eingabe → Verarbeitung → Ausgabe: Daten werden eingelesen, vom Programm verarbeitet und als Ergebnis ausgegeben.",
+     "erklaerung": "Gilt vom Taschenrechner bis zum Webbrowser.",
+     "topic": "it-algorithmen"
     }
    ]
   },
@@ -4631,8 +5650,22 @@
    "id": "musik",
    "name": "Musik",
    "farbe": "#9a5a7a",
+   "wpfg1": true,
    "thema": "Musik & Zeit, Gattungen, Musikpraxis, Rechte",
    "hinweis": "Hoeren und Musizieren kann die App nicht abnehmen – hier geht es um das Wissen dazu.",
+   "bereiche": [
+    {
+     "id": "musik-alle",
+     "titel": "Themenbereich Klasse 8",
+     "beschreibung": "Alle Lernbereiche und Unterthemen dieses Faches im Überblick.",
+     "topics": [
+      "mu-zeit",
+      "mu-gattungen",
+      "mu-praxis",
+      "mu-bewegung"
+     ]
+    }
+   ],
    "themen": [
     {
      "id": "mu-zeit",
@@ -4735,8 +5768,21 @@
    "id": "kunst",
    "name": "Kunst",
    "farbe": "#a35f4f",
+   "wpfg1": true,
    "thema": "Bildgestaltung, Bildanalyse, angewandte Kunst",
    "hinweis": "Praktisches Gestalten ersetzt die App nicht. Sie hilft bei Analyse, Fachbegriffen und Kunstgeschichte.",
+   "bereiche": [
+    {
+     "id": "kunst-alle",
+     "titel": "Themenbereich Klasse 8",
+     "beschreibung": "Alle Lernbereiche und Unterthemen dieses Faches im Überblick.",
+     "topics": [
+      "ku-gestaltung",
+      "ku-analyse",
+      "ku-angewandt"
+     ]
+    }
+   ],
    "themen": [
     {
      "id": "ku-gestaltung",
@@ -4819,8 +5865,21 @@
    "id": "werken",
    "name": "Werken",
    "farbe": "#7b6347",
+   "wpfg1": false,
    "thema": "Holz, Metall, technisches Zeichnen, Sicherheit",
    "hinweis": "Gestaltung / WPFG IIIb. Sicherheit und Werkstoffkunde sind pruefungsrelevant.",
+   "bereiche": [
+    {
+     "id": "werken-alle",
+     "titel": "Themenbereich Klasse 8",
+     "beschreibung": "Alle Lernbereiche und Unterthemen dieses Faches im Überblick.",
+     "topics": [
+      "we-holz",
+      "we-metall",
+      "we-zeichnen"
+     ]
+    }
+   ],
    "themen": [
     {
      "id": "we-holz",
@@ -4913,8 +5972,20 @@
    "id": "textiles-gestalten",
    "name": "Textiles Gestalten",
    "farbe": "#a06a8a",
+   "wpfg1": false,
    "thema": "Patchwork, Maschinennähen, Fast Fashion",
    "hinweis": "Gestaltung / WPFG IIIb.",
+   "bereiche": [
+    {
+     "id": "textiles-gestalten-alle",
+     "titel": "Themenbereich Klasse 8",
+     "beschreibung": "Alle Lernbereiche und Unterthemen dieses Faches im Überblick.",
+     "topics": [
+      "tg-patchwork",
+      "tg-mode"
+     ]
+    }
+   ],
    "themen": [
     {
      "id": "tg-patchwork",
@@ -4987,8 +6058,21 @@
    "id": "ernaehrung-und-gesundheit",
    "name": "Ernährung & Gesundheit",
    "farbe": "#6f8f55",
+   "wpfg1": false,
    "thema": "WPFG IIIb · Ernährung, Genussmittel, Verbraucherbewusstsein",
    "hinweis": "WPFG IIIb.",
+   "bereiche": [
+    {
+     "id": "ernaehrung-und-gesundheit-alle",
+     "titel": "Themenbereich Klasse 8",
+     "beschreibung": "Alle Lernbereiche und Unterthemen dieses Faches im Überblick.",
+     "topics": [
+      "eg-ernaehrung",
+      "eg-unvertraeglich",
+      "eg-verbraucher"
+     ]
+    }
+   ],
    "themen": [
     {
      "id": "eg-ernaehrung",
@@ -5071,8 +6155,22 @@
    "id": "sozialwesen",
    "name": "Sozialwesen",
    "farbe": "#8a7060",
+   "wpfg1": false,
    "thema": "WPFG IIIb · Sozialisation, Jugend, Verantwortung, Praktikum",
    "hinweis": "WPFG IIIb. Begriffe wie Sozialisation und Menschenrechte sicher anwenden koennen.",
+   "bereiche": [
+    {
+     "id": "sozialwesen-alle",
+     "titel": "Themenbereich Klasse 8",
+     "beschreibung": "Alle Lernbereiche und Unterthemen dieses Faches im Überblick.",
+     "topics": [
+      "so-sozialisation",
+      "so-jugend",
+      "so-verantwortung",
+      "so-praktikum"
+     ]
+    }
+   ],
    "themen": [
     {
      "id": "so-sozialisation",
@@ -5185,8 +6283,22 @@
    "id": "sport",
    "name": "Sport",
    "farbe": "#4f8a70",
+   "wpfg1": true,
    "thema": "Basissport · Fitness, Fairness, Umwelt, Handlungsfelder",
    "hinweis": "Theorie und Regeln. Die praktische Leistung kann nur im Sportunterricht erbracht werden.",
+   "bereiche": [
+    {
+     "id": "sport-alle",
+     "titel": "Themenbereich Klasse 8",
+     "beschreibung": "Alle Lernbereiche und Unterthemen dieses Faches im Überblick.",
+     "topics": [
+      "sp-fitness",
+      "sp-fairness",
+      "sp-umwelt",
+      "sp-handlungsfelder"
+     ]
+    }
+   ],
    "themen": [
     {
      "id": "sp-fitness",

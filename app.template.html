@@ -1,180 +1,226 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lernpfad — meine Lernplattform</title>
+<title>Lernpfad — Realschule Bayern 8 · WPFG I</title>
 <style>
-  :root{
-    --blau:#2f6da8; --blau2:#24557f; --blauhell:#eaf3fb; --tuerk:#2f8f83;
-    --gruen:#3fa34d; --rot:#d4544c; --gelb:#e8a722;
-    --text:#26313b; --muted:#72808d; --rand:#e2e8ee; --bg:#f5f7fa;
-    --karte:#fff; --sanft:#f0f5f9;
-    --schatten:0 1px 3px rgba(30,55,80,.05),0 6px 18px rgba(30,55,80,.04);
+  :root, [data-theme="dark"]{
+    --blau:#5b9bff; --blau2:#3d7ef0; --blauhell:rgba(91,155,255,.14); --tuerk:#2dd4bf;
+    --gruen:#34d399; --rot:#f87171; --gelb:#fbbf24;
+    --text:#eef2f7; --muted:#94a3b8; --dim:#64748b;
+    --rand:#1f2a3c; --rand2:#2c3a52;
+    --bg:#0b0f17; --side:#0f1520; --karte:#131b29; --sanft:#182234; --input:#0d131d;
+    --svg-bg:#0e1624; --svg-card:#152033; --svg-grid:#223149; --svg-txt:#cbd5e1;
+    --schatten:0 1px 3px rgba(0,0,0,.35),0 10px 28px rgba(0,0,0,.28);
+  }
+  [data-theme="light"]{
+    --blau:#2563eb; --blau2:#1d4ed8; --blauhell:#eff6ff; --tuerk:#0d9488;
+    --gruen:#16a34a; --rot:#dc2626; --gelb:#d97706;
+    --text:#1e293b; --muted:#64748b; --dim:#94a3b8;
+    --rand:#e2e8f0; --rand2:#cbd5e1;
+    --bg:#f6f8fb; --side:#ffffff; --karte:#ffffff; --sanft:#f1f5f9; --input:#ffffff;
+    --svg-bg:#f8fafc; --svg-card:#ffffff; --svg-grid:#dce6f2; --svg-txt:#475569;
+    --schatten:0 1px 3px rgba(15,23,42,.05),0 8px 24px rgba(15,23,42,.05);
   }
   *{box-sizing:border-box}
   html,body{margin:0;padding:0;height:100%}
   body{background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-    font-size:15px;line-height:1.6;font-weight:500}
+    font-size:15px;line-height:1.62;font-weight:450;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
   .shell{display:flex;min-height:100vh}
-  /* ---------- Sidebar (LearningView-artig) ---------- */
-  .side{width:248px;flex:none;background:#fff;border-right:1px solid var(--rand);display:flex;flex-direction:column;
+  /* ---------- Sidebar (Arena.ai Research Rail) ---------- */
+  .side{width:264px;flex:none;background:var(--side);border-right:1px solid var(--rand);display:flex;flex-direction:column;
     position:sticky;top:0;height:100vh}
-  .brand{padding:20px 18px 14px;display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;color:var(--blau2)}
+  .brand{padding:18px 18px 14px;display:flex;align-items:center;gap:11px;font-weight:800;font-size:16.5px;color:var(--text);
+    border-bottom:1px solid var(--rand)}
   .brand svg{flex:none}
-  .brand small{display:block;font-size:10px;font-weight:600;color:var(--muted);letter-spacing:.6px;text-transform:uppercase}
-  .side-scroll{flex:1;overflow-y:auto;padding:0 12px 14px}
-  .side-label{font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#9aa8b4;margin:18px 8px 8px}
-  .side input{width:100%;font:inherit;font-size:13px;padding:9px 11px;border:1px solid var(--rand);border-radius:9px;background:var(--sanft)}
-  .side input:focus{outline:2px solid #c6dff2;border-color:var(--blau);background:#fff}
+  .brand small{display:block;font-size:10.5px;font-weight:600;color:var(--tuerk);letter-spacing:.5px;text-transform:uppercase}
+  .side-scroll{flex:1;overflow-y:auto;padding:8px 12px 14px}
+  .side-head{display:flex;align-items:center;justify-content:space-between;margin:16px 8px 7px}
+  .side-label{font-size:10.5px;font-weight:700;letter-spacing:.9px;text-transform:uppercase;color:var(--dim);margin:0}
+  .side-head .side-label{margin:0}
+  .pill-btn{font:inherit;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:99px;border:1px solid var(--rand2);
+    background:var(--sanft);color:var(--muted);cursor:pointer}
+  .pill-btn:hover{border-color:var(--blau);color:var(--text)}
+  .side input{width:100%;font:inherit;font-size:13px;padding:9px 11px;border:1px solid var(--rand);border-radius:9px;
+    background:var(--input);color:var(--text)}
+  .side input::placeholder{color:var(--dim)}
+  .side input:focus{outline:2px solid var(--blauhell);border-color:var(--blau)}
   .navitem{display:flex;align-items:center;gap:9px;width:100%;text-align:left;border:0;background:none;
-    font:inherit;font-size:13.5px;font-weight:600;color:#55636f;padding:9px 10px;border-radius:9px;cursor:pointer}
-  .navitem:hover{background:var(--sanft);color:var(--blau2)}
-  .navitem.aktiv{background:var(--blauhell);color:var(--blau2);font-weight:800}
-  .navitem .dot{width:9px;height:9px;border-radius:3px;flex:none}
-  .navitem .cnt{margin-left:auto;font-size:11px;color:var(--muted);font-weight:700}
-  .side-foot{border-top:1px solid var(--rand);padding:12px 16px;font-size:11px;color:var(--muted)}
-  .side-foot button{font:inherit;font-size:11px;font-weight:700;color:var(--blau);background:none;border:0;padding:0;cursor:pointer;display:block;margin-bottom:4px}
+    font:inherit;font-size:13.5px;font-weight:600;color:var(--muted);padding:8px 10px;border-radius:9px;cursor:pointer;transition:.12s}
+  .navitem:hover{background:var(--sanft);color:var(--text)}
+  .navitem.aktiv{background:var(--blauhell);color:var(--blau);font-weight:700}
+  .navitem .dot{width:8px;height:8px;border-radius:3px;flex:none}
+  .navitem .cnt{margin-left:auto;font-size:11px;color:var(--dim);font-weight:700;background:var(--sanft);padding:1px 6px;border-radius:99px}
+  .navitem.aktiv .cnt{background:var(--blauhell);color:var(--blau)}
+  .side-foot{border-top:1px solid var(--rand);padding:12px 16px;font-size:11px;color:var(--dim)}
+  .side-foot-row{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:5px}
+  .side-foot button{font:inherit;font-size:11px;font-weight:700;color:var(--blau);background:none;border:0;padding:0;cursor:pointer}
+  .side-foot button:hover{text-decoration:underline}
   /* ---------- Content ---------- */
   .content{flex:1;min-width:0}
-  .topbar{background:#fff;border-bottom:1px solid var(--rand);padding:13px 28px;display:flex;align-items:center;
-    justify-content:space-between;gap:16px;position:sticky;top:0;z-index:5}
-  .crumb{font-size:12.5px;color:var(--muted);font-weight:600}
+  .topbar{background:var(--side);border-bottom:1px solid var(--rand);padding:13px 28px;display:flex;align-items:center;
+    justify-content:space-between;gap:16px;position:sticky;top:0;z-index:5;backdrop-filter:blur(8px)}
+  .crumb{font-size:12.5px;color:var(--muted);font-weight:600;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
   .crumb b{color:var(--text)}
-  .stats{display:flex;gap:16px;font-size:12.5px;font-weight:800;white-space:nowrap}
+  .stats{display:flex;gap:16px;font-size:12.5px;font-weight:700;white-space:nowrap;color:var(--muted)}
   .stats b{color:var(--blau)}
-  main{padding:26px 28px 80px;max-width:1080px}
-  h1{font-size:26px;font-weight:800;margin:0 0 4px;letter-spacing:-.4px}
-  h2{font-size:18px;font-weight:800;margin:0 0 10px}
-  h3{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:1px;color:var(--muted);margin:22px 0 10px}
+  main{padding:26px 28px 80px;max-width:1100px}
+  h1{font-size:27px;font-weight:800;margin:0 0 6px;letter-spacing:-.5px;color:var(--text)}
+  h2{font-size:17.5px;font-weight:750;margin:0 0 10px;color:var(--text)}
+  h3{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--dim);margin:24px 0 10px}
   p{margin:0 0 12px}
   .muted{color:var(--muted)}.klein{font-size:12.5px}
+  code{background:var(--sanft);border:1px solid var(--rand);padding:1px 5px;border-radius:5px;font-size:.9em;color:var(--tuerk)}
   .box{background:var(--karte);border:1px solid var(--rand);border-radius:12px;padding:20px;box-shadow:var(--schatten);margin-bottom:16px}
   .box.sanft{background:var(--sanft);box-shadow:none}
   .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
   .grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
-  .stat{background:#fff;border:1px solid var(--rand);border-radius:12px;padding:15px}
-  .stat b{display:block;font-size:26px;font-weight:800;color:var(--blau);line-height:1.15}
+  .stat{background:var(--karte);border:1px solid var(--rand);border-radius:12px;padding:16px}
+  .stat b{display:block;font-size:27px;font-weight:800;color:var(--blau);line-height:1.15}
   .stat span{font-size:11px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.5px}
-  .btn{display:inline-block;background:#fff;color:var(--blau);border:1px solid var(--rand);border-bottom:3px solid #d5dfe8;
-    border-radius:9px;padding:9px 15px;font:inherit;font-size:13px;font-weight:800;cursor:pointer;transition:.12s;text-decoration:none}
-  .btn:hover{border-color:var(--blau);background:var(--blauhell)}
-  .btn:active{transform:translateY(1px);border-bottom-width:2px}
-  .btn.primary{background:var(--blau);border-color:var(--blau);border-bottom-color:var(--blau2);color:#fff}
-  .btn.primary:hover{background:var(--blau2)}
-  .btn.gruen{background:var(--gruen);border-color:var(--gruen);border-bottom-color:#317f3c;color:#fff}
-  .btn.gelb{background:#fdf3dc;border-color:#e8d9ae;border-bottom-color:#d9c489;color:#7a5c10}
-  .btn.vorschlag{box-shadow:0 0 0 3px rgba(47,109,168,.28)}
-  .btn.rot{color:var(--rot);border-color:#f3d3d1;border-bottom-color:#eabeb9}
-  .btn.ghost{border-color:transparent;border-bottom-color:transparent;background:transparent;color:var(--muted)}
-  .btn.ghost:hover{background:var(--sanft);color:var(--blau)}
+  .btn{display:inline-flex;align-items:center;gap:6px;background:var(--sanft);color:var(--text);border:1px solid var(--rand2);
+    border-radius:9px;padding:9px 15px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;transition:.12s;text-decoration:none}
+  .btn:hover{border-color:var(--blau);background:var(--blauhell);color:var(--blau)}
+  .btn:active{transform:translateY(1px)}
+  .btn.primary{background:var(--blau2);border-color:var(--blau);color:#fff}
+  .btn.primary:hover{background:var(--blau);color:#fff}
+  .btn.gruen{background:#15803d;border-color:var(--gruen);color:#fff}
+  .btn.gelb{background:rgba(251,191,36,.15);border-color:rgba(251,191,36,.45);color:var(--gelb)}
+  .btn.vorschlag{box-shadow:0 0 0 3px var(--blauhell)}
+  .btn.rot{background:rgba(248,113,113,.13);border-color:rgba(248,113,113,.45);color:var(--rot)}
+  .btn.ghost{border-color:transparent;background:transparent;color:var(--muted)}
+  .btn.ghost:hover{background:var(--sanft);color:var(--text)}
   .btn.small{padding:6px 11px;font-size:12px}
   .btn.warn{color:var(--rot)}
-  button:focus-visible,.thema:focus-visible{outline:2px solid var(--blau);outline-offset:2px}
+  button:focus-visible,.thema:focus-visible,.bereich-card:focus-visible{outline:2px solid var(--blau);outline-offset:2px}
   .reihe{display:flex;gap:9px;flex-wrap:wrap;align-items:center}
-  .bar{height:9px;background:#e7edf3;border-radius:99px;overflow:hidden;margin:10px 0}
-  .bar i{display:block;height:100%;background:var(--tuerk);border-radius:99px;transition:width .35s}
-  .badge{display:inline-block;font-size:10.5px;font-weight:800;padding:3px 9px;border-radius:6px;background:var(--blauhell);color:var(--blau2);letter-spacing:.3px}
-  .badge.grau{background:#eef1f4;color:var(--muted)}
-  .badge.gruen{background:#e6f4e8;color:#2f7a3c}
-  .badge.gelb{background:#fdf3dc;color:#96690c}
-  .badge.rot{background:#fdecea;color:#b23c35}
-  .meldung{background:#fff8e4;border:1px solid #f0dca8;color:#7a5a09;padding:11px 14px;border-radius:10px;margin-bottom:16px;font-size:13px;font-weight:700}
-  /* ---------- Themen-Kacheln (LearningView) ---------- */
-  .thema{background:#fff;border:1px solid var(--rand);border-left:4px solid var(--blau);border-radius:11px;
+  .bar{height:8px;background:var(--sanft);border-radius:99px;overflow:hidden;margin:10px 0;border:1px solid var(--rand)}
+  .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--blau),var(--tuerk));border-radius:99px;transition:width .35s}
+  .badge{display:inline-block;font-size:10.5px;font-weight:700;padding:3px 9px;border-radius:6px;background:var(--blauhell);color:var(--blau);letter-spacing:.3px}
+  .badge.grau{background:var(--sanft);color:var(--muted);border:1px solid var(--rand)}
+  .badge.gruen{background:rgba(52,211,153,.14);color:var(--gruen)}
+  .badge.gelb{background:rgba(251,191,36,.14);color:var(--gelb)}
+  .badge.rot{background:rgba(248,113,113,.14);color:var(--rot)}
+  .badge.tuerk{background:rgba(45,212,191,.14);color:var(--tuerk)}
+  .meldung{background:rgba(251,191,36,.12);border:1px solid rgba(251,191,36,.35);color:var(--gelb);padding:11px 14px;border-radius:10px;margin-bottom:16px;font-size:13px;font-weight:700}
+  /* ---------- 3-Ebenen-Karten: Themenbereiche & Unterthemen ---------- */
+  .bereich-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:13px;margin:12px 0 20px}
+  .bereich-card{background:var(--karte);border:1px solid var(--rand);border-top:3px solid var(--blau);border-radius:12px;
+    padding:16px 17px;cursor:pointer;transition:.14s;display:flex;flex-direction:column;gap:8px;text-align:left}
+  .bereich-card:hover{transform:translateY(-2px);border-color:var(--blau);box-shadow:var(--schatten)}
+  .bereich-card strong{font-size:15.5px;font-weight:800;color:var(--text)}
+  .bereich-card p{font-size:12.5px;color:var(--muted);margin:0;line-height:1.45}
+  .bereich-card .meta{margin-top:auto;padding-top:8px;display:flex;justify-content:space-between;align-items:center;font-size:11px;color:var(--dim);font-weight:700}
+  .thema{background:var(--karte);border:1px solid var(--rand);border-left:4px solid var(--blau);border-radius:11px;
     padding:15px 17px;margin-bottom:10px;cursor:pointer;transition:.14s;display:flex;gap:14px;align-items:flex-start}
-  .thema:hover{transform:translateX(3px);box-shadow:var(--schatten);border-color:#c9dbe9}
+  .thema:hover{transform:translateX(3px);box-shadow:var(--schatten);border-color:var(--rand2)}
   .thema .ico{width:40px;height:40px;border-radius:10px;background:var(--blauhell);display:flex;align-items:center;
     justify-content:center;font-size:19px;flex:none}
   .thema .txt{flex:1;min-width:0}
-  .thema .txt strong{font-size:15px;font-weight:800}
+  .thema .txt strong{font-size:15px;font-weight:750;color:var(--text)}
   .thema .ziel{font-size:12.5px;color:var(--muted);margin-top:2px}
-  .thema .meta{font-size:11px;color:var(--muted);font-weight:700;margin-top:8px;display:flex;gap:12px;flex-wrap:wrap}
+  .thema .meta{font-size:11px;color:var(--dim);font-weight:700;margin-top:8px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
   .niveau{letter-spacing:2px;color:var(--gelb);font-size:11px}
-  .status{font-size:11px;font-weight:800;padding:3px 8px;border-radius:6px;background:#eef1f4;color:var(--muted)}
-  .status.fertig{background:#e6f4e8;color:#2f7a3c}
-  .status.arbeit{background:#fdf3dc;color:#96690c}
-  /* ---------- Lerntext & Grafik ---------- */
-  .lerntext{background:#fff;border:1px solid var(--rand);border-radius:12px;padding:22px;line-height:1.75}
-  .lerntext p{margin:0 0 10px}
-  .grafik{background:linear-gradient(180deg,#f7fbfe,#eef5fb);border:1px solid #dceaf4;border-radius:12px;
-    padding:8px;display:flex;justify-content:center;align-items:center;margin-bottom:16px;overflow:hidden}
-  .grafik svg{width:100%;max-width:420px;height:auto}
-  .beispiel{background:#f2f8f4;border-left:3px solid var(--tuerk);border-radius:0 9px 9px 0;padding:12px 15px;font-size:13.5px}
+  .status{font-size:11px;font-weight:700;padding:3px 9px;border-radius:6px;background:var(--sanft);color:var(--muted);white-space:nowrap}
+  .status.fertig{background:rgba(52,211,153,.14);color:var(--gruen)}
+  .status.arbeit{background:rgba(251,191,36,.14);color:var(--gelb)}
+  /* ---------- Mini-Erklärvideo & Strukturierter Lesetext ---------- */
+  .video-box{background:var(--svg-bg);border:1px solid var(--rand2);border-radius:12px;overflow:hidden;margin-bottom:18px}
+  .video-top{display:flex;align-items:center;justify-content:space-between;padding:9px 14px;background:var(--sanft);
+    border-bottom:1px solid var(--rand);font-size:11.5px;font-weight:700;color:var(--muted)}
+  .video-top .live-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--tuerk);margin-right:6px}
+  .grafik{background:var(--svg-bg);padding:12px;display:flex;justify-content:center;align-items:center;overflow:hidden}
+  .grafik svg{width:100%;max-width:520px;height:auto}
+  .video-sub{padding:12px 16px;border-top:1px solid var(--rand);background:var(--karte)}
+  .video-sub b{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.7px;color:var(--tuerk);margin-bottom:3px}
+  .video-sub p{margin:0;font-size:13.5px;color:var(--text)}
+  .video-ctrl{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:10px 14px;background:var(--sanft);border-top:1px solid var(--rand)}
+  .step-pill{font:inherit;font-size:11px;font-weight:700;padding:4px 10px;border-radius:7px;border:1px solid var(--rand2);
+    background:var(--karte);color:var(--muted);cursor:pointer}
+  .step-pill.aktiv{background:var(--blau2);border-color:var(--blau);color:#fff}
+  .video-bar{flex:1;min-width:80px;height:5px;background:var(--rand);border-radius:99px;overflow:hidden}
+  .video-bar i{display:block;height:100%;background:var(--tuerk);transition:width .3s}
+  .lerntext{background:var(--karte);border:1px solid var(--rand);border-radius:12px;padding:20px 22px;line-height:1.78}
+  .lerntext h3{margin:0 0 10px;color:var(--blau)}
+  .lerntext p{margin:0 0 11px;color:var(--text);font-size:15px}
+  .lerntext p:last-child{margin-bottom:0}
+  .merke-hl{background:var(--blauhell);color:var(--blau);padding:1px 5px;border-radius:4px;font-weight:700}
+  .beispiel{background:rgba(45,212,191,.09);border-left:3px solid var(--tuerk);border-radius:0 10px 10px 0;padding:13px 16px;font-size:13.8px}
   .bewegung-aus .anim{animation:none!important}
   @media(prefers-reduced-motion:reduce){.anim{animation:none!important}}
   .anim-punkt{animation:schweben 2.6s ease-in-out infinite}
   .anim-punkt:nth-child(2n){animation-delay:.4s}.anim-punkt:nth-child(3n){animation-delay:.9s}
-  @keyframes schweben{0%,100%{transform:translate(0,0)}50%{transform:translate(3px,-5px)}}
-  .anim-pfeil{animation:wandern 2.2s linear infinite}
-  @keyframes wandern{0%{opacity:.25;transform:translateX(-8px)}50%{opacity:1}100%{opacity:.25;transform:translateX(8px)}}
+  @keyframes schweben{0%,100%{transform:translate(0,0)}50%{transform:translate(4px,-6px)}}
+  .anim-pfeil{animation:wandern 2.1s linear infinite}
+  @keyframes wandern{0%{opacity:.3;transform:translateX(-7px)}50%{opacity:1}100%{opacity:.3;transform:translateX(7px)}}
   .anim-puls{animation:puls 2.4s ease-in-out infinite}
-  @keyframes puls{0%,100%{opacity:.55;transform:scale(.96)}50%{opacity:1;transform:scale(1.05)}}
-  .anim-ein{animation:einblenden .45s ease-out both}
-  @keyframes einblenden{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  @keyframes puls{0%,100%{opacity:.65;transform:scale(.97)}50%{opacity:1;transform:scale(1.04)}}
+  .anim-ein{animation:einblenden .4s ease-out both}
+  @keyframes einblenden{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
   /* ---------- Session ---------- */
-  .schritt{display:flex;gap:9px;align-items:center;font-size:11px;font-weight:800;color:var(--muted);
+  .schritt{display:flex;gap:9px;align-items:center;font-size:11px;font-weight:700;color:var(--muted);
     text-transform:uppercase;letter-spacing:.8px;margin-bottom:14px}
-  .schritt b{background:var(--blau);color:#fff;width:23px;height:23px;border-radius:50%;display:inline-flex;
+  .schritt b{background:var(--blau2);color:#fff;width:23px;height:23px;border-radius:50%;display:inline-flex;
     align-items:center;justify-content:center;font-size:11px}
-  .coach{display:flex;gap:11px;align-items:center;background:var(--blauhell);border:1px solid #d5e7f5;
+  .coach{display:flex;gap:11px;align-items:center;background:var(--blauhell);border:1px solid rgba(91,155,255,.28);
     border-radius:11px;padding:11px 14px;margin-bottom:16px}
   .coach-avatar{width:38px;height:38px;flex:none}
-  .coach-text{font-size:13px;font-weight:600;line-height:1.45}
+  .coach-text{font-size:13px;font-weight:600;line-height:1.45;color:var(--text)}
   .coach-text b{display:block;font-size:10px;text-transform:uppercase;letter-spacing:.7px;color:var(--blau);margin-bottom:1px}
-  .frage{font-size:20px;font-weight:800;line-height:1.45;margin:6px 0 16px}
+  .frage{font-size:20px;font-weight:800;line-height:1.45;margin:6px 0 16px;color:var(--text)}
   .formate{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
-  .formate button{font:inherit;font-size:11.5px;font-weight:700;padding:6px 11px;border:1px solid var(--rand);
-    border-radius:99px;background:#fff;color:var(--muted);cursor:pointer}
-  .formate button.aktiv{background:var(--blau);border-color:var(--blau);color:#fff}
-  .formate button:disabled{opacity:.42;cursor:not-allowed}
+  .formate button{font:inherit;font-size:11.5px;font-weight:700;padding:6px 11px;border:1px solid var(--rand2);
+    border-radius:99px;background:var(--sanft);color:var(--muted);cursor:pointer}
+  .formate button.aktiv{background:var(--blau2);border-color:var(--blau);color:#fff}
+  .formate button:disabled{opacity:.38;cursor:not-allowed}
   .option{display:block;width:100%;text-align:left;font:inherit;font-size:14px;font-weight:600;padding:13px 15px;
-    border:1px solid var(--rand);border-bottom:3px solid #dde5ec;border-radius:10px;background:#fff;
-    cursor:pointer;margin-bottom:9px;color:var(--text)}
+    border:1px solid var(--rand2);border-radius:10px;background:var(--sanft);cursor:pointer;margin-bottom:9px;color:var(--text)}
   .option:hover{border-color:var(--blau);background:var(--blauhell)}
   .option.gewaehlt{border-color:var(--blau);background:var(--blauhell)}
   .chip{display:inline-block;font:inherit;font-size:13px;font-weight:700;padding:7px 11px;margin:0 6px 7px 0;
-    border:1px solid var(--rand);border-bottom:3px solid #dde5ec;border-radius:8px;background:#fff;cursor:pointer}
+    border:1px solid var(--rand2);border-radius:8px;background:var(--sanft);color:var(--text);cursor:pointer}
   .chip:hover{border-color:var(--blau)}
-  .chip.gebaut{background:var(--blauhell);border-color:var(--blau);color:var(--blau2)}
-  .baufläche{min-height:56px;border:2px dashed #d7e3ed;border-radius:10px;padding:10px;margin:12px 0;background:#fbfdff}
-  textarea,input[type=text],select{width:100%;font:inherit;font-size:14px;color:var(--text);background:#fff;
-    border:1px solid var(--rand);border-radius:9px;padding:11px 12px}
+  .chip.gebaut{background:var(--blauhell);border-color:var(--blau);color:var(--blau)}
+  .baufläche{min-height:56px;border:2px dashed var(--rand2);border-radius:10px;padding:10px;margin:12px 0;background:var(--input)}
+  textarea,input[type=text],select{width:100%;font:inherit;font-size:14px;color:var(--text);background:var(--input);
+    border:1px solid var(--rand2);border-radius:9px;padding:11px 12px}
   textarea{min-height:96px;resize:vertical}
-  textarea:focus,input:focus,select:focus{outline:2px solid #c6dff2;border-color:var(--blau)}
-  label{display:block;font-size:11px;font-weight:800;margin:14px 0 6px;color:var(--muted);text-transform:uppercase;letter-spacing:.6px}
-  canvas{width:100%;height:220px;border:2px dashed #d7e3ed;border-radius:10px;background:#fff;touch-action:none;cursor:crosshair}
+  textarea:focus,input:focus,select:focus{outline:2px solid var(--blauhell);border-color:var(--blau)}
+  label{display:block;font-size:11px;font-weight:700;margin:14px 0 6px;color:var(--muted);text-transform:uppercase;letter-spacing:.6px}
+  canvas{width:100%;height:220px;border:2px dashed var(--rand2);border-radius:10px;background:#fff;touch-action:none;cursor:crosshair}
   .antwortfeld{background:var(--sanft);border-left:3px solid var(--blau);padding:12px 14px;border-radius:0 9px 9px 0;margin:10px 0;white-space:pre-wrap}
   .feedback{border-radius:11px;padding:14px 16px;margin:12px 0;font-weight:600}
-  .feedback.gut{background:#eaf7ed;border:1px solid #c7e8cf;color:#256b34}
-  .feedback.schlecht{background:#fdeeee;border:1px solid #f4cccc;color:#a53832}
-  .feedback.neutral{background:var(--blauhell);border:1px solid #d5e7f5;color:#24557f}
-  .feedback.fast{background:#fdf6e3;border:1px solid #eedfb4;color:#7a5c10}
+  .feedback.gut{background:rgba(52,211,153,.13);border:1px solid rgba(52,211,153,.4);color:var(--gruen)}
+  .feedback.schlecht{background:rgba(248,113,113,.13);border:1px solid rgba(248,113,113,.4);color:var(--rot)}
+  .feedback.neutral{background:var(--blauhell);border:1px solid rgba(91,155,255,.35);color:var(--text)}
+  .feedback.fast{background:rgba(251,191,36,.13);border:1px solid rgba(251,191,36,.4);color:var(--gelb)}
   .feedback b{display:block;font-size:10.5px;text-transform:uppercase;letter-spacing:.7px;margin-bottom:5px}
   .kartezeile{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-bottom:1px solid var(--rand)}
   .kartezeile:last-child{border-bottom:0}
   .kartezeile .txt{flex:1;min-width:0}
-  .pfad{display:grid;grid-template-columns:repeat(auto-fill,minmax(106px,1fr));gap:14px 10px;padding:8px 0}
-  .knoten{width:auto;text-align:center;cursor:pointer;border:0;background:none;font:inherit;padding:4px 2px;border-radius:10px}
+  .pfad{display:grid;grid-template-columns:repeat(auto-fill,minmax(108px,1fr));gap:14px 10px;padding:8px 0}
+  .knoten{width:auto;text-align:center;cursor:pointer;border:0;background:none;font:inherit;padding:6px 4px;border-radius:10px;color:var(--text)}
   .knoten:hover{background:var(--sanft)}
-  .knoten .rund{width:62px;height:62px;margin:0 auto;border-radius:50%;display:flex;align-items:center;justify-content:center;
-    font-size:22px;font-weight:800;color:#fff;border-bottom:5px solid rgba(0,0,0,.15);transition:transform .12s}
+  .knoten .rund{width:58px;height:58px;margin:0 auto;border-radius:50%;display:flex;align-items:center;justify-content:center;
+    font-size:21px;font-weight:800;color:#fff;border-bottom:4px solid rgba(0,0,0,.28);transition:transform .12s}
   .knoten:hover .rund{transform:translateY(-3px)}
-  .knoten .name{font-size:11px;font-weight:800;margin-top:6px;text-transform:uppercase;letter-spacing:.3px;line-height:1.25}
-  .knoten .sub{font-size:10.5px;color:var(--muted);font-weight:700}
+  .knoten .name{font-size:11px;font-weight:700;margin-top:6px;text-transform:uppercase;letter-spacing:.3px;line-height:1.25}
+  .knoten .sub{font-size:10.5px;color:var(--dim);font-weight:700}
   .journal-eintrag{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--rand);font-size:13px}
   .journal-eintrag:last-child{border-bottom:0}
-  .journal-eintrag .zeit{color:var(--muted);font-size:11px;font-weight:700;white-space:nowrap;width:110px;flex:none}
-  .kbd{display:inline-block;font-size:10px;font-weight:800;padding:1px 5px;border-radius:4px;border:1px solid #d5dfe8;background:#f7f9fb;color:var(--muted);margin-left:4px;vertical-align:middle}
-  footer{max-width:1080px;margin:0 auto;padding:0 28px 36px;color:var(--muted);font-size:11px}
+  .journal-eintrag .zeit{color:var(--dim);font-size:11px;font-weight:700;white-space:nowrap;width:110px;flex:none}
+  .kbd{display:inline-block;font-size:10px;font-weight:700;padding:1px 5px;border-radius:4px;border:1px solid var(--rand2);background:var(--karte);color:var(--muted);margin-left:4px;vertical-align:middle}
+  footer{max-width:1100px;margin:0 auto;padding:0 28px 36px;color:var(--dim);font-size:11px}
   @media(max-width:900px){
     .shell{display:block}.side{width:100%;height:auto;position:static;border-right:0;border-bottom:1px solid var(--rand)}
-    .side-scroll{max-height:250px}.topbar{padding:11px 16px}main{padding:18px 14px 60px}
+    .side-scroll{max-height:260px}.topbar{padding:11px 16px}main{padding:18px 14px 60px}
     .grid,.grid2{grid-template-columns:1fr}.stats{font-size:11px;gap:9px}.kbd{display:none}
   }
   @media print{
-    .side,.topbar,footer,.btn,.formate,.coach{display:none!important}
+    .side,.topbar,footer,.btn,.formate,.coach,.video-ctrl{display:none!important}
     .shell{display:block}main{padding:0;max-width:none}.box{box-shadow:none;break-inside:avoid}
+    [data-theme="dark"]{--bg:#fff;--karte:#fff;--sanft:#f8fafc;--text:#111;--muted:#444;--rand:#ccc}
   }
 </style>
 </head>
@@ -183,27 +229,33 @@
   <aside class="side">
     <div class="brand">
       <svg width="32" height="32" viewBox="0 0 40 40" aria-hidden="true">
-        <rect x="3" y="8" width="34" height="27" rx="9" fill="#2f6da8"/>
-        <rect x="3" y="8" width="34" height="27" rx="9" fill="none" stroke="#24557f" stroke-width="2"/>
-        <circle cx="14" cy="20" r="6" fill="#fff"/><circle cx="26" cy="20" r="6" fill="#fff"/>
-        <circle cx="15" cy="21" r="2.6" fill="#26313b"/><circle cx="25" cy="21" r="2.6" fill="#26313b"/>
-        <path d="M15 29 Q20 33 25 29" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-        <path d="M20 8 L20 3" stroke="#24557f" stroke-width="3" stroke-linecap="round"/>
-        <circle cx="20" cy="2.5" r="2.5" fill="#e8a722"/>
+        <rect x="3" y="8" width="34" height="27" rx="9" fill="#3d7ef0"/>
+        <rect x="3" y="8" width="34" height="27" rx="9" fill="none" stroke="#5b9bff" stroke-width="1.6"/>
+        <circle cx="14" cy="20" r="5.5" fill="#fff"/><circle cx="26" cy="20" r="5.5" fill="#fff"/>
+        <circle cx="15" cy="20.5" r="2.4" fill="#0b0f17"/><circle cx="25" cy="20.5" r="2.4" fill="#0b0f17"/>
+        <path d="M15 29 Q20 33 25 29" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+        <path d="M20 8 L20 3" stroke="#5b9bff" stroke-width="2.8" stroke-linecap="round"/>
+        <circle cx="20" cy="2.5" r="2.4" fill="#2dd4bf"/>
       </svg>
-      <div>Lernpfad<small>für dich · Klasse 8</small></div>
+      <div>Lernpfad<small>Realschule 8 · WPFG I</small></div>
     </div>
     <div class="side-scroll">
-      <div class="side-label">Suche</div>
+      <div class="side-head"><div class="side-label">Suche</div></div>
       <input id="suche" type="text" placeholder="Thema oder Frage suchen …" autocomplete="off">
-      <div class="side-label">Bereiche</div>
+      <div class="side-head"><div class="side-label">Bereiche</div></div>
       <div id="bereichnav"></div>
-      <div class="side-label">Fächer</div>
+      <div class="side-head">
+        <div class="side-label" id="fachnav-label">Fächer · WPFG I</div>
+        <button class="pill-btn" id="wpfg-toggle" data-act="wpfg-toggle">Alle 22</button>
+      </div>
       <div id="fachnav"></div>
     </div>
     <div class="side-foot">
-      <button id="bewegung-toggle" data-act="bewegung">Bewegung: an</button>
-      <span>Lokal im Browser · kein Konto · kein Upload</span>
+      <div class="side-foot-row">
+        <button id="theme-toggle" data-act="theme">Design: Dunkel</button>
+        <button id="bewegung-toggle" data-act="bewegung">Bewegung: an</button>
+      </div>
+      <span>Offline im Browser · lokal gespeichert</span>
     </div>
   </aside>
 
@@ -219,7 +271,7 @@
     <main id="app"></main>
   </div>
 </div>
-<footer>Alle Daten bleiben in diesem Browser. Keine externen Dienste, keine Werbung, keine Noten. Fortschritt unter „Daten" exportieren.</footer>
+<footer>Alle Lerndaten bleiben lokal in diesem Browser (localStorage). Unter „Daten" kannst du jederzeit ein JSON-Backup sichern oder übertragen.</footer>
 
 <script id="stoff-data" type="application/json">{{STOFF_JSON}}</script>
 <script>
@@ -232,12 +284,13 @@ const KEY = 'lernpfad.v2';
 const STUFEN = [1,3,7,14,30];
 const app = document.getElementById('app');
 let memState = null, meldung = '', speicherFehler = '', skizzeEnde = null;
+let vidStep = 0, vidPlaying = false, vidTimer = null;
 
 function isPlainObj(x){ return !!x && typeof x === 'object' && !Array.isArray(x); }
 function sicheresBild(u){ return (typeof u === 'string' && /^data:image\/(png|jpeg|jpg|gif|webp);base64,[a-z0-9+/=]+$/i.test(u.trim())) ? u.trim() : ''; }
 function normalisieren(d){
   if(!isPlainObj(d)) return leer();
-  const out = {
+  return {
     version: 2,
     fortschritt: isPlainObj(d.fortschritt) ? d.fortschritt : {},
     luecken: Array.isArray(d.luecken) ? d.luecken.filter(function(l){ return isPlainObj(l) && typeof l.cardId === 'string'; }) : [],
@@ -251,9 +304,10 @@ function normalisieren(d){
     journal: Array.isArray(d.journal) ? d.journal.filter(function(e){ return isPlainObj(e) && typeof e.frage === 'string'; }) : [],
     xp: (typeof d.xp === 'number' && isFinite(d.xp) && d.xp >= 0) ? d.xp : 0,
     bewegung: typeof d.bewegung === 'boolean' ? d.bewegung : true,
+    theme: (d.theme === 'light' || d.theme === 'dark') ? d.theme : 'dark',
+    nurWpfg1: typeof d.nurWpfg1 === 'boolean' ? d.nurWpfg1 : true,
     erstellt: typeof d.erstellt === 'string' ? d.erstellt : heute()
   };
-  return out;
 }
 function laden(){ try{ const s=localStorage.getItem(KEY); if(s) return normalisieren(JSON.parse(s)); }catch(e){} return memState?normalisieren(JSON.parse(JSON.stringify(memState))):null; }
 function speichern(s){
@@ -267,7 +321,7 @@ function heute(){ return iso(new Date()); }
 function uhrzeit(){ const d=new Date(); return String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0'); }
 function plusTage(n){ const d=new Date(); d.setDate(d.getDate()+n); return iso(d); }
 function datumLang(){ return new Date().toLocaleDateString('de-DE',{weekday:'long',day:'numeric',month:'long',year:'numeric'}); }
-function leer(){ return {version:2,fortschritt:{},luecken:[],eigene:[],tage:{},journal:[],xp:0,bewegung:true,erstellt:heute()}; }
+function leer(){ return {version:2,fortschritt:{},luecken:[],eigene:[],tage:{},journal:[],xp:0,bewegung:true,theme:'dark',nurWpfg1:true,erstellt:heute()}; }
 let S = laden() || leer();
 
 function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
@@ -276,6 +330,7 @@ function shuffle(a){ a=a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.fl
 function fach(id){ return STOFF.faecher.find(function(f){return f.id===id;}); }
 function fachName(id){ const f=fach(id); return f?f.name:id; }
 function thema(fid,tid){ const f=fach(fid); return f?f.themen.find(function(t){return t.id===tid;}):null; }
+function bereichVon(fid,bid){ const f=fach(fid); return f&&f.bereiche?f.bereiche.find(function(b){return b.id===bid;}):null; }
 function symb(fid){
   return {
     physik:'⚛',mathematik:'∑',deutsch:'✎',geschichte:'⌛',geographie:'🌎',biologie:'🧬',chemie:'⚗',
@@ -292,11 +347,15 @@ function alleKarten(){
   STOFF.faecher.forEach(function(f){ f.karten.forEach(function(k){
     out.push(Object.assign({},k,{fach:f.id,fachName:f.name,farbe:f.farbe,eigen:false}));
   }); });
-  S.eigene.forEach(function(k){ out.push(Object.assign({},k,{fachName:fachName(k.fach),farbe:'#72808d',eigen:true,topic:'eigen',thema:'Meine Karten'})); });
+  S.eigene.forEach(function(k){ out.push(Object.assign({},k,{fachName:fachName(k.fach),farbe:'#64748b',eigen:true,topic:'eigen',thema:'Meine Karten'})); });
   return out;
 }
 function karteById(id){ return alleKarten().find(function(k){return k.id===id;}); }
 function kartenVonThema(fid,tid){ return alleKarten().filter(function(k){return k.fach===fid&&k.topic===tid;}); }
+function kartenVonBereich(fid,bid){
+  const b=bereichVon(fid,bid); if(!b) return [];
+  return alleKarten().filter(function(k){return k.fach===fid&&b.topics.indexOf(k.topic)>=0;});
+}
 function stand(id){ return S.fortschritt[id]||{level:0,due:heute(),richtig:0,falsch:0,neu:true}; }
 function faellig(pool){ const h=heute(); return (pool||alleKarten()).filter(function(k){return stand(k.id).due<=h;}); }
 function offeneLuecken(){ return S.luecken.filter(function(l){return !l.geschlossen;}); }
@@ -316,7 +375,7 @@ function bauQueue(n,fid,tid){
 }
 
 /* ===================== Zustand ===================== */
-let view='heute', fachId=null, themaId=null, suchbegriff='', fachSuch='', resetSicher=false, bildDaten='';
+let view='heute', fachId=null, bereichId=null, themaId=null, suchbegriff='', fachSuch='', resetSicher=false, bildDaten='';
 let sess=null, probe=null;
 const BEREICHE=[
  {id:'heute',name:'Heute',ico:'▦'},{id:'lernen',name:'Fächer & Themen',ico:'▤'},
@@ -324,129 +383,360 @@ const BEREICHE=[
  {id:'probe',name:'Probe-Arbeit',ico:'✎'},{id:'import',name:'Mitschrieb',ico:'＋'},
  {id:'daten',name:'Daten',ico:'⚙'}
 ];
-function setView(v){ view=v; meldung=''; resetSicher=false; render(); window.scrollTo(0,0); }
+function stopVideo(){
+  vidPlaying=false;
+  if(vidTimer&&typeof clearTimeout==='function'){ clearTimeout(vidTimer); vidTimer=null; }
+}
+function setView(v){ stopVideo(); vidStep=0; view=v; meldung=''; resetSicher=false; render(); window.scrollTo(0,0); }
 function sage(t){ meldung=t; render(); }
 
-/* ===================== Maskottchen & Grafiken ===================== */
-const MASCOT='<svg viewBox="0 0 40 40" width="38" height="38" aria-hidden="true"><rect x="3" y="8" width="34" height="27" rx="9" fill="#2f6da8"/><circle cx="14" cy="20" r="6" fill="#fff"/><circle cx="26" cy="20" r="6" fill="#fff"/><circle cx="15" cy="21" r="2.6" fill="#26313b"/><circle cx="25" cy="21" r="2.6" fill="#26313b"/><path d="M15 29 Q20 33 25 29" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M20 8 L20 3" stroke="#24557f" stroke-width="3" stroke-linecap="round"/><circle cx="20" cy="2.5" r="2.5" fill="#e8a722"/></svg>';
+/* ===================== Maskottchen, Mini-Erklärvideo & Hochwertige SVGs ===================== */
+const MASCOT='<svg viewBox="0 0 40 40" width="38" height="38" aria-hidden="true"><rect x="3" y="8" width="34" height="27" rx="9" fill="#3d7ef0"/><circle cx="14" cy="20" r="5.5" fill="#fff"/><circle cx="26" cy="20" r="5.5" fill="#fff"/><circle cx="15" cy="20.5" r="2.4" fill="#0b0f17"/><circle cx="25" cy="20.5" r="2.4" fill="#0b0f17"/><path d="M15 29 Q20 33 25 29" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M20 8 L20 3" stroke="#5b9bff" stroke-width="2.8" stroke-linecap="round"/><circle cx="20" cy="2.5" r="2.4" fill="#2dd4bf"/></svg>';
 function coach(text){
   return '<div class="coach anim-ein"><div class="coach-avatar">'+MASCOT+'</div><div class="coach-text"><b>Lernbegleiter</b>'+esc(text)+'</div></div>';
 }
-function grafik(id,titel){
-  const B='#2f6da8', G='#3fa34d', O='#e8a722', T='#2f8f83', R='#d4544c';
+
+function grafik(id,titel,step){
+  const s=(typeof step==='number'?step:0);
+  const B='var(--blau)', G='var(--gruen)', O='var(--gelb)', T='var(--tuerk)', R='var(--rot)', C='var(--svg-card)', GR='var(--svg-grid)', TX='var(--svg-txt)';
+  const hl=function(idx){ return s===idx?' stroke="'+O+'" stroke-width="2.6"':''; };
   let inner='', cap='';
-  const punkte=function(n,c,r){ let s=''; for(let i=0;i<n;i++){ const x=28+(i*47)%270, y=34+((i*37)%95);
-    s+='<circle class="anim anim-punkt" cx="'+x+'" cy="'+y+'" r="'+(r||7)+'" fill="'+c+'" opacity=".85"/>'; } return s; };
+
   switch(id){
-    case 'teilchen': case 'zelle': case 'virus': case 'atom': case 'stoffe':
-      inner=punkte(14,B,7)+'<text x="160" y="150" text-anchor="middle" font-size="11" fill="#72808d">Teilchen bewegen sich ständig</text>'; cap='Teilchenmodell'; break;
-    case 'konvektion': case 'monsun': case 'kette': case 'strahlung': case 'leitung': case 'flamme':
-      inner='<rect x="20" y="28" width="280" height="104" rx="14" fill="#fff" stroke="#dceaf4"/>'+
-        '<path d="M60 110 Q100 40 160 70 T260 60" stroke="'+T+'" stroke-width="4" fill="none" stroke-dasharray="9 7"/>'+
-        '<g class="anim anim-pfeil"><path d="M250 55 l14 5 l-14 5" fill="'+T+'"/></g>'+
-        '<g class="anim anim-pfeil" style="animation-delay:.7s"><path d="M70 112 l-14 -5 l14 -5" fill="'+B+'"/></g>'+
-        '<circle cx="60" cy="112" r="12" fill="'+R+'" opacity=".8"/><circle cx="260" cy="58" r="12" fill="'+O+'" opacity=".8"/>'+
-        '<text x="160" y="150" text-anchor="middle" font-size="11" fill="#72808d">Energie fließt von warm nach kalt</text>'; cap='Energie & Kreislauf'; break;
-    case 'thermometer': case 'energie': case 'trennung': case 'labor': case 'reaktion':
-      inner='<rect x="146" y="24" width="28" height="96" rx="14" fill="#fff" stroke="#cfdde8" stroke-width="2"/>'+
-        '<rect class="anim anim-puls" x="153" y="70" width="14" height="46" rx="7" fill="'+R+'"/>'+
-        '<circle cx="160" cy="122" r="17" fill="'+R+'"/>'+
-        '<text x="196" y="60" font-size="12" fill="#72808d">heiß</text><text x="196" y="115" font-size="12" fill="#72808d">kalt</text>'+
-        '<text x="160" y="152" text-anchor="middle" font-size="11" fill="#72808d">Messen / Energie ändert sich</text>'; cap='Messung & Energie'; break;
-    case 'versuch': case 'immun': case 'argument': case 'korrektur': case 'vortrag': case 'methode':
-      inner=['Aufbau','Beobachtung','Auswertung','Deutung'].map(function(w,i){
-        return '<g class="anim anim-ein" style="animation-delay:'+(i*.12)+'s"><rect x="'+(14+i*77)+'" y="58" width="68" height="46" rx="9" fill="'+(i===0?B:i===1?T:i===2?O:G)+'" opacity=".9"/>'+
-          '<text x="'+(48+i*77)+'" y="86" text-anchor="middle" font-size="10" fill="#fff" font-weight="700">'+w+'</text></g>'+
-          (i<3?'<path class="anim anim-pfeil" d="M'+(84+i*77)+' 81 l8 0" stroke="#72808d" stroke-width="3"/>':'');
-      }).join('')+'<text x="160" y="138" text-anchor="middle" font-size="11" fill="#72808d">Erst beschreiben, dann deuten</text>'; cap='Schritt für Schritt'; break;
-    case 'gerade': case 'baum': case 'viereck': case 'drehung': case 'koerper': case 'formel': case 'waage': case 'bruch': case 'rechnen':
-      inner='<rect x="20" y="18" width="280" height="120" rx="10" fill="#fff" stroke="#dceaf4"/>'+
-        '<path d="M20 118 H300 M40 18 V138" stroke="#cfdde8" stroke-width="1.5"/>'+
-        '<path class="anim anim-ein" d="M40 118 L270 38" stroke="'+B+'" stroke-width="3.5" fill="none"/>'+
-        '<circle cx="155" cy="78" r="6" fill="'+R+'"/>'+
-        '<text x="160" y="154" text-anchor="middle" font-size="11" fill="#72808d">Zusammenhang & Berechnung</text>'; cap='Darstellung & Zusammenhang'; break;
-    case 'zeitstrahl': case 'karte': case 'quelle': case 'fabrik': case 'stadt': case 'plantage':
-      inner='<path d="M24 82 H296" stroke="#cfdde8" stroke-width="4" stroke-linecap="round"/>'+
-        ['1776','1789','1815','1848','1871'].map(function(j,i){
-          const x=40+i*60; return '<circle class="anim anim-puls" style="animation-delay:'+(i*.2)+'s" cx="'+x+'" cy="82" r="9" fill="'+(i%2?T:B)+'"/>'+
-            '<text x="'+x+'" y="110" text-anchor="middle" font-size="10" fill="#72808d">'+j+'</text>';
-        }).join('')+'<text x="160" y="146" text-anchor="middle" font-size="11" fill="#72808d">Ursache → Ereignis → Folge</text>'; cap='Zeit & Raum'; break;
-    case 'text': case 'sprache': case 'zeitung':
-      inner='<rect x="34" y="22" width="252" height="110" rx="10" fill="#fff" stroke="#dceaf4"/>'+
-        '<rect x="52" y="38" width="110" height="10" rx="4" fill="'+B+'" opacity=".85"/>'+
-        [0,1,2].map(function(i){ return '<rect x="52" y="'+(60+i*18)+'" width="'+(210-i*26)+'" height="7" rx="3" fill="'+(i===0?T:'#dbe6ef')+'"/>'; }).join('')+
-        '<text x="160" y="152" text-anchor="middle" font-size="11" fill="#72808d">Kernaussage · Sprache · Beleg</text>'; cap='Text & Sprache'; break;
+    /* --- Physik --- */
+    case 'teilchen': case 'stoffe':
+      inner='<rect x="14" y="18" width="110" height="116" rx="10" fill="'+C+'" stroke="'+GR+'"'+(s===0?' stroke-width="2.5"':'')+'/>'+
+        '<rect x="145" y="18" width="110" height="116" rx="10" fill="'+C+'" stroke="'+GR+'"'+(s===1?' stroke-width="2.5"':'')+'/>'+
+        '<rect x="276" y="18" width="110" height="116" rx="10" fill="'+C+'" stroke="'+GR+'"'+(s>=2?' stroke-width="2.5"':'')+'/>'+
+        [0,1,2,3,4,5,6,7,8].map(function(i){ return '<circle cx="'+(42+(i%3)*26)+'" cy="'+(44+Math.floor(i/3)*26)+'" r="8" fill="'+B+'"/>'; }).join('')+
+        [0,1,2,3,4,5,6,7].map(function(i){ return '<circle class="anim anim-punkt" cx="'+(166+(i*29)%72)+'" cy="'+(42+(i*23)%72)+'" r="7.5" fill="'+T+'"/>'; }).join('')+
+        [0,1,2,3,4].map(function(i){ return '<circle class="anim anim-punkt" cx="'+(296+(i*37)%76)+'" cy="'+(38+(i*41)%78)+'" r="7" fill="'+O+'"/>'; }).join('')+
+        '<text x="69" y="150" text-anchor="middle" font-size="11" fill="'+TX+'" font-weight="700">Fest (Gitter)</text>'+
+        '<text x="200" y="150" text-anchor="middle" font-size="11" fill="'+TX+'" font-weight="700">Flüssig (verschiebbar)</text>'+
+        '<text x="331" y="150" text-anchor="middle" font-size="11" fill="'+TX+'" font-weight="700">Gas (frei &amp; schnell)</text>';
+      cap='Teilchenmodell: Fest · Flüssig · Gas'; break;
+
+    case 'anomalie':
+      inner='<rect x="24" y="18" width="352" height="122" rx="12" fill="'+C+'" stroke="'+GR+'"/>'+
+        '<path d="M55 112 H345 M65 30 V120" stroke="'+GR+'" stroke-width="1.5"/>'+
+        '<path d="M75 56 Q165 112 195 106 T335 46" stroke="'+B+'" stroke-width="3.5" fill="none"/>'+
+        '<circle class="anim anim-puls" cx="190" cy="107" r="7" fill="'+T+'"/>'+
+        '<line x1="190" y1="34" x2="190" y2="112" stroke="'+T+'" stroke-dasharray="4 4" stroke-width="1.5"/>'+
+        '<text x="190" y="29" text-anchor="middle" font-size="11" fill="'+T+'" font-weight="800">+4 °C: kleinstes Volumen / max. Dichte</text>'+
+        '<text x="108" y="84" font-size="10.5" fill="'+B+'" font-weight="700">0 °C (Eis schwimmt)</text>'+
+        '<text x="305" y="76" text-anchor="middle" font-size="10.5" fill="'+O+'" font-weight="700">ab +4 °C Ausdehnung</text>'+
+        '<text x="200" y="154" text-anchor="middle" font-size="11" fill="'+TX+'">Anomalie des Wassers zwischen 0 °C und +4 °C</text>';
+      cap='Anomalie des Wassers'; break;
+
+    case 'kraftwandler':
+      inner='<rect x="22" y="20" width="356" height="122" rx="12" fill="'+C+'" stroke="'+GR+'"/>'+
+        '<polygon points="180,118 164,92 196,92" fill="'+O+'"/>'+
+        '<line x1="60" y1="88" x2="320" y2="88" stroke="'+B+'" stroke-width="6" stroke-linecap="round"/>'+
+        '<rect x="266" y="58" width="36" height="28" rx="5" fill="'+R+'" opacity=".88"/>'+
+        '<text x="284" y="76" text-anchor="middle" font-size="11" fill="#fff" font-weight="800">F₂</text>'+
+        '<path class="anim anim-pfeil" d="M84 52 V80" stroke="'+G+'" stroke-width="4" stroke-linecap="round"/>'+
+        '<polygon points="77,74 91,74 84,84" fill="'+G+'"/>'+
+        '<text x="84" y="45" text-anchor="middle" font-size="11" fill="'+G+'" font-weight="800">F₁ (Kraftarm l₁)</text>'+
+        '<text x="235" y="108" text-anchor="middle" font-size="10.5" fill="'+TX+'">Lastarm l₂</text>'+
+        '<text x="200" y="155" text-anchor="middle" font-size="11" fill="'+TX+'" font-weight="700">Hebelgesetz: F₁ · l₁ = F₂ · l₂ · Arbeit W bleibt gleich</text>';
+      cap='Kraftwandler & Hebelgesetz'; break;
+
+    case 'elektrostatik':
+      inner='<rect x="20" y="20" width="360" height="122" rx="12" fill="'+C+'" stroke="'+GR+'"/>'+
+        '<rect x="44" y="54" width="96" height="32" rx="14" fill="'+B+'" opacity=".9"/>'+
+        '<text x="92" y="74" text-anchor="middle" font-size="13" fill="#fff" font-weight="800">− − − −</text>'+
+        '<rect x="226" y="46" width="128" height="48" rx="12" fill="'+T+'" opacity=".2" stroke="'+T+'" stroke-width="2"/>'+
+        '<text x="252" y="75" font-size="14" fill="'+R+'" font-weight="800">+ +</text>'+
+        '<text x="316" y="75" font-size="14" fill="'+B+'" font-weight="800">− −</text>'+
+        '<path class="anim anim-pfeil" d="M150 70 H214" stroke="'+O+'" stroke-width="2.5" stroke-dasharray="5 4"/>'+
+        '<text x="200" y="154" text-anchor="middle" font-size="11" fill="'+TX+'" font-weight="700">Elektrisches Feld verschiebt freie Elektronen (Influenz)</text>';
+      cap='Elektrostatik & Influenz'; break;
+
+    case 'stromkreis':
+      inner='<rect x="20" y="18" width="360" height="124" rx="12" fill="'+C+'" stroke="'+GR+'"/>'+
+        '<rect x="76" y="42" width="248" height="76" rx="14" fill="none" stroke="'+B+'" stroke-width="3.5"/>'+
+        '<rect x="58" y="64" width="36" height="32" rx="6" fill="'+O+'"/>'+
+        '<text x="76" y="84" text-anchor="middle" font-size="11" fill="#0b0f17" font-weight="800">+ −</text>'+
+        '<circle cx="200" cy="42" r="16" fill="'+C+'" stroke="'+T+'" stroke-width="2.5"/>'+
+        '<text x="200" y="46" text-anchor="middle" font-size="12" fill="'+T+'" font-weight="800">A</text>'+
+        '<circle class="anim anim-puls" cx="324" cy="80" r="16" fill="'+G+'" opacity=".85"/>'+
+        '<text x="324" y="84" text-anchor="middle" font-size="11" fill="#0b0f17" font-weight="800">💡</text>'+
+        '<path class="anim anim-pfeil" d="M126 42 H166" stroke="'+T+'" stroke-width="3"/>'+
+        '<text x="200" y="154" text-anchor="middle" font-size="11" fill="'+TX+'" font-weight="700">Amperemeter in Reihe · I = Q / t (Ampere)</text>';
+      cap='Stromkreis & Stromstärke'; break;
+
+    case 'thermometer': case 'messung': case 'energie':
+      inner='<rect x="24" y="18" width="352" height="124" rx="12" fill="'+C+'" stroke="'+GR+'"/>'+
+        '<rect x="74" y="32" width="28" height="84" rx="14" fill="'+C+'" stroke="'+GR+'" stroke-width="2"/>'+
+        '<rect class="anim anim-puls" x="81" y="62" width="14" height="48" rx="7" fill="'+R+'"/>'+
+        '<circle cx="88" cy="112" r="15" fill="'+R+'"/>'+
+        '<text x="128" y="54" font-size="11.5" fill="'+O+'" font-weight="700">100 °C · 373 K</text>'+
+        '<text x="128" y="82" font-size="11.5" fill="'+T+'" font-weight="700">20 °C · 293 K</text>'+
+        '<text x="128" y="110" font-size="11.5" fill="'+B+'" font-weight="700">0 °C · 273 K</text>'+
+        '<rect x="244" y="38" width="108" height="82" rx="10" fill="rgba(91,155,255,.12)" stroke="'+B+'"/>'+
+        '<text x="298" y="68" text-anchor="middle" font-size="12" fill="'+B+'" font-weight="800">W = F · s</text>'+
+        '<text x="298" y="90" text-anchor="middle" font-size="12" fill="'+T+'" font-weight="800">P = W / t</text>'+
+        '<text x="298" y="109" text-anchor="middle" font-size="11" fill="'+O+'" font-weight="700">η = E_nutz / E_zu</text>'+
+        '<text x="200" y="155" text-anchor="middle" font-size="11" fill="'+TX+'">Messen · Umrechnen · Energiebilanz</text>';
+      cap='Messung & Energie'; break;
+
+    case 'leitung': case 'konvektion': case 'strahlung': case 'flamme': case 'monsun': case 'kette':
+      inner='<rect x="20" y="18" width="360" height="124" rx="12" fill="'+C+'" stroke="'+GR+'"/>'+
+        '<circle cx="76" cy="96" r="22" fill="'+R+'" opacity=".85"/>'+
+        '<text x="76" y="100" text-anchor="middle" font-size="11" fill="#fff" font-weight="800">Warm</text>'+
+        '<circle cx="324" cy="64" r="22" fill="'+B+'" opacity=".85"/>'+
+        '<text x="324" y="68" text-anchor="middle" font-size="11" fill="#fff" font-weight="800">Kalt</text>'+
+        '<path d="M104 86 Q190 36 296 62" stroke="'+O+'" stroke-width="4" fill="none" stroke-dasharray="8 6"/>'+
+        '<path class="anim anim-pfeil" d="M188 46 l14 2 l-10 9" fill="'+O+'"/>'+
+        '<path d="M296 76 Q200 120 104 104" stroke="'+T+'" stroke-width="3.5" fill="none" stroke-dasharray="6 5"/>'+
+        '<text x="200" y="154" text-anchor="middle" font-size="11" fill="'+TX+'" font-weight="700">Leitung (Teilchenstoß) · Strömung (Materie) · Strahlung (Vakuum)</text>';
+      cap='Wärmetransport & Strömung'; break;
+
+    /* --- Mathematik --- */
+    case 'gerade': case 'koordinaten': case 'rechnen': case 'formel': case 'bruch': case 'waage':
+      inner='<rect x="24" y="16" width="352" height="126" rx="12" fill="'+C+'" stroke="'+GR+'"/>'+
+        '<path d="M44 114 H356 M120 24 V134" stroke="'+GR+'" stroke-width="1.8"/>'+
+        '<path class="anim anim-ein" d="M56 126 L328 34" stroke="'+B+'" stroke-width="3.5" fill="none"/>'+
+        '<path d="M168 88 H248 V61" stroke="'+T+'" stroke-width="2.5" stroke-dasharray="5 3" fill="none"/>'+
+        '<text x="208" y="104" text-anchor="middle" font-size="11" fill="'+T+'" font-weight="700">Δx</text>'+
+        '<text x="262" y="78" font-size="11" fill="'+O+'" font-weight="700">Δy</text>'+
+        '<circle cx="120" cy="104" r="5.5" fill="'+R+'"/>'+
+        '<text x="132" y="102" font-size="10.5" fill="'+R+'" font-weight="700">t (y-Achse)</text>'+
+        '<text x="290" y="34" font-size="11.5" fill="'+B+'" font-weight="800">y = m·x + t</text>'+
+        '<text x="200" y="155" text-anchor="middle" font-size="11" fill="'+TX+'">Steigungsdreieck · Äquivalenz · Extremwert</text>';
+      cap='Funktionen, Gleichungen & Terme'; break;
+
+    case 'viereck': case 'drehung': case 'koerper':
+      inner='<rect x="20" y="18" width="360" height="124" rx="12" fill="'+C+'" stroke="'+GR+'"/>'+
+        '<polygon points="56,112 92,46 184,46 148,112" fill="rgba(91,155,255,.22)" stroke="'+B+'" stroke-width="2.5"/>'+
+        '<line x1="92" y1="46" x2="148" y2="112" stroke="'+T+'" stroke-dasharray="4 3" stroke-width="1.5"/>'+
+        '<circle cx="234" cy="82" r="4.5" fill="'+R+'"/>'+
+        '<text x="234" y="100" text-anchor="middle" font-size="10.5" fill="'+R+'" font-weight="700">Z</text>'+
+        '<path class="anim anim-puls" d="M262 56 A36 36 0 0 1 312 98" stroke="'+O+'" stroke-width="3" fill="none"/>'+
+        '<polygon points="312,98 302,91 316,86" fill="'+O+'"/>'+
+        '<text x="290" y="48" font-size="11" fill="'+O+'" font-weight="700">φ = +90°</text>'+
+        '<text x="200" y="154" text-anchor="middle" font-size="11" fill="'+TX+'" font-weight="700">Symmetrie · Drehung · Axialschnitt im Raum</text>';
+      cap='Geometrie & Raum'; break;
+
+    case 'baum':
+      inner='<rect x="20" y="18" width="360" height="124" rx="12" fill="'+C+'" stroke="'+GR+'"/>'+
+        '<circle cx="64" cy="80" r="9" fill="'+B+'"/>'+
+        '<line x1="73" y1="76" x2="174" y2="48" stroke="'+T+'" stroke-width="2.5"/>'+
+        '<line x1="73" y1="84" x2="174" y2="112" stroke="'+O+'" stroke-width="2.5"/>'+
+        '<circle cx="182" cy="48" r="8" fill="'+T+'"/><circle cx="182" cy="112" r="8" fill="'+O+'"/>'+
+        '<line x1="190" y1="45" x2="292" y2="34" stroke="'+G+'" stroke-width="2"/>'+
+        '<line x1="190" y1="51" x2="292" y2="62" stroke="'+R+'" stroke-width="2"/>'+
+        '<text x="122" y="54" font-size="10.5" fill="'+T+'" font-weight="700">p₁</text>'+
+        '<text x="242" y="33" font-size="10.5" fill="'+G+'" font-weight="700">p₂ → Pfadregel: p₁·p₂</text>'+
+        '<text x="200" y="154" text-anchor="middle" font-size="11" fill="'+TX+'" font-weight="700">Baumdiagramm &amp; Vierfeldertafel</text>';
+      cap='Daten & Zufall'; break;
+
+    /* --- Chemie & Biologie --- */
+    case 'atom': case 'zelle': case 'virus': case 'immun':
+      inner='<rect x="20" y="18" width="360" height="124" rx="12" fill="'+C+'" stroke="'+GR+'"/>'+
+        '<circle cx="122" cy="80" r="46" fill="none" stroke="'+B+'" stroke-width="2" stroke-dasharray="6 4"/>'+
+        '<circle cx="122" cy="80" r="27" fill="none" stroke="'+T+'" stroke-width="2"/>'+
+        '<circle class="anim anim-puls" cx="122" cy="80" r="12" fill="'+R+'"/>'+
+        '<circle class="anim anim-punkt" cx="122" cy="34" r="5" fill="'+O+'"/>'+
+        '<circle class="anim anim-punkt" cx="168" cy="80" r="5" fill="'+O+'"/>'+
+        '<text x="275" y="60" text-anchor="middle" font-size="12" fill="'+T+'" font-weight="800">Schlüssel-Schloss / Schalen</text>'+
+        '<text x="275" y="82" text-anchor="middle" font-size="11" fill="'+TX+'">Kern (+ Protonen, Neutronen)</text>'+
+        '<text x="275" y="100" text-anchor="middle" font-size="11" fill="'+O+'">Hülle (Valenzelektronen)</text>'+
+        '<text x="200" y="154" text-anchor="middle" font-size="11" fill="'+TX+'" font-weight="700">Aufbau · Wechselwirkung · Spezifische Erkennung</text>';
+      cap='Atom-, Zell- & Immunmodell'; break;
+
+    case 'labor': case 'trennung': case 'reaktion': case 'versuch': case 'methode':
+      inner='<rect x="20" y="18" width="360" height="124" rx="12" fill="'+C+'" stroke="'+GR+'"/>'+
+        ['1. Aufbau','2. Beobachtung','3. Messung','4. Deutung'].map(function(w,i){
+          const active=(s===i);
+          return '<g class="anim anim-ein" style="animation-delay:'+(i*.1)+'s">'+
+            '<rect x="'+(34+i*86)+'" y="50" width="76" height="54" rx="10" fill="'+(active?O:(i===0?B:i===1?T:i===2?B:G))+'" opacity="'+(active?'1':'.85')+'"/>'+
+            '<text x="'+(72+i*86)+'" y="81" text-anchor="middle" font-size="10.5" fill="#0b0f17" font-weight="800">'+w+'</text></g>';
+        }).join('')+
+        '<text x="200" y="154" text-anchor="middle" font-size="11" fill="'+TX+'" font-weight="700">Stoffebene vs. Teilchenebene · Edukte → Produkte</text>';
+      cap='Experiment & Reaktion'; break;
+
+    /* --- Englisch, Deutsch, Geschichte, Geographie, IT --- */
+    case 'englisch_grammar': case 'sprache': case 'text': case 'argument': case 'korrektur': case 'vortrag':
+      inner='<rect x="24" y="18" width="352" height="124" rx="12" fill="'+C+'" stroke="'+GR+'"/>'+
+        '<rect x="44" y="34" width="144" height="44" rx="8" fill="rgba(91,155,255,.16)" stroke="'+B+'"/>'+
+        '<text x="116" y="54" text-anchor="middle" font-size="11" fill="'+B+'" font-weight="800">Bedingung / These</text>'+
+        '<text x="116" y="70" text-anchor="middle" font-size="10.5" fill="'+TX+'">If + Past Perfect</text>'+
+        '<path class="anim anim-pfeil" d="M196 56 H220" stroke="'+T+'" stroke-width="3"/>'+
+        '<rect x="228" y="34" width="128" height="44" rx="8" fill="rgba(45,212,191,.16)" stroke="'+T+'"/>'+
+        '<text x="292" y="54" text-anchor="middle" font-size="11" fill="'+T+'" font-weight="800">Folge / Beleg</text>'+
+        '<text x="292" y="70" text-anchor="middle" font-size="10.5" fill="'+TX+'">would have + V₃</text>'+
+        '<rect x="44" y="92" width="312" height="34" rx="8" fill="'+C+'" stroke="'+GR+'"/>'+
+        '<text x="200" y="113" text-anchor="middle" font-size="11" fill="'+O+'" font-weight="700">Behauptung → Begründung → Beispiel / Zitat</text>'+
+        '<text x="200" y="155" text-anchor="middle" font-size="11" fill="'+TX+'">Satzbau · Zeitformen · Textanalyse</text>';
+      cap='Sprache & Grammatik'; break;
+
+    case 'zeitstrahl': case 'quelle': case 'fabrik':
+      inner='<rect x="20" y="18" width="360" height="124" rx="12" fill="'+C+'" stroke="'+GR+'"/>'+
+        '<path d="M40 78 H360" stroke="'+GR+'" stroke-width="4" stroke-linecap="round"/>'+
+        ['1776 USA','1789 FR','1815 Wien','1848 März','1871 Reich'].map(function(j,i){
+          const x=56+i*72, act=(s===i%4);
+          return '<circle class="anim anim-puls" cx="'+x+'" cy="78" r="'+(act?11:8.5)+'" fill="'+(act?O:(i%2?T:B))+'"/>'+
+            '<text x="'+x+'" y="106" text-anchor="middle" font-size="10" fill="'+TX+'" font-weight="700">'+j+'</text>';
+        }).join('')+
+        '<text x="200" y="154" text-anchor="middle" font-size="11" fill="'+TX+'" font-weight="700">Ursache → Ereignis → Wandel &amp; Folgen</text>';
+      cap='Geschichte & Quellen'; break;
+
+    case 'karte': case 'globus': case 'stadt': case 'plantage': case 'zeitung':
+      inner='<rect x="20" y="18" width="360" height="124" rx="12" fill="'+C+'" stroke="'+GR+'"/>'+
+        '<circle cx="116" cy="80" r="46" fill="rgba(91,155,255,.15)" stroke="'+B+'" stroke-width="2"/>'+
+        '<ellipse cx="116" cy="80" rx="22" ry="46" fill="none" stroke="'+T+'" stroke-width="1.5"/>'+
+        '<line x1="70" y1="80" x2="162" y2="80" stroke="'+T+'" stroke-width="1.5"/>'+
+        '<rect x="190" y="36" width="166" height="86" rx="10" fill="'+C+'" stroke="'+GR+'"/>'+
+        '<text x="273" y="60" text-anchor="middle" font-size="11.5" fill="'+B+'" font-weight="800">Naturraum &amp; Klima</text>'+
+        '<text x="273" y="82" text-anchor="middle" font-size="11" fill="'+T+'" font-weight="700">Stadt vs. Land · Migration</text>'+
+        '<text x="273" y="104" text-anchor="middle" font-size="11" fill="'+O+'" font-weight="700">Rohstoffe &amp; Globalisierung</text>'+
+        '<text x="200" y="154" text-anchor="middle" font-size="11" fill="'+TX+'" font-weight="700">Raumanalyse · USA · Kanada · Asien</text>';
+      cap='Geographie & Medien'; break;
+
     case 'computer':
-      inner='<rect x="64" y="24" width="192" height="92" rx="10" fill="#fff" stroke="#cfdde8" stroke-width="2"/>'+
-        '<rect x="78" y="38" width="76" height="8" rx="4" fill="'+B+'"/><rect x="92" y="54" width="108" height="8" rx="4" fill="'+T+'"/>'+
-        '<rect x="92" y="70" width="88" height="8" rx="4" fill="'+O+'"/><rect x="78" y="86" width="60" height="8" rx="4" fill="'+G+'"/>'+
-        '<rect x="135" y="118" width="50" height="10" rx="4" fill="#cfdde8"/>'+
-        '<text x="160" y="152" text-anchor="middle" font-size="11" fill="#72808d">Eingabe → Verarbeitung → Ausgabe</text>'; cap='Algorithmus & Daten'; break;
+      inner='<rect x="20" y="18" width="360" height="124" rx="12" fill="'+C+'" stroke="'+GR+'"/>'+
+        '<rect x="38" y="46" width="90" height="62" rx="9" fill="rgba(91,155,255,.18)" stroke="'+B+'"/>'+
+        '<text x="83" y="75" text-anchor="middle" font-size="11.5" fill="'+B+'" font-weight="800">Eingabe</text>'+
+        '<text x="83" y="92" text-anchor="middle" font-size="10" fill="'+TX+'">Daten / SQL</text>'+
+        '<path class="anim anim-pfeil" d="M134 77 H152" stroke="'+T+'" stroke-width="3"/>'+
+        '<rect x="156" y="46" width="94" height="62" rx="9" fill="rgba(45,212,191,.18)" stroke="'+T+'"/>'+
+        '<text x="203" y="75" text-anchor="middle" font-size="11.5" fill="'+T+'" font-weight="800">Verarbeitung</text>'+
+        '<text x="203" y="92" text-anchor="middle" font-size="10" fill="'+TX+'">Schleife / IF</text>'+
+        '<path class="anim anim-pfeil" d="M256 77 H274" stroke="'+O+'" stroke-width="3"/>'+
+        '<rect x="278" y="46" width="84" height="62" rx="9" fill="rgba(52,211,153,.18)" stroke="'+G+'"/>'+
+        '<text x="320" y="75" text-anchor="middle" font-size="11.5" fill="'+G+'" font-weight="800">Ausgabe</text>'+
+        '<text x="320" y="92" text-anchor="middle" font-size="10" fill="'+TX+'">Ergebnis</text>'+
+        '<text x="200" y="154" text-anchor="middle" font-size="11" fill="'+TX+'" font-weight="700">EVA-Prinzip · Tabellen · Datenbanken · Netze</text>';
+      cap='Informatik & Daten'; break;
+
     case 'geld': case 'recht':
-      inner='<line x1="160" y1="28" x2="160" y2="122" stroke="#72808d" stroke-width="3"/>'+
-        '<line x1="78" y1="54" x2="242" y2="54" stroke="'+B+'" stroke-width="4" stroke-linecap="round"/>'+
-        '<circle class="anim anim-puls" cx="78" cy="84" r="22" fill="'+T+'" opacity=".22"/><circle cx="78" cy="84" r="14" fill="'+T+'"/>'+
-        '<circle class="anim anim-puls" cx="242" cy="84" r="22" fill="'+O+'" opacity=".22"/><circle cx="242" cy="84" r="14" fill="'+O+'"/>'+
-        '<text x="160" y="150" text-anchor="middle" font-size="11" fill="#72808d">'+(id==='recht'?'Recht · Vertrag · Abwägung':'Kosten · Nutzen · Gleichgewicht')+'</text>'; cap='Wirtschaft & Recht'; break;
+      inner='<rect x="20" y="18" width="360" height="124" rx="12" fill="'+C+'" stroke="'+GR+'"/>'+
+        '<line x1="200" y1="32" x2="200" y2="118" stroke="'+GR+'" stroke-width="3"/>'+
+        '<line x1="108" y1="54" x2="292" y2="54" stroke="'+B+'" stroke-width="4" stroke-linecap="round"/>'+
+        '<circle class="anim anim-puls" cx="108" cy="84" r="22" fill="'+T+'" opacity=".22"/><circle cx="108" cy="84" r="14" fill="'+T+'"/>'+
+        '<circle class="anim anim-puls" cx="292" cy="84" r="22" fill="'+O+'" opacity=".22"/><circle cx="292" cy="84" r="14" fill="'+O+'"/>'+
+        '<text x="200" y="154" text-anchor="middle" font-size="11" fill="'+TX+'" font-weight="700">'+(id==='recht'?'Recht · Vertrag · Abwägung':'Kosten · Nutzen · Bilanz')+'</text>';
+      cap='Wirtschaft & Recht'; break;
+
     case 'glueck':
-      inner='<circle class="anim anim-puls" cx="122" cy="76" r="34" fill="'+T+'" opacity=".25"/><circle class="anim anim-puls" cx="198" cy="76" r="34" fill="'+B+'" opacity=".25"/>'+
-        '<circle cx="122" cy="76" r="22" fill="'+T+'" opacity=".85"/><circle cx="198" cy="76" r="22" fill="'+B+'" opacity=".85"/>'+
-        '<text x="160" y="150" text-anchor="middle" font-size="11" fill="#72808d">Ich · Gemeinschaft · Verantwortung</text>'; cap='Werte & Miteinander'; break;
+      inner='<rect x="20" y="18" width="360" height="124" rx="12" fill="'+C+'" stroke="'+GR+'"/>'+
+        '<circle class="anim anim-puls" cx="155" cy="78" r="36" fill="'+T+'" opacity=".22"/><circle class="anim anim-puls" cx="245" cy="78" r="36" fill="'+B+'" opacity=".22"/>'+
+        '<circle cx="155" cy="78" r="22" fill="'+T+'" opacity=".85"/><circle cx="245" cy="78" r="22" fill="'+B+'" opacity=".85"/>'+
+        '<text x="200" y="154" text-anchor="middle" font-size="11" fill="'+TX+'" font-weight="700">Ich · Gemeinschaft · Verantwortung</text>';
+      cap='Werte & Ethik'; break;
+
     case 'musik':
-      inner='<rect x="30" y="26" width="260" height="102" rx="12" fill="#fff" stroke="#dceaf4"/>'+
-        [48,64,80,96,112].map(function(y){ return '<line x1="48" y1="'+y+'" x2="272" y2="'+y+'" stroke="#dbe6ef" stroke-width="1.5"/>'; }).join('')+
-        '<circle class="anim anim-punkt" cx="104" cy="96" r="8" fill="'+B+'"/><line x1="112" y1="96" x2="112" y2="52" stroke="'+B+'" stroke-width="3"/>'+
-        '<circle class="anim anim-punkt" cx="164" cy="80" r="8" fill="'+T+'"/><line x1="172" y1="80" x2="172" y2="42" stroke="'+T+'" stroke-width="3"/>'+
-        '<circle class="anim anim-punkt" cx="224" cy="64" r="8" fill="'+O+'"/><line x1="232" y1="64" x2="232" y2="34" stroke="'+O+'" stroke-width="3"/>'+
-        '<text x="160" y="150" text-anchor="middle" font-size="11" fill="#72808d">Rhythmus · Melodie · Form</text>'; cap='Musik & Theorie'; break;
+      inner='<rect x="24" y="18" width="352" height="124" rx="12" fill="'+C+'" stroke="'+GR+'"/>'+
+        [48,64,80,96,112].map(function(y){ return '<line x1="48" y1="'+y+'" x2="352" y2="'+y+'" stroke="'+GR+'" stroke-width="1.5"/>'; }).join('')+
+        '<circle class="anim anim-punkt" cx="124" cy="96" r="8" fill="'+B+'"/><line x1="132" y1="96" x2="132" y2="52" stroke="'+B+'" stroke-width="3"/>'+
+        '<circle class="anim anim-punkt" cx="200" cy="80" r="8" fill="'+T+'"/><line x1="208" y1="80" x2="208" y2="42" stroke="'+T+'" stroke-width="3"/>'+
+        '<circle class="anim anim-punkt" cx="276" cy="64" r="8" fill="'+O+'"/><line x1="284" y1="64" x2="284" y2="34" stroke="'+O+'" stroke-width="3"/>'+
+        '<text x="200" y="154" text-anchor="middle" font-size="11" fill="'+TX+'" font-weight="700">Rhythmus · Melodie · Akkorde &amp; Form</text>';
+      cap='Musik & Theorie'; break;
+
     case 'bild': case 'stoff':
-      inner='<rect x="38" y="24" width="110" height="106" rx="8" fill="'+B+'" opacity=".18" stroke="'+B+'" stroke-width="2"/>'+
-        '<rect x="172" y="24" width="110" height="50" rx="8" fill="'+O+'" opacity=".25" stroke="'+O+'" stroke-width="2"/>'+
-        '<rect x="172" y="80" width="110" height="50" rx="8" fill="'+T+'" opacity=".25" stroke="'+T+'" stroke-width="2"/>'+
-        '<circle class="anim anim-ein" cx="93" cy="77" r="24" fill="'+R+'" opacity=".75"/>'+
-        '<text x="160" y="152" text-anchor="middle" font-size="11" fill="#72808d">'+(id==='stoff'?'Muster · Kontrast · Verarbeitung':'Komposition · Kontrast · Raum')+'</text>'; cap='Gestaltung'; break;
+      inner='<rect x="20" y="18" width="360" height="124" rx="12" fill="'+C+'" stroke="'+GR+'"/>'+
+        '<rect x="46" y="30" width="130" height="100" rx="8" fill="rgba(91,155,255,.18)" stroke="'+B+'" stroke-width="2"/>'+
+        '<rect x="196" y="30" width="154" height="44" rx="8" fill="rgba(251,191,36,.18)" stroke="'+O+'" stroke-width="2"/>'+
+        '<rect x="196" y="86" width="154" height="44" rx="8" fill="rgba(45,212,191,.18)" stroke="'+T+'" stroke-width="2"/>'+
+        '<circle class="anim anim-ein" cx="111" cy="80" r="25" fill="'+R+'" opacity=".8"/>'+
+        '<text x="200" y="154" text-anchor="middle" font-size="11" fill="'+TX+'" font-weight="700">'+(id==='stoff'?'Muster · Kontrast · Verarbeitung':'Komposition · Perspektive · Kontrast')+'</text>';
+      cap='Gestaltung & Kunst'; break;
+
     case 'werk':
-      inner='<rect x="44" y="42" width="232" height="72" rx="10" fill="#fff" stroke="#cfdde8" stroke-width="2"/>'+
-        '<path d="M74 78 H246" stroke="'+O+'" stroke-width="10" stroke-linecap="round"/>'+
-        '<path class="anim anim-pfeil" d="M126 56 L194 56" stroke="'+B+'" stroke-width="4" stroke-linecap="round"/>'+
-        '<text x="160" y="148" text-anchor="middle" font-size="11" fill="#72808d">Entwurf · Material · Sicherheit</text>'; cap='Werkstoff & Planung'; break;
+      inner='<rect x="20" y="18" width="360" height="124" rx="12" fill="'+C+'" stroke="'+GR+'"/>'+
+        '<rect x="64" y="42" width="272" height="72" rx="10" fill="'+C+'" stroke="'+GR+'" stroke-width="2"/>'+
+        '<rect x="116" y="56" width="168" height="44" fill="none" stroke="'+B+'" stroke-width="2.5"/>'+
+        '<line x1="96" y1="78" x2="304" y2="78" stroke="'+O+'" stroke-dasharray="10 4 2 4" stroke-width="2"/>'+
+        '<text x="200" y="49" text-anchor="middle" font-size="10.5" fill="'+T+'" font-weight="700">60 mm (ohne Einheit „mm“)</text>'+
+        '<text x="200" y="154" text-anchor="middle" font-size="11" fill="'+TX+'" font-weight="700">Dreitafelprojektion · CAD · Werkstoff &amp; Sicherheit</text>';
+      cap='CAD, Technisches Zeichnen & Werken'; break;
+
     case 'ball':
-      inner='<circle class="anim anim-punkt" cx="96" cy="76" r="24" fill="'+G+'" opacity=".85"/>'+
-        '<path d="M134 76 H244" stroke="'+T+'" stroke-width="4" stroke-dasharray="7 6"/>'+
-        '<polygon class="anim anim-pfeil" points="244,68 262,76 244,84" fill="'+T+'"/>'+
-        '<text x="160" y="148" text-anchor="middle" font-size="11" fill="#72808d">Training · Fairness · Technik</text>'; cap='Bewegung & Sport'; break;
+      inner='<rect x="20" y="18" width="360" height="124" rx="12" fill="'+C+'" stroke="'+GR+'"/>'+
+        '<circle class="anim anim-punkt" cx="112" cy="78" r="24" fill="'+G+'" opacity=".88"/>'+
+        '<path d="M150 78 H282" stroke="'+T+'" stroke-width="4" stroke-dasharray="7 6"/>'+
+        '<polygon class="anim anim-pfeil" points="282,70 302,78 282,86" fill="'+T+'"/>'+
+        '<text x="200" y="154" text-anchor="middle" font-size="11" fill="'+TX+'" font-weight="700">Technik · Taktik · Ausdauer &amp; Fairplay</text>';
+      cap='Sport & Bewegung'; break;
+
     default:
-      inner='<rect x="40" y="26" width="240" height="104" rx="10" fill="#fff" stroke="#dceaf4"/>'+
-        [0,1,2,3,4].map(function(i){ return '<rect x="60" y="'+(44+i*16)+'" width="'+(200-i*22)+'" height="6" rx="3" fill="'+(i===1?B:'#dbe6ef')+'"/>'; }).join('')+
-        '<text x="160" y="150" text-anchor="middle" font-size="11" fill="#72808d">Kurz lesen · dann aus dem Kopf</text>'; cap='Lerntext';
+      inner='<rect x="24" y="20" width="352" height="120" rx="12" fill="'+C+'" stroke="'+GR+'"/>'+
+        '<text x="200" y="84" text-anchor="middle" font-size="13" fill="'+TX+'" font-weight="700">'+esc(titel||'Thema')+'</text>';
+      cap=titel||'Thema';
   }
-  return '<div class="grafik"><svg viewBox="0 0 320 165" role="img" aria-label="'+esc(cap)+'">'+inner+'</svg></div>';
+  return '<div class="grafik"><svg viewBox="0 0 400 165" role="img" aria-label="'+esc(cap)+'">'+inner+'</svg></div>';
+}
+
+function videoSzenen(t){
+  const zeilen=(t.text||'').split('\n').map(function(z){return z.trim();}).filter(Boolean);
+  return [
+    { label:'1 · Ziel & Überblick', text: t.lernziel },
+    { label:'2 · Kernprinzip', text: zeilen[0] || t.lernziel },
+    { label:'3 · Vertiefung & Zusammenhang', text: zeilen.slice(1,3).join(' ') || zeilen[0] || t.beispiel },
+    { label:'4 · Beispiel zum Merken', text: t.beispiel }
+  ];
+}
+function renderErklaerVideo(t){
+  const szenen=videoSzenen(t), step=Math.max(0,Math.min(vidStep,szenen.length-1)), sz=szenen[step];
+  let html='<div class="video-box">';
+  html+='<div class="video-top"><span><span class="live-dot"></span>Mini-Erklärvideo (interaktiv &amp; offline)</span>'+
+    '<span>Schritt '+(step+1)+' / '+szenen.length+'</span></div>';
+  html+=grafik(t.grafik,t.titel,step);
+  html+='<div class="video-sub"><b>'+esc(sz.label)+'</b><p>'+esc(sz.text)+'</p></div>';
+  html+='<div class="video-ctrl">'+
+    '<button class="btn small '+(vidPlaying?'gelb':'primary')+'" data-act="vid-play">'+(vidPlaying?'⏸ Pause':'▶ Abspielen')+'</button>'+
+    '<button class="step-pill" data-act="vid-prev" aria-label="Vorheriger Schritt">‹</button>'+
+    szenen.map(function(x,i){ return '<button class="step-pill '+(i===step?'aktiv':'')+'" data-act="vid-step" data-step="'+i+'">'+(i+1)+'</button>'; }).join('')+
+    '<button class="step-pill" data-act="vid-next" aria-label="Nächster Schritt">›</button>'+
+    '<div class="video-bar"><i style="width:'+((step+1)/szenen.length*100)+'%"></i></div>'+
+    '</div></div>';
+  return html;
+}
+function formatLerntext(txt){
+  return String(txt||'').split('\n').filter(Boolean).map(function(abs){
+    let s=esc(abs);
+    s=s.replace(/([A-Za-zÄÖÜäöüß0-9_]+\s*=\s*[^.,;()]+)/g,'<span class="merke-hl">$1</span>');
+    return '<p>'+s+'</p>';
+  }).join('');
 }
 
 /* ===================== Navigation ===================== */
 function renderNav(){
   const due=faellig().length, luecken=offeneLuecken().length;
-  document.getElementById('fachnav').innerHTML=STOFF.faecher.map(function(f){
-    return '<button class="navitem '+(view==='lernen'&&fachId===f.id?'aktiv':'')+'" data-act="lernen" data-fach="'+esc(f.id)+'">'+
+  const gezeigteFaecher=S.nurWpfg1?STOFF.faecher.filter(function(f){return f.wpfg1;}):STOFF.faecher;
+  document.getElementById('fachnav-label').textContent=S.nurWpfg1?('Fächer · WPFG I ('+gezeigteFaecher.length+')'):('Alle Fächer ('+STOFF.faecher.length+')');
+  document.getElementById('wpfg-toggle').textContent=S.nurWpfg1?'Alle '+STOFF.faecher.length:'Nur WPFG I';
+
+  document.getElementById('fachnav').innerHTML=gezeigteFaecher.map(function(f){
+    const aktiv=(view==='lernen'||view==='bereich'||view==='thema')&&fachId===f.id;
+    return '<button class="navitem '+(aktiv?'aktiv':'')+'" data-act="lernen" data-fach="'+esc(f.id)+'">'+
       '<span class="dot" style="background:'+esc(f.farbe)+'"></span>'+esc(f.name)+
       '<span class="cnt">'+f.themen.length+'</span></button>';
   }).join('');
+
   document.getElementById('bereichnav').innerHTML=BEREICHE.map(function(b){
-    const aktiv=(view===b.id)||(view==='thema'&&b.id==='lernen')||(view==='suche'&&b.id==='lernen')||
+    const aktiv=(view===b.id)||(view==='bereich'&&b.id==='lernen')||(view==='thema'&&b.id==='lernen')||(view==='suche'&&b.id==='lernen')||
       (view==='session'&&b.id==='heute')||(view.indexOf('probe')===0&&b.id==='probe');
     const cnt=b.id==='luecken'&&luecken?luecken:(b.id==='heute'&&due?due:0);
     return '<button class="navitem '+(aktiv?'aktiv':'')+'" data-act="nav" data-view="'+b.id+'">'+
       '<span style="width:16px;text-align:center;color:'+(aktiv?'var(--blau)':'var(--muted)')+'">'+b.ico+'</span>'+esc(b.name)+
       (cnt?'<span class="cnt">'+cnt+'</span>':'')+'</button>';
   }).join('');
+
   document.getElementById('kopf-tage').textContent=tageDabei();
   document.getElementById('kopf-xp').textContent=S.xp;
   document.getElementById('kopf-luecken').textContent=luecken;
   document.getElementById('bewegung-toggle').textContent='Bewegung: '+(S.bewegung?'an':'aus');
+  document.getElementById('theme-toggle').textContent='Design: '+(S.theme==='dark'?'Dunkel':'Hell');
   document.body.classList.toggle('bewegung-aus',!S.bewegung);
+  if(document.documentElement&&document.documentElement.setAttribute) document.documentElement.setAttribute('data-theme',S.theme||'dark');
+
   const crumb=document.getElementById('crumb');
   let c='<b>Übersicht</b>';
   if(view==='lernen'&&fachId) c='Fächer › <b>'+esc(fachName(fachId))+'</b>';
+  else if(view==='bereich'&&fachId&&bereichId){ const b=bereichVon(fachId,bereichId); c='Fächer › '+esc(fachName(fachId))+' › <b>'+esc(b?b.titel:'Themenbereich')+'</b>'; }
   else if(view==='thema'&&fachId&&themaId){ const t=thema(fachId,themaId); c='Fächer › '+esc(fachName(fachId))+' › <b>'+esc(t?t.titel:'Thema')+'</b>'; }
   else if(view==='suche') c='<b>Suche</b>';
   else { const b=BEREICHE.find(function(x){return x.id===view;}); if(b) c='<b>'+esc(b.name)+'</b>'; }
@@ -460,8 +750,10 @@ function renderHeute(){
   const d1=plusTage(1),d3=plusTage(3),d7=plusTage(7); let m1=0,m3=0,m7=0,sp=0;
   Object.keys(S.fortschritt).forEach(function(id){ const d=S.fortschritt[id].due;
     if(d===d1)m1++; else if(d>d1&&d<=d3)m3++; else if(d>d3&&d<=d7)m7++; else if(d>d7)sp++; });
-  let html='<h1>Guten Tag 👋</h1><p class="muted">'+esc(datumLang())+' · '+STOFF.faecher.length+' Fächer · '+gesamt+' Fragen</p>';
-  html+=coach(erledigt?'Du warst heute schon dran. Weiter im gleichen Tempo – 3 Dinge reichen.':'Kurz einordnen, dann abfragen. Ich erkläre dir sofort, wenn etwas nicht sitzt.');
+  const pfadFaecher=S.nurWpfg1?STOFF.faecher.filter(function(f){return f.wpfg1;}):STOFF.faecher;
+
+  let html='<h1>Guten Tag 👋</h1><p class="muted">'+esc(datumLang())+' · LehrplanPLUS Realschule Bayern 8 (WPFG I) · '+gesamt+' Aufgaben</p>';
+  html+=coach(erledigt?'Du warst heute schon dran. Weiter im gleichen Tempo – 3 Dinge reichen.':'Kurz einordnen mit Erklärvideo & Lesetext, dann aus dem Kopf abfragen.');
   html+='<div class="grid" style="margin:16px 0"><div class="stat"><b>'+due+'</b><span>heute fällig</span></div>'+
     '<div class="stat"><b>'+luecken+'</b><span>offene Lücken</span></div>'+
     '<div class="stat"><b>'+erledigt+' / 3</b><span>heute erledigt · '+S.xp+' XP</span></div></div>';
@@ -471,32 +763,75 @@ function renderHeute(){
     (luecken?'<button class="btn" data-act="start-luecken">🎯 Lücken üben ('+luecken+')</button>':'')+
     '<button class="btn" data-act="start" data-modus="notfall">Nur 2 Minuten</button></div></div>';
   if(!erledigt) html+='<div class="box sanft klein">Noch nichts gemacht heute? Eine einzige Karte reicht – „Nur 2 Minuten".</div>';
-  html+='<div class="grid2"><div class="box"><h2>So lernst du hier</h2><ol style="padding-left:19px;margin:6px 0">'+ 
-    '<li><b>Lerntext</b> einmal kurz lesen</li><li><b>Abfragen ohne Blick</b></li>'+
-    '<li><b>Fehler sofort erklären</b></li><li><b>Wiederkommen</b> an Tag 1 / 3 / 7 / 14</li></ol>'+
-    '<p class="klein muted" style="margin-top:10px">Mehrmals durchlesen fühlt sich nach Lernen an, ist aber nur Wiedererkennen.</p></div>'+
+  html+='<div class="grid2"><div class="box"><h2>So lernst du hier</h2><ol style="padding-left:19px;margin:6px 0">'+
+    '<li><b>Fach → Themenbereich → Unterthema</b> wählen</li><li><b>Erklärvideo &amp; Lesetext</b> einmal durchgehen</li>'+
+    '<li><b>Abfragen ohne Blick</b> &amp; Fehler direkt klären</li><li><b>Wiederkommen</b> an Tag 1 / 3 / 7 / 14</li></ol></div>'+
     '<div class="box"><h2>Was kommt wieder</h2><p class="klein">Morgen: <b>'+m1+'</b> · In 1–3 Tagen: <b>'+m3+'</b><br>In 4–7 Tagen: <b>'+m7+'</b> · Später: <b>'+sp+'</b></p>'+
     '<p class="klein muted">'+begonnen+' von '+gesamt+' Fragen gestartet · offene Lücken werden zuerst eingeplant.</p></div></div>';
-  html+='<div class="box"><h2>Dein Lernpfad</h2><p class="klein muted">Fach anklicken = 3 Aufgaben aus genau diesem Fach.</p><div class="pfad">';
-  STOFF.faecher.forEach(function(f){ const gelernt=f.karten.filter(function(k){return S.fortschritt[k.id];}).length;
+  html+='<div class="box"><h2>Dein Lernpfad ('+(S.nurWpfg1?'WPFG I':'Alle Fächer')+')</h2><p class="klein muted">Fach anklicken = 3 Aufgaben direkt starten · oder links Fach für den kompletten Jahresstoff öffnen.</p><div class="pfad">';
+  pfadFaecher.forEach(function(f){ const gelernt=f.karten.filter(function(k){return S.fortschritt[k.id];}).length;
     const pct=f.karten.length?Math.round(gelernt/f.karten.length*100):0;
-    html+='<button class="knoten" data-act="pfad" data-fach="'+esc(f.id)+'"><div class="rund" style="background:'+esc(f.farbe||'#2f6da8')+'">'+symb(f.id)+'</div>'+
+    html+='<button class="knoten" data-act="pfad" data-fach="'+esc(f.id)+'"><div class="rund" style="background:'+esc(f.farbe||'#3d7ef0')+'">'+symb(f.id)+'</div>'+
       '<div class="name">'+esc(f.name)+'</div><div class="sub">'+pct+'% gestartet</div></button>'; });
   html+='</div></div>';
   return html;
 }
 
-/* ===================== Fächer & Themen (LearningView-Struktur) ===================== */
+/* ===================== 3-Ebenen-Navigation: Fach -> Themenbereiche -> Auswahl -> Thema ===================== */
 function renderLernen(){
   const f=fach(fachId)||STOFF.faecher[0]; fachId=f.id;
-  let html='<h1>'+esc(f.name)+'</h1><p class="muted">'+esc(f.thema)+' · '+f.themen.length+' Themen · '+f.karten.length+' Fragen</p>';
+  const bereiche=f.bereiche||[];
+  let html='<h1>'+esc(f.name)+'</h1><p class="muted">'+esc(f.thema)+' · ganzes Schuljahr (8. Klasse): '+bereiche.length+' Themenbereiche · '+f.themen.length+' Unterthemen · '+f.karten.length+' Fragen</p>';
   html+='<div class="box sanft" style="margin:14px 0 18px"><b>Hinweis:</b> '+esc(f.hinweis)+'</div>';
+
+  if(bereiche.length){
+    html+='<h3>1. Themenbereiche · Ganzes Schuljahr</h3><div class="bereich-grid">';
+    bereiche.forEach(function(b){
+      const ks=kartenVonBereich(f.id,b.id);
+      const gelernt=ks.filter(function(k){return S.fortschritt[k.id];}).length;
+      html+='<button class="bereich-card" style="border-top-color:'+esc(f.farbe||'#5b9bff')+'" data-act="bereich" data-fach="'+esc(f.id)+'" data-bid="'+esc(b.id)+'">'+
+        '<strong>'+esc(b.titel)+'</strong><p>'+esc(b.beschreibung)+'</p>'+
+        '<div class="meta"><span>'+b.topics.length+' Unterthemen · '+ks.length+' Fragen</span><span class="badge '+(gelernt===ks.length&&ks.length?'gruen':'')+'">'+gelernt+'/'+ks.length+'</span></div></button>';
+    });
+    html+='</div>';
+  }
+
   html+='<div class="box"><label for="fachsuche">Thema in '+esc(f.name)+' suchen</label>'+
-    '<input id="fachsuche" type="text" placeholder="z. B. Bruchterme, Monsun, Immunsystem …" value="'+esc(fachSuch)+'" autocomplete="off">'+
-    '<p class="klein muted" style="margin-top:8px">Thema auswählen → kurzer Lerntext, Grafik, Beispiel und alle Fragen dazu.</p></div>';
+    '<input id="fachsuche" type="text" placeholder="z. B. Thermodynamik, Bruchterme, If-Clauses …" value="'+esc(fachSuch)+'" autocomplete="off">'+
+    '<p class="klein muted" style="margin-top:8px">Themenbereich oben wählen für eine geführte Auswahl — oder direkt ein Unterthema unten öffnen.</p></div>';
   html+='<h3>Themen · Lernziele</h3><div id="themenliste">'+themenListe(f.id,fachSuch)+'</div>';
   html+='<div class="reihe" style="margin-top:16px"><button class="btn primary" data-act="thema-start" data-fach="'+esc(f.id)+'">▶ 3 Aufgaben aus '+esc(f.name)+'</button>'+
     '<button class="btn" data-act="nav" data-view="heute">Zurück zu Heute</button></div>';
+  return html;
+}
+function renderBereich(){
+  const f=fach(fachId), b=bereichVon(fachId,bereichId);
+  if(!f||!b) return renderLernen();
+  const ks=kartenVonBereich(f.id,b.id);
+  const gelernt=ks.filter(function(k){return S.fortschritt[k.id];}).length;
+  let html='<div class="reihe" style="justify-content:space-between"><button class="btn ghost small" data-act="lernen" data-fach="'+esc(f.id)+'">← Alle Themenbereiche in '+esc(f.name)+'</button>'+
+    '<span class="badge tuerk">'+b.topics.length+' Unterthemen</span></div>';
+  html+='<h1 style="margin-top:12px">'+esc(b.titel)+'</h1><p class="muted">'+esc(b.beschreibung)+'</p>';
+  html+='<div class="box"><div class="reihe" style="justify-content:space-between"><b>Kapitel-Fortschritt</b><span class="klein muted">'+gelernt+' / '+ks.length+' bearbeitet</span></div>'+
+    '<div class="bar"><i style="width:'+(ks.length?gelernt/ks.length*100:0)+'%"></i></div>'+
+    '<div class="reihe" style="margin-top:12px">'+
+    '<button class="btn primary" data-act="bereich-ueben" data-fach="'+esc(f.id)+'" data-bid="'+esc(b.id)+'">▶ Themenbereich abfragen (5 Fragen)</button>'+
+    '<button class="btn" data-act="thema" data-fach="'+esc(f.id)+'" data-tid="'+esc(b.topics[0])+'">🎬 Erstes Erklärvideo &amp; Lesetext</button>'+
+    '</div></div>';
+  html+='<h3>Unterthemen auswählen</h3>';
+  b.topics.forEach(function(tid){
+    const t=thema(f.id,tid); if(!t) return;
+    const tks=kartenVonThema(f.id,t.id);
+    const tg=tks.filter(function(k){return S.fortschritt[k.id];}).length;
+    const zustand=tg===tks.length&&tks.length?'fertig':(tg?'arbeit':'offen');
+    const label=zustand==='fertig'?'Bearbeitet':zustand==='arbeit'?'In Arbeit':'Offen';
+    html+='<div class="thema anim-ein" tabindex="0" role="button" style="border-left-color:'+esc(f.farbe||'#5b9bff')+'" data-act="thema" data-fach="'+esc(f.id)+'" data-tid="'+esc(t.id)+'">'+
+      '<div class="ico">'+symb(f.id)+'</div><div class="txt"><strong>'+esc(t.titel)+'</strong>'+
+      '<div class="ziel">'+esc(t.lernziel)+'</div><div class="meta"><span>◷ '+t.dauer+' Min</span>'+
+      '<span class="niveau">'+'●'.repeat(t.niveau)+'○'.repeat(3-t.niveau)+'</span>'+
+      '<span>'+tks.length+' Fragen</span><span>🎬 Video + Lesetext</span></div></div>'+
+      '<span class="status '+zustand+'">'+label+'</span></div>';
+  });
   return html;
 }
 function themenListe(fid,q){
@@ -510,7 +845,7 @@ function themenListe(fid,q){
     const offen=offeneLuecken().filter(function(l){return ks.some(function(k){return k.id===l.cardId;});}).length;
     const zustand=gelernt===ks.length&&ks.length?'fertig':(gelernt?'arbeit':'offen');
     const label=zustand==='fertig'?'Bearbeitet':zustand==='arbeit'?'In Arbeit':'Offen';
-    return '<div class="thema anim-ein" tabindex="0" role="button" style="border-left-color:'+esc(f.farbe||'#2f6da8')+'" data-act="thema" data-fach="'+esc(fid)+'" data-tid="'+esc(t.id)+'">'+
+    return '<div class="thema anim-ein" tabindex="0" role="button" style="border-left-color:'+esc(f.farbe||'#5b9bff')+'" data-act="thema" data-fach="'+esc(fid)+'" data-tid="'+esc(t.id)+'">'+
       '<div class="ico">'+symb(fid)+'</div><div class="txt"><strong>'+esc(t.titel)+'</strong>'+
       '<div class="ziel">'+esc(t.lernziel)+'</div><div class="meta"><span>◷ '+t.dauer+' Min</span>'+
       '<span class="niveau">'+'●'.repeat(t.niveau)+'○'.repeat(3-t.niveau)+'</span>'+
@@ -524,14 +859,21 @@ function renderThema(){
   if(!f||!t) return '<p>Thema nicht gefunden.</p>';
   const ks=kartenVonThema(fachId,themaId);
   const gelernt=ks.filter(function(k){return S.fortschritt[k.id];}).length;
-  let html='<div class="reihe" style="justify-content:space-between"><button class="btn ghost small" data-act="lernen" data-fach="'+esc(fachId)+'">← Alle Themen in '+esc(f.name)+'</button>'+
-    '<button class="btn ghost small" data-act="drucken">Drucken / PDF</button></div>';
+  let html='<div class="reihe" style="justify-content:space-between">';
+  if(bereichId){
+    const b=bereichVon(fachId,bereichId);
+    html+='<div class="reihe"><button class="btn ghost small" data-act="bereich" data-fach="'+esc(fachId)+'" data-bid="'+esc(bereichId)+'">← '+esc(b?b.titel:'Themenbereich')+'</button>'+
+      '<button class="btn ghost small" data-act="lernen" data-fach="'+esc(fachId)+'">Alle Themen in '+esc(f.name)+'</button></div>';
+  } else {
+    html+='<button class="btn ghost small" data-act="lernen" data-fach="'+esc(fachId)+'">← Alle Themen in '+esc(f.name)+'</button>';
+  }
+  html+='<button class="btn ghost small" data-act="drucken">Drucken / PDF</button></div>';
   html+='<h1 style="margin-top:12px">'+esc(t.titel)+'</h1>'+
     '<p class="muted"><b>Lernziel:</b> '+esc(t.lernziel)+' · ca. '+t.dauer+' Min · Niveau '+t.niveau+'/3 · '+ks.length+' Fragen</p>';
-  html+='<div class="box" style="margin-top:16px"><h2>Kurz erklärt</h2>'+grafik(t.grafik,t.titel);
-  html+='<div class="lerntext">'+t.text.split('\n').map(function(z){return '<p>'+esc(z)+'</p>';}).join('')+'</div>';
+  html+='<div class="box" style="margin-top:16px"><h2>Kurz erklärt · Video &amp; Lesetext</h2>'+renderErklaerVideo(t);
+  html+='<div class="lerntext"><h3>Ausführlicher Lesetext</h3>'+formatLerntext(t.text)+'</div>';
   html+='<div class="beispiel" style="margin-top:14px"><b>Beispiel:</b> '+esc(t.beispiel)+'</div>';
-  html+='<p class="klein muted" style="margin-top:12px">Einmal lesen reicht. Danach wird abgefragt – nicht nochmal durchlesen.</p></div>';
+  html+='<p class="klein muted" style="margin-top:12px">Einmal aufmerksam lesen &amp; Video durchklicken reicht. Danach wird ohne Blick abgefragt.</p></div>';
   html+='<div class="box"><div class="reihe" style="justify-content:space-between"><h2 style="margin:0">Fragen zu diesem Thema</h2>'+
     '<span class="badge grau">'+gelernt+' / '+ks.length+' bearbeitet</span></div>'+
     '<div class="bar"><i style="width:'+(ks.length?gelernt/ks.length*100:0)+'%"></i></div>';
@@ -552,7 +894,7 @@ const TYP={definition:'Definition',merksatz:'Merksatz',warum:'Warum-Frage',versu
 function renderSuche(){
   const q=suchNorm(suchbegriff).trim();
   let html='<h1>Suche</h1><p class="muted">Themen und Fragen in allen Fächern. Suchbegriff: <b>'+esc(suchbegriff||'–')+'</b></p>';
-  if(!q) return html+'<div class="box sanft klein">Oben links in der Sidebar ein Thema oder Stichwort eingeben, z. B. „Bruchterme", „Monsun" oder „Antikörper".</div>';
+  if(!q) return html+'<div class="box sanft klein">Oben links in der Sidebar ein Thema oder Stichwort eingeben, z. B. „Thermodynamik", „If-Clauses" oder „Antikörper".</div>';
   const treffer=[];
   STOFF.faecher.forEach(function(f){
     f.themen.forEach(function(t){ if(suchNorm(t.titel+' '+t.lernziel+' '+t.text).indexOf(q)>=0)
@@ -616,6 +958,7 @@ function mcOptionen(k){
 }
 function neueSession(karten,modus){
   if(!karten.length){ sage('Keine Karten gefunden.'); return; }
+  stopVideo(); vidStep=0;
   sess={karten:karten,idx:0,phase:1,antwort:'',vorgemerkt:false,modus:modus||'normal',fertig:false,xp:0,
     format:null,optionen:null,gewaehlt:null,automatisch:null,vergleich:null,gebaut:[],verfuegbar:[],ziel:null,skizzenDaten:null};
   sess.format=defaultFormat(sess.karten[0]);
@@ -636,10 +979,6 @@ function formatKnopf(id,name,deaktiv,grund){
   return '<button data-act="format" data-format="'+id+'" class="'+(sess.format===id?'aktiv':'')+'"'+
     (deaktiv?' disabled title="'+esc(grund||'')+'"':'')+'>'+name+'</button>';
 }
-/* Toleranter Antwortvergleich: kleine Fehler zählen nicht als falsch.
-   Zahlen werden numerisch verglichen (5,0 == 5, Vorzeichen bleiben erhalten),
-   Text wird normalisiert (Groß/Klein, Umlaute, Tiefstellungen, Satzzeichen),
-   Rest per Levenshtein-Distanz. */
 function normChemUndMinus(s){
   return String(s||'').replace(/\u2212/g,'-')
     .replace(/₀/g,'0').replace(/₁/g,'1').replace(/₂/g,'2').replace(/₃/g,'3').replace(/₄/g,'4')
@@ -724,8 +1063,8 @@ function renderSession(){
     const t=(k.fach!=='eigen'&&k.topic!=='eigen')?thema(k.fach,k.topic):null;
     html+='<div class="box"><div class="schritt"><b>1</b> Kurz einordnen · Lerntext</div>';
     if(t){
-      html+=grafik(t.grafik,t.titel);
-      html+='<div class="lerntext" style="border:0;padding:0">'+t.text.split('\n').map(function(z){return '<p>'+esc(z)+'</p>';}).join('')+'</div>';
+      html+=renderErklaerVideo(t);
+      html+='<div class="lerntext" style="border:0;padding:0">'+formatLerntext(t.text)+'</div>';
       html+='<div class="beispiel" style="margin-top:12px"><b>Beispiel:</b> '+esc(t.beispiel)+'</div>';
     } else {
       html+='<p>Du hast das selbst angelegt. Überleg kurz, was du dazu schon weißt.</p>';
@@ -746,7 +1085,7 @@ function renderSession(){
       formatKnopf('reihenfolge','Reihenfolge',!hatRf,'Nur bei 2–7 Schritten verfügbar')+
       formatKnopf('skizze','Skizze',false,'')+formatKnopf('frei','Selbst schreiben',false,'')+'</div>';
     if(sess.format==='mc'){
-      html+='<p class="klein muted">Eine Antwort auswählen (oder Taste <span class="kbd">1</span>–<span class="kbd">3</span>). Falsche Antworten kommen automatisch aus anderen Karten – wenn eine unsinnig klingt, wechsle auf „Selbst schreiben".</p>';
+      html+='<p class="klein muted">Eine Antwort auswählen (oder Taste <span class="kbd">1</span>–<span class="kbd">3</span>).</p>';
       (sess.optionen? sess.optionen.liste:[]).forEach(function(o,i){
         html+='<button class="option '+(sess.gewaehlt===i?'gewaehlt':'')+'" data-act="mc" data-i="'+i+'"><span class="kbd" style="margin:0 8px 0 0">'+(i+1)+'</span>'+esc(o)+'</button>';
       });
@@ -770,7 +1109,6 @@ function renderSession(){
     return html;
   }
 
-  // Phase 3
   const v=sess.vergleich;
   let ton='neutral', ueber='Lösung & Erklärung', vorschlag='';
   if(sess.automatisch===true){ ton='gut'; ueber='Richtig'; vorschlag='1'; }
@@ -785,10 +1123,10 @@ function renderSession(){
     html+='<p class="klein muted" style="margin-bottom:4px">Deine Antwort</p><div class="antwortfeld">'+esc(sess.antwort)+'</div>';
   }
   html+='<div class="feedback '+ton+'"><b>'+ueber+'</b>'+esc(k.antwort)+'</div>';
-  if(v&&v.hinweis) html+='<p class="klein" style="color:#8a6d1a;margin:2px 0 0">'+esc(v.hinweis)+'</p>';
+  if(v&&v.hinweis) html+='<p class="klein" style="color:var(--gelb);margin:4px 0 0">'+esc(v.hinweis)+'</p>';
   if(k.erklaerung) html+='<div class="beispiel" style="margin-top:10px"><b>Erklärung:</b> '+esc(k.erklaerung)+'</div>';
   const t=(k.fach!=='eigen'&&k.topic!=='eigen')?thema(k.fach,k.topic):null;
-  if(t) html+='<div style="margin-top:14px">'+grafik(t.grafik,t.titel)+'</div>';
+  if(t) html+='<div style="margin-top:14px">'+grafik(t.grafik,t.titel,2)+'</div>';
   const safeImg=sicheresBild(k.bild);
   if(safeImg) html+='<img class="bild" src="'+esc(safeImg)+'" alt="Mitschrieb" style="max-width:100%;border-radius:10px;margin-top:10px">';
   html+='<p class="klein muted" style="margin-top:14px">Ehrlich bewerten. Kleine Fehler zählen als „Fast“ – das ist keine Lücke.</p>';
@@ -799,7 +1137,7 @@ function renderSession(){
 }
 function initSkizze(){
   const c=document.getElementById('skizze'); if(!c||!c.getContext) return;
-  const ctx=c.getContext('2d'); ctx.lineWidth=3; ctx.lineCap='round'; ctx.strokeStyle='#2f6da8';
+  const ctx=c.getContext('2d'); ctx.lineWidth=3; ctx.lineCap='round'; ctx.strokeStyle='#2563eb';
   let malen=false;
   function pos(e){ const r=c.getBoundingClientRect(); const p=e.touches?e.touches[0]:e;
     return {x:(p.clientX-r.left)*c.width/r.width,y:(p.clientY-r.top)*c.height/r.height}; }
@@ -890,7 +1228,7 @@ function renderProbeLauf(){
   let html='<h1>Probe-Arbeit</h1><p class="muted">Ohne Lösung beantworten. Nicht nachschlagen.</p>';
   probe.karten.forEach(function(k,i){ html+='<div class="box"><div class="klein muted">Frage '+(i+1)+' · '+esc(k.fachName)+' · '+esc(k.thema)+'</div>'+
     '<div style="font-weight:700;margin:8px 0 10px">'+esc(k.frage)+'</div><textarea data-probe="'+i+'" placeholder="Deine Antwort / Rechenweg / Skizze"></textarea></div>'; });
-  html+='<button class="btn primary" data-act="probe-auswerten">Antworten anzeigen & abgleichen</button>';
+  html+='<button class="btn primary" data-act="probe-auswerten">Antworten anzeigen &amp; abgleichen</button>';
   return html;
 }
 function renderProbeAbgleich(){
@@ -901,12 +1239,12 @@ function renderProbeAbgleich(){
       '<div style="font-weight:700;margin:8px 0">'+esc(k.frage)+'</div>'+
       '<p class="klein muted" style="margin-bottom:4px">Deine Antwort</p><div class="antwortfeld">'+(esc(probe.antworten[i])||'<span class="muted">– leer –</span>')+'</div>'+
       '<p class="klein muted" style="margin-bottom:4px">Lösung</p><div class="feedback neutral">'+esc(k.antwort)+'</div>'+
-      (v&&v.hinweis?'<p class="klein" style="color:#8a6d1a;margin:2px 0 0">'+esc(v.hinweis)+'</p>':'')+
+      (v&&v.hinweis?'<p class="klein" style="color:var(--gelb);margin:4px 0 0">'+esc(v.hinweis)+'</p>':'')+
       (k.erklaerung?'<div class="beispiel" style="margin-top:8px">'+esc(k.erklaerung)+'</div>':'')+
       '<div class="reihe" style="margin-top:12px"><button class="btn small '+(w===1?'gruen':'')+'" data-act="probe-toggle" data-i="'+i+'" data-w="1">Konnte ich</button>'+
       '<button class="btn small '+(w===2?'gelb':'')+'" data-act="probe-toggle" data-i="'+i+'" data-w="2">≈ Fast</button>'+
       '<button class="btn small '+(w===0?'rot':'')+'" data-act="probe-toggle" data-i="'+i+'" data-w="0">Lücke</button></div></div>'; });
-  html+='<button class="btn primary" data-act="probe-speichern">Auswertung & Lücken übernehmen</button>';
+  html+='<button class="btn primary" data-act="probe-speichern">Auswertung &amp; Lücken übernehmen</button>';
   return html;
 }
 function renderProbeErgebnis(){
@@ -948,30 +1286,32 @@ function renderImport(){
 }
 function renderDaten(){
   const json=JSON.stringify(S,null,1);
-  const speicherStatus=speicherFehler?'<b style="color:var(--rot)">'+esc(speicherFehler)+' (aktuell nur im Arbeitsspeicher)</b>':(speicherOK()?'<b>lokal im Browser</b>':'<b>nur im Arbeitsspeicher</b> (Vorschau blockt localStorage)');
-  let html='<h1>Daten & Weiterarbeiten</h1><p class="muted">Für neue Chats, neue Geräte und dein privates Repo.</p>';
+  const speicherStatus=speicherFehler?'<b style="color:var(--rot)">'+esc(speicherFehler)+' (aktuell nur im Arbeitsspeicher)</b>':(speicherOK()?'<b>lokal im Browser (localStorage)</b>':'<b>nur im Arbeitsspeicher</b> (Vorschau blockt localStorage)');
+  let html='<h1>Daten &amp; Weiterarbeiten</h1><p class="muted">Für neue Chats, neue Geräte und dein Backup.</p>';
   html+='<div class="box"><h2>Fortschritt sichern</h2><p class="klein">Speicher: '+speicherStatus+'</p>'+
+    '<p class="klein muted">Solange du dieselbe URL/Datei im selben Browser nutzt, bleibt dein Fortschritt automatisch gespeichert. Für andere Browser oder Geräte einfach JSON herunterladen.</p>'+
     '<div class="reihe" style="margin:12px 0"><button class="btn primary" data-act="export">JSON herunterladen</button></div>'+
     '<label for="jsonfeld">Oder kopieren / einfügen</label><textarea id="jsonfeld" style="min-height:130px;font-size:11.5px">'+esc(json)+'</textarea>'+
     '<div class="reihe" style="margin-top:10px"><button class="btn small" data-act="import-json">Aus Textfeld übernehmen</button>'+
     '<label class="btn small" style="margin:0;cursor:pointer">JSON-Datei wählen<input type="file" id="json-datei" accept=".json,application/json" style="display:none"></label></div></div>';
   html+='<div class="box"><h2>Für einen neuen Chat / eine andere KI</h2><ol style="padding-left:19px">'+
     '<li><code>projekt.md</code> anhängen + „Lies projekt.md"</li><li><code>AI-HANDOFF.md</code> und <code>ARCHITEKTUR.md</code> liegen im Repo</li>'+
-    '<li>Stoff ändern: <code>tools/karten.py</code> / <code>tools/stoff2.py</code>–<code>stoff4.py</code> → <code>python3 tools/build.py</code></li>'+
+    '<li>Stoff ändern: <code>tools/karten.py</code> / <code>tools/stoff2.py</code>–<code>stoff5.py</code> → <code>python3 tools/build.py</code></li>'+
     '<li>UI ändern: <code>app.template.html</code> (nicht <code>index.html</code> direkt)</li></ol></div>';
-  html+='<div class="box sanft"><h2>Privatsphäre</h2><p class="klein">Keine API-Keys, keine Serververbindung, keine externen Schriften oder Skripte. Keine Noten, keine Namen in den Dateien.</p></div>';
+  html+='<div class="box sanft"><h2>Privatsphäre</h2><p class="klein">Keine API-Keys, keine Serververbindung, keine externen Schriften oder Skripte. Reine Web-App (<code>index.html</code>).</p></div>';
   html+='<div class="box"><h2>Zurücksetzen</h2><p class="klein muted">Löscht Fortschritt, Lücken, Journal und eigene Karten. Der eingebaute Stoff bleibt.</p>'+
     '<button class="btn '+(resetSicher?'warn':'ghost small')+'" data-act="reset">'+(resetSicher?'Wirklich alles löschen?':'Zurücksetzen …')+'</button></div>';
   return html;
 }
 
-/* ===================== Render ===================== */
+/* ===================== Render & Video-Timer ===================== */
 function render(){
   renderNav();
   let html=meldung?'<div class="meldung">'+esc(meldung)+'</div>':'';
   switch(view){
     case 'heute': html+=renderHeute(); break;
     case 'lernen': html+=renderLernen(); break;
+    case 'bereich': html+=renderBereich(); break;
     case 'thema': html+=renderThema(); break;
     case 'suche': html+=renderSuche(); break;
     case 'session': html+=renderSession(); break;
@@ -992,6 +1332,17 @@ function render(){
     else if(sess.format==='frei'){ const af=document.getElementById('antwortfeld'); if(af&&typeof af.focus==='function') af.focus(); }
   }
 }
+function planVideoTick(){
+  if(vidTimer&&typeof clearTimeout==='function'){ clearTimeout(vidTimer); vidTimer=null; }
+  if(!vidPlaying||typeof setTimeout!=='function') return;
+  vidTimer=setTimeout(function(){
+    if(!vidPlaying) return;
+    vidStep=(vidStep+1)%4;
+    if(vidStep===0) vidPlaying=false;
+    render();
+    if(vidPlaying) planVideoTick();
+  },3200);
+}
 
 /* ===================== Aktionen ===================== */
 document.addEventListener('click',function(ev){
@@ -999,11 +1350,21 @@ document.addEventListener('click',function(ev){
   const a=el.dataset.act,id=el.dataset.id;
   switch(a){
     case 'nav': setView(el.dataset.view); break;
-    case 'lernen': fachId=el.dataset.fach; fachSuch=''; setView('lernen'); break;
+    case 'lernen': fachId=el.dataset.fach; bereichId=null; fachSuch=''; setView('lernen'); break;
+    case 'bereich': fachId=el.dataset.fach; bereichId=el.dataset.bid; setView('bereich'); break;
     case 'thema': fachId=el.dataset.fach; themaId=el.dataset.tid; setView('thema'); break;
     case 'suche': setView('suche'); break;
     case 'bewegung': S.bewegung=!S.bewegung; speichern(S); render(); break;
+    case 'theme': S.theme=(S.theme==='dark'?'light':'dark'); speichern(S); render(); break;
+    case 'wpfg-toggle': S.nurWpfg1=!S.nurWpfg1; speichern(S); render(); break;
     case 'drucken': if(typeof window!=='undefined'&&typeof window.print==='function') window.print(); break;
+    case 'vid-step': stopVideo(); vidStep=parseInt(el.dataset.step,10)||0; render(); break;
+    case 'vid-prev': stopVideo(); vidStep=(vidStep+3)%4; render(); break;
+    case 'vid-next': stopVideo(); vidStep=(vidStep+1)%4; render(); break;
+    case 'vid-play':
+      if(vidPlaying){ stopVideo(); render(); }
+      else { vidPlaying=true; render(); planVideoTick(); }
+      break;
     case 'start': neueSession(bauQueue(el.dataset.modus==='notfall'?1:3),el.dataset.modus); break;
     case 'start-luecken': {
       const ks=[], seen={};
@@ -1012,14 +1373,15 @@ document.addEventListener('click',function(ev){
     }
     case 'pfad': neueSession(bauQueue(3,el.dataset.fach),'pfad'); break;
     case 'thema-start': neueSession(bauQueue(3,el.dataset.fach),'pfad'); break;
+    case 'bereich-ueben': neueSession(shuffle(kartenVonBereich(el.dataset.fach,el.dataset.bid)).slice(0,5),'bereich'); break;
     case 'thema-ueben': neueSession(shuffle(kartenVonThema(el.dataset.fach,el.dataset.tid)).slice(0,5),'thema'); break;
     case 'karte': { const k=karteById(id); if(k) neueSession([k],'einzeln'); break; }
 
     case 'phase2': { const f=document.getElementById('eigeneworte'); if(f) sess.eigene=f.value;
-      sess.phase=2; render(); window.scrollTo(0,0); break; }
+      stopVideo(); sess.phase=2; render(); window.scrollTo(0,0); break; }
     case 'phase3': {
       const f=document.getElementById('antwortfeld'); if(f) sess.antwort=f.value;
-      sess.vorgemerkt=el.dataset.vorgemerkt==='1'; sess.phase=3; render(); window.scrollTo(0,0); break;
+      stopVideo(); sess.vorgemerkt=el.dataset.vorgemerkt==='1'; sess.phase=3; render(); window.scrollTo(0,0); break;
     }
     case 'format': if(el.disabled) break; sess.format=el.dataset.format; vorbereitenFormat(); render(); break;
     case 'mc': {
@@ -1170,7 +1532,7 @@ document.addEventListener('keydown',function(ev){
     }
     if(imFeld) return;
     if(sess.phase===1&&ev.key==='Enter'){
-      ev.preventDefault(); sess.phase=2; render(); window.scrollTo(0,0); return;
+      ev.preventDefault(); stopVideo(); sess.phase=2; render(); window.scrollTo(0,0); return;
     }
     if(sess.phase===2&&sess.format==='mc'&&(ev.key==='1'||ev.key==='2'||ev.key==='3')){
       const idx=parseInt(ev.key,10)-1;

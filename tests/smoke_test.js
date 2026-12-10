@@ -108,16 +108,46 @@ input('fachsuche', '');
 click({ act: 'thema', fach: 'mathematik', tid: 'ma-funktionen' });
 check('Topic page', 'Kurz erklärt', 'Lernziel:', 'Beispiel:', 'Fragen zu diesem Thema', 'grafik');
 
-/* ---------- All 121 topics have explicit SVG graphics (no fallback to generic Lerntext) ---------- */
+/* ---------- All 138 topics have explicit SVG graphics (no fallback to generic Lerntext) ---------- */
 const db = JSON.parse(scripts[0]);
 for (const f of db.faecher) {
   for (const t of f.themen) {
     click({ act: 'thema', fach: f.id, tid: t.id });
     assert(!ids['app'].innerHTML.includes('aria-label="Lerntext"'),
       'Topic ' + f.id + '/' + t.id + ' fell back to generic Lerntext SVG for grafik=' + t.grafik);
+    assert(!ids['app'].innerHTML.includes('aria-label="' + t.titel + '"'),
+      'Topic ' + f.id + '/' + t.id + ' hit default SVG fallback for grafik=' + t.grafik);
   }
 }
-console.log('OK  All 121 topics map to explicit SVG graphics');
+console.log('OK  All ' + db.faecher.reduce((n, f) => n + f.themen.length, 0) + ' topics map to explicit SVG graphics');
+
+/* ---------- 3-level hierarchy, Mini-Erklärvideo, Theme & WPFG I toggle ---------- */
+click({ act: 'lernen', fach: 'physik' });
+check('Physik full-year areas', 'Thermodynamik (Wärmelehre)', 'Mechanik &amp; Energie', 'Elektrizitätslehre');
+click({ act: 'bereich', fach: 'physik', bid: 'ph-thermo' });
+check('Area selection screen (Thermodynamik)', 'Unterthemen auswählen', 'Anomalie des Wassers', 'Themenbereich abfragen');
+click({ act: 'thema', fach: 'physik', tid: 'ph-anomalie' });
+check('Mini-Erklärvideo player', 'Mini-Erklärvideo', 'Schritt 1 / 4', 'Ausführlicher Lesetext');
+click({ act: 'vid-next' });
+check('Video step advances', 'Schritt 2 / 4', '2 · Kernprinzip');
+click({ act: 'vid-step', step: '3' });
+check('Video direct step jump', 'Schritt 4 / 4', '4 · Beispiel zum Merken');
+click({ act: 'vid-prev' });
+check('Video prev step', 'Schritt 3 / 4');
+click({ act: 'bereich-ueben', fach: 'physik', bid: 'ph-thermo' });
+check('Area quiz starts session', 'Kurz einordnen', 'Physik');
+
+assert(ids['fachnav'].innerHTML.includes('Englisch') && !ids['fachnav'].innerHTML.includes('Sozialwesen'),
+  'Default sidebar should focus on WPFG I subjects');
+click({ act: 'wpfg-toggle' });
+assert(ids['fachnav'].innerHTML.includes('Sozialwesen'), 'Toggling Alle 22 should show non-WPFG I subjects');
+click({ act: 'wpfg-toggle' });
+assert(!ids['fachnav'].innerHTML.includes('Sozialwesen'), 'Toggling back should restore WPFG I filter');
+click({ act: 'theme' });
+assert(ids['theme-toggle'].textContent.includes('Hell'), 'Theme toggle should switch to Hell');
+click({ act: 'theme' });
+assert(ids['theme-toggle'].textContent.includes('Dunkel'), 'Theme toggle should switch back to Dunkel');
+console.log('OK  3-level hierarchy, Mini-Erklärvideo, WPFG I filter & theme toggle');
 
 /* ---------- Learning loop & exercise formats ---------- */
 click({ act: 'thema-ueben', fach: 'mathematik', tid: 'ma-funktionen' });
@@ -352,8 +382,8 @@ for (const f of db.faecher) {
   }
 }
 assert(db.faecher.length === 22, 'Expected 22 subjects, found ' + db.faecher.length);
-assert(themen >= 121, 'Topic count too low: ' + themen);
-assert(fragen >= 376, 'Question count too low: ' + fragen);
+assert(themen >= 138, 'Topic count too low: ' + themen);
+assert(fragen >= 419, 'Question count too low: ' + fragen);
 console.log('OK  Database: ' + db.faecher.length + ' subjects · ' + themen + ' topics · ' + fragen + ' questions');
 
 if (fehler) { console.error('\n' + fehler + ' FAILURES'); process.exitCode = 1; }

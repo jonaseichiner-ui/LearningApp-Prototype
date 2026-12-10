@@ -411,3 +411,40 @@ Vollständige Verbrennung → CO₂ + H₂O; unvollständige → CO/Ruß. Explos
 - **Erklärung:** Abhängig von Mischungsverhältnis (Explosionsbereich) und Oberfläche; deshalb vor dem Zünden Luft verdrängen.
 
 ---
+
+## Katalyse & chemische Fachsprache vertieft
+
+**Lernziel:** Wirkungsweise von Katalysatoren erklären sowie Summenformeln und binäre Verbindungen benennen.
+
+**Dauer:** ca. 8 Min · **Niveau:** 2/3 · **Grafik:** `reaktion`
+
+### Kurz erklärt
+
+Ein Katalysator beschleunigt eine chemische Reaktion, indem er einen neuen Reaktionsweg mit geringerer Aktivierungsenergie eröffnet.
+
+Wichtig: Der Katalysator nimmt zwar an Zwischenschritten teil, liegt am Ende aber unverändert wieder vor (er wird nicht verbraucht!).
+
+Für Reaktionsgleichungen unterscheidet man konsequent zwischen Stoffebene (Wortgleichung) und Teilchenebene (Formelgleichung mit angepassten Koeffizienten).
+
+Binäre Verbindungen aus Metall + Nichtmetall erhalten die Endung „-id“ (z. B. Natriumchlorid, Magnesiumoxid).
+
+**Beispiel:** Im Auto-Katalysator setzen Edelmetalle wie Platin schädliche Abgase schon bei niedrigeren Temperaturen in ungiftigere Stoffe um.
+
+### Abfrage-Fragen (3)
+
+**[w8_ch01 · definition]** Wie wirkt ein Katalysator und warum wird er in einer Reaktionsgleichung nicht als Ausgangsstoff verbraucht?
+
+- **Antwort:** Er setzt die Aktivierungsenergie herab, indem er einen günstigeren Reaktionsweg ermöglicht, und geht aus der Reaktion chemisch unverändert wieder hervor.
+- **Erklärung:** Deshalb steht der Katalysator oft über dem Reaktionspfeil statt auf der Eduktseite.
+
+**[w8_ch02 · anwendung]** Wie lautet die Formelgleichung für die Reaktion von Wasserstoff und Sauerstoff zu Wasser?
+
+- **Antwort:** 2 H₂ + O₂ → 2 H₂O.
+- **Erklärung:** Links und rechts müssen gleich viele Atome jeder Sorte stehen (4 H-Atome, 2 O-Atome).
+
+**[w8_ch03 · definition]** Worin unterscheidet sich eine Verhältnisformel (z. B. NaCl) von einer Molekülformel (z. B. CO₂)?
+
+- **Antwort:** Die Molekülformel gibt die genaue Atomzahl in einem einzelnen Molekül an; die Verhältnisformel gibt das kleinste Zahlenverhältnis der Ionen im Ionengitter an.
+- **Erklärung:** Bei Salzen wie NaCl gibt es keine einzelnen Moleküle, sondern riesige Ionengitter.
+
+---

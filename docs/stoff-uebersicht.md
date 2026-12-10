@@ -4,21 +4,21 @@ Bavarian Realschule, Grade 8 (`LehrplanPLUS`). All topics with short explanation
 
 | Subject | Topics | Questions |
 |---|---|---|
-| Physik | 11 | 58 |
-| Mathematik | 10 | 42 |
-| Deutsch | 8 | 33 |
+| Physik | 16 | 69 |
+| Mathematik | 12 | 47 |
+| Deutsch | 9 | 35 |
 | Geschichte | 10 | 39 |
-| Geographie | 8 | 35 |
+| Geographie | 9 | 37 |
 | Biologie | 7 | 33 |
-| Chemie | 9 | 43 |
-| Englisch | 5 | 10 |
+| Chemie | 10 | 46 |
+| Englisch | 10 | 24 |
 | Französisch | 3 | 6 |
 | Wirtschaft & Recht | 5 | 10 |
 | BwR / Rechnungswesen | 4 | 7 |
 | Ethik | 4 | 7 |
 | Religion (kath.) | 5 | 6 |
 | Religion (ev.) | 4 | 5 |
-| Informationstechnologie | 5 | 8 |
+| Informationstechnologie | 7 | 14 |
 | Musik | 4 | 5 |
 | Kunst | 3 | 4 |
 | Werken | 3 | 5 |
@@ -27,7 +27,7 @@ Bavarian Realschule, Grade 8 (`LehrplanPLUS`). All topics with short explanation
 | Sozialwesen | 4 | 6 |
 | Sport | 4 | 6 |
 
-**Total:** 121 topics, 376 questions across 22 subjects
+**Total:** 138 topics, 419 questions across 22 subjects
 
 ---
 
@@ -44,6 +44,11 @@ Bavarian Realschule, Grade 8 (`LehrplanPLUS`). All topics with short explanation
 - **Elektrizitätslehre** — Ich erkläre Ladungstrennung, elektrisches Feld, Stromstärke und Schutzvorrichtungen. _(4 questions, 12 min, level 3)_
 - **Wahlbereich: Astronomie** — Ich vergleiche geozentrisches, heliozentrisches und modernes Weltbild. _(2 questions, 8 min, level 2)_
 - **Wahlbereich: Akustik** — Ich erkläre Schall mit Sender-Empfänger-Modell, Frequenz und Amplitude. _(3 questions, 8 min, level 2)_
+- **Ausdehnung & Anomalie des Wassers** — Längen-/Volumenänderung von Körpern und die Besonderheit von Wasser bei 4 °C erklären. _(2 questions, 9 min, level 2)_
+- **Kraftwandler: Hebel, Flaschenzug & schiefe Ebene** — Wirkungsweise von Kraftwandlern beschreiben und die Goldene Regel der Mechanik anwenden. _(3 questions, 10 min, level 2)_
+- **Arbeit, Leistung & Wirkungsgrad** — Die physikalischen Größen Arbeit W, Leistung P und Wirkungsgrad η sauber unterscheiden und berechnen. _(2 questions, 10 min, level 2)_
+- **Elektrostatik, elektrisches Feld & Influenz** — Ladungstrennung, elektrisches Feld und Ladungsverschiebung (Influenz) mit dem Kern-Hülle-Modell erklären. _(2 questions, 9 min, level 2)_
+- **Elektrischer Stromkreis, Stromstärke & Sicherheit** — Elektrischen Strom als gerichtete Teilchenbewegung beschreiben, Stromstärke I messen und Schutzmaßnahmen nennen. _(2 questions, 9 min, level 2)_
 
 ## Mathematik
 
@@ -57,6 +62,8 @@ Bavarian Realschule, Grade 8 (`LehrplanPLUS`). All topics with short explanation
 - **Daten & Zufall** — Ich unterscheide Ergebnis und Ereignis und berechne relative Häufigkeiten. _(4 questions, 8 min, level 1)_
 - **Dreiecke & Kongruenzsätze (Zweig II/III)** — Ich kenne die Dreiecksungleichung und die vier Kongruenzsätze. _(3 questions, 10 min, level 3)_
 - **Konstruktion & Schrägbilder** — Ich plane eine Konstruktion mit fünf Bestimmungsstücken und zeichne Schrägbilder. _(3 questions, 10 min, level 3)_
+- **Quadratische Terme & Extremwerte (Mathe I)** — Extremwerte quadratischer Terme der Form ax² + bx + c durch quadratische Ergänzung bestimmen. _(3 questions, 10 min, level 3)_
+- **Geraden & Flächeninhalt mit Determinanten (Mathe I)** — Parallele/orthogonale Geraden aufstellen und Dreiecks-/Vierecksflächen im Koordinatensystem berechnen. _(2 questions, 10 min, level 3)_
 
 ## Deutsch
 
@@ -68,6 +75,7 @@ Bavarian Realschule, Grade 8 (`LehrplanPLUS`). All topics with short explanation
 - **Überarbeiten & Grammatik** — Ich überarbeite Texte gezielt und nutze indirekte Rede, Paraphrase und Zitat. _(2 questions, 8 min, level 2)_
 - **Szenisch spielen & Vortragen** — Ich gestalte szenische Texte und trage sie wirkungsvoll vor. _(2 questions, 8 min, level 2)_
 - **Sprachgebrauch & Richtig schreiben** — Ich untersuche Sprachvarietäten und korrigiere gezielt. _(3 questions, 9 min, level 2)_
+- **Aufklärung, Klassik & Zitieren in Textuntersuchungen** — Ideale der Aufklärung (Lessing) und Klassik (Goethe) einordnen und Textbelege sauber zitieren. _(2 questions, 8 min, level 2)_
 
 ## Geschichte
 
@@ -92,6 +100,7 @@ Bavarian Realschule, Grade 8 (`LehrplanPLUS`). All topics with short explanation
 - **Globale Verflechtungen** — Ich stelle eine Produktkette dar und bewerte Nachhaltigkeit. _(6 questions, 9 min, level 2)_
 - **Aktuelle geographische Fragestellung** — Ich lokalisiere, erläutere und bewerte ein aktuelles Ereignis geographisch. _(2 questions, 8 min, level 2)_
 - **Bilingualer Sachfachunterricht (optional)** — Ich benenne geo­graphische Fachbegriffe auf Englisch. _(1 questions, 7 min, level 2)_
+- **USA vs. Brasilien: Wirtschaft, Grenzen & Lebensweisen** — Wirtschaftskraft sowie äußere und innere Grenzen in Nord- und Südamerika vergleichen. _(2 questions, 8 min, level 2)_
 
 ## Biologie
 
@@ -114,14 +123,20 @@ Bavarian Realschule, Grade 8 (`LehrplanPLUS`). All topics with short explanation
 - **Verbrennung & Umwelt** — Ich erkläre Verbrennungsvoraussetzungen und CO₂-Bilanz. _(5 questions, 9 min, level 2)_
 - **Atombau & Periodensystem** — Ich nutze Kern-Hülle-Modell, Energiestufenmodell und Periodensystem. _(3 questions, 12 min, level 3)_
 - **Stoffumsatz, Mol & Alkane** — Ich rechne mit Stoffmenge, molarer Masse und deute Alkane/Verbrennung. _(3 questions, 12 min, level 3)_
+- **Katalyse & chemische Fachsprache vertieft** — Wirkungsweise von Katalysatoren erklären sowie Summenformeln und binäre Verbindungen benennen. _(3 questions, 8 min, level 2)_
 
 ## Englisch
 
-- **Grammatik: Passiv, Fragen, If-Clauses** — Ich bilde Passiv, Subjekt-/Objektfragen, if-clauses type 3 und reflexive Formen korrekt. _(4 questions, 10 min, level 3)_
-- **Hör-, Lese- & Schreibkompetenz** — Ich verstehe laengere Texte, erschliesse unbekannten Wortschatz und schreibe passende Antworten. _(2 questions, 10 min, level 2)_
+- **Grammatik: Passiv, Fragen, If-Clauses** — Ich bilde Passiv, Subjekt-/Objektfragen, if-clauses type 3 und reflexive Formen korrekt. _(6 questions, 10 min, level 3)_
+- **Hör-, Lese- & Schreibkompetenz** — Ich verstehe laengere Texte, erschliesse unbekannten Wortschatz und schreibe passende Antworten. _(3 questions, 10 min, level 2)_
 - **Themengebiet USA & Kanada** — Ich kenne zentrale landeskundliche Themen und kann sie auf Englisch beschreiben. _(1 questions, 12 min, level 2)_
 - **Interkulturelle Kompetenzen** — Ich kann fremde Sichtweisen erklaeren und angemessen reagieren. _(1 questions, 8 min, level 2)_
 - **Lern- & Arbeitsmethoden** — Ich nutze Strategien, statt Vokabeln nur durchzulesen. _(2 questions, 8 min, level 1)_
+- **If-Clauses Type 3 (und Typ 0–2 im Überblick)** — Hypothetische Bedingungen in der Vergangenheit korrekt bilden (If + Past Perfect, would have + 3. Form). _(3 questions, 9 min, level 2)_
+- **Reflexive Pronouns, Each Other & Two Objects** — Reflexive/emphatische Pronomen von each other unterscheiden und Verben mit zwei Objekten umstellen. _(3 questions, 8 min, level 2)_
+- **Subject/Object Questions, Negative Questions & Participles** — Fragen nach dem Subjekt ohne do/did bilden, verneinte Fragen verstehen und Partizipien (-ing/-ed) unterscheiden. _(2 questions, 8 min, level 2)_
+- **American vs. British English & Wortbildung** — Typische Unterschiede zwischen AE und BE in Wortschatz und Rechtschreibung erkennen und Wortfamilien nutzen. _(2 questions, 8 min, level 1)_
+- **Kanada, Nordamerika-Geschichte & Jugendliteratur** — Zentrale historische und kulturelle Themen zu den USA und Kanada auf Englisch sicher beschreiben. _(1 questions, 8 min, level 2)_
 
 ## Französisch
 
@@ -168,11 +183,13 @@ Bavarian Realschule, Grade 8 (`LehrplanPLUS`). All topics with short explanation
 
 ## Informationstechnologie
 
-- **Programmierung & Algorithmen** — Ich kenne Sequenz, Auswahl, Wiederholung, Variablen und Operatoren. _(2 questions, 12 min, level 2)_
+- **Programmierung & Algorithmen** — Ich kenne Sequenz, Auswahl, Wiederholung, Variablen und Operatoren. _(3 questions, 12 min, level 2)_
 - **Textverarbeitung & Ergonomie** — Ich kenne Normen, Objekte, Formatierung und gesundes Arbeiten. _(1 questions, 10 min, level 1)_
 - **Tabellenkalkulation** — Ich arbeite mit Zellen, Formeln, relativen Bezuegen und Diagrammen. _(2 questions, 10 min, level 2)_
 - **Datennetze, Sicherheit & Datenschutz** — Ich erklaere Client/Server, Netze, Verschlüsselung und personenbezogene Daten. _(1 questions, 10 min, level 2)_
 - **Präsentation, Grafik & CAD** — Ich erstelle sinnvolle Praesentationen und kenne Grundlagen technischer Zeichnungen. _(2 questions, 10 min, level 2)_
+- **Datenbanksysteme: Tabellen, Schlüssel & Abfragen** — Relationale Datenbanken aus Tabellen, Datensätzen, Feldern und Primärschlüsseln aufbauen und abfragen. _(3 questions, 9 min, level 2)_
+- **Technisches Zeichnen & CAD (WPFG I)** — Dreitafelprojektion, Bemaßung und Grundkörper im CAD-System korrekt anwenden. _(2 questions, 9 min, level 2)_
 
 ## Musik
 

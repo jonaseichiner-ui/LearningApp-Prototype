@@ -26,6 +26,7 @@ import karten            # noqa: E402
 import stoff2            # noqa: E402
 import stoff3            # noqa: E402
 import stoff4            # noqa: E402
+import stoff5            # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -53,13 +54,44 @@ def alle_quellen(fid):
 
 
 def alle_themen(fid, themen_basis):
-    """Merge topics from stoff2 + stoff4 (core subjects) or stoff3 (additional subjects)."""
+    """Merge topics from stoff2 + stoff4 + stoff5 (core subjects) or stoff3 (additional subjects)."""
     out = []
     gesehen = set()
-    for t in themen_basis + stoff4.THEMEN_ZUSATZ.get(fid, []) + stoff3.THEMEN_EXTRA.get(fid, []):
+    for t in (
+        themen_basis
+        + stoff4.THEMEN_ZUSATZ.get(fid, [])
+        + stoff3.THEMEN_EXTRA.get(fid, [])
+        + stoff5.THEMEN_AUSBAU.get(fid, [])
+    ):
         if t["id"] not in gesehen:
             gesehen.add(t["id"])
             out.append(t)
+    return out
+
+
+def bereiche_fuer(fid, themen_liste):
+    """Return validated chapter/area groupings covering every topic of the subject."""
+    valid_ids = {t["id"] for t in themen_liste}
+    assigned = set()
+    out = []
+    for b in stoff5.BEREICHE_MAP.get(fid, []):
+        topics = [tid for tid in b["topics"] if tid in valid_ids and tid not in assigned]
+        if topics:
+            assigned.update(topics)
+            out.append({
+                "id": b["id"],
+                "titel": b["titel"],
+                "beschreibung": b["beschreibung"],
+                "topics": topics,
+            })
+    rest = [t["id"] for t in themen_liste if t["id"] not in assigned]
+    if rest:
+        out.append({
+            "id": fid + "-alle",
+            "titel": "Themenbereich Klasse 8",
+            "beschreibung": "Alle Lernbereiche und Unterthemen dieses Faches im Überblick.",
+            "topics": rest,
+        })
     return out
 
 
@@ -80,8 +112,8 @@ def fach_daten(f):
         kk["thema"] = themen_titel.get(kk["topic"], kk["unterthema"])
         karten_liste.append(kk)
 
-    # 2) Additional cards from stoff2, stoff3, stoff4 (thema field holds the topic ID)
-    for quelle in (stoff2.EXTRA, stoff3.KARTEN_EXTRA, stoff4.KARTEN_ZUSATZ):
+    # 2) Additional cards from stoff2, stoff3, stoff4, stoff5 (thema field holds the topic ID)
+    for quelle in (stoff2.EXTRA, stoff3.KARTEN_EXTRA, stoff4.KARTEN_ZUSATZ, stoff5.KARTEN_AUSBAU):
         for k in quelle.get(f["id"], []):
             kk = dict(k)
             kk["topic"] = kk.get("thema", "")
@@ -94,8 +126,10 @@ def fach_daten(f):
         "id": f["id"],
         "name": f["name"],
         "farbe": f["farbe"],
-        "thema": f["thema"],
+        "wpfg1": f["id"] in stoff5.WPFG1_FAECHER,
+        "thema": stoff5.FACH_THEMA_OVERRIDE.get(f["id"], f["thema"]),
         "hinweis": f["hinweis"],
+        "bereiche": bereiche_fuer(f["id"], themen_liste),
         "themen": themen_liste,
         "quellen": alle_quellen(f["id"]),
         "karten": karten_liste,

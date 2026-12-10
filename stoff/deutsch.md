@@ -340,3 +340,35 @@ Rechtschreib- und Grammatikregeln gezielt anwenden; die Rechtschreibprüfung erk
 - **Erklärung:** Zitat = wörtlich mit Anführungszeichen und Quellenangabe.
 
 ---
+
+## Aufklärung, Klassik & Zitieren in Textuntersuchungen
+
+**Lernziel:** Ideale der Aufklärung (Lessing) und Klassik (Goethe) einordnen und Textbelege sauber zitieren.
+
+**Dauer:** ca. 8 Min · **Niveau:** 2/3 · **Grafik:** `text`
+
+### Kurz erklärt
+
+Die Epoche der Aufklärung (18. Jh.) betont Vernunft, Toleranz und Eigenverantwortung („Habe Mut, dich deines eigenen Verstandes zu bedienen“ – Kant).
+
+Im Sturm und Drang sowie der Weimarer Klassik (z. B. Goethe) stehen das Spannungsfeld von Gefühl vs. Vernunft und Humanität im Mittelpunkt.
+
+Bei Textanalysen und Stellungnahmen werden Behauptungen immer mit wörtlichen oder sinngemäßen Belegen gestützt.
+
+Wörtliche Zitate stehen in Anführungszeichen und erhalten die genaue Zeilen-/Seitenangabe in Klammern (z. B. Z. 12–14).
+
+**Beispiel:** In Lessings Ringparabel (Nathan der Weise) steht religiöse Toleranz statt Ausgrenzung im Zentrum.
+
+### Abfrage-Fragen (2)
+
+**[w8_de01 · merksatz]** Welche Grundideen prägen die Epoche der Aufklärung im 18. Jahrhundert?
+
+- **Antwort:** Vertrauen auf den eigenen Verstand, religiöse und menschliche Toleranz sowie eigenverantwortliches Handeln.
+- **Erklärung:** Leitsatz nach Kant: „Habe Mut, dich deines eigenen Verstandes zu bedienen!“
+
+**[w8_de02 · anwendung]** Wie belegt man eine Textaussage in einer Textuntersuchung formal richtig?
+
+- **Antwort:** Behauptung formulieren, genaues wörtliches Zitat in Anführungszeichen (oder sinngemäßen Beleg mit „vgl.“) anfügen und Zeilen- oder Seitenzahl in Klammern angeben.
+- **Erklärung:** Ohne Beleg bleibt jede Deutung nur eine unbewiesene Behauptung.
+
+---

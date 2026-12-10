@@ -17,9 +17,6 @@ index.html        # open in any browser — done
 # Option 2: local server (e.g., for preview)
 python3 -m http.server 8000
 # then open http://localhost:8000
-
-# Option 3: Windows desktop app (GitHub Release asset)
-# Download Lernpfad.exe from the repository's Releases page
 ```
 
 **Sync progress across devices:** In the app under *Daten* → „JSON herunterladen". On another device under *Daten*, paste the JSON or choose the file.
@@ -32,8 +29,8 @@ All data is stored in browser `localStorage`. If blocked (e.g., inside a preview
 | Area | Feature |
 |---|---|
 | **Heute** | 3 daily tasks, due cards first, 2-minute emergency mode, "what's coming back" preview |
-| **Fächer & Themen** | LearningView-style hierarchy: Subject → Search box → Topic with learning objective, difficulty level, duration, completion status |
-| **Learning Texts** | 121 short explanations in plain German, one example each, animated SVG diagram (toggleable; explicit templates for all 22 subjects) |
+| **Fächer & Themen** | 3-level WPFG I hierarchy: Subject (filtered to WPFG I by default, toggleable to all 22) → Full-Year Chapter (*Themenbereich*) → Subtopic & Mode Selection |
+| **Reading Texts & Mini-Videos** | 138 structured explanations in plain German, highlighted formulas/examples, upgraded dark/light SVGs, and interactive 4-step offline "Mini-Erklärvideo" players |
 | **Exercise Formats** | Multiple Choice (*Auswahl*), Word Bank (*Wortbank*), Ordering (*Reihenfolge*), Canvas Sketch (*Skizze*), Free Text (*Freitext*) — freely selectable per card when supported |
 | **Tolerant Answer Check** | Compares free-text answers against the solution (numeric equivalence, sign & chemical subscript awareness, normalized text, Levenshtein distance): suggests "Passt" or "Fast richtig" with hints. Small mistakes count as **„Fast“** — no gap created, repeated in 2 days |
 | **Learning Coach** | Rule-based coach: responds to mistakes, links back to the explanation, announces the next review interval. **No AI, no API key** |
@@ -44,7 +41,7 @@ All data is stored in browser `localStorage`. If blocked (e.g., inside a preview
 | **Notes Import (*Mitschrieb*)** | Line-by-line text → 2 cards per line (recall + why-question), photo → sketch drill, plus custom cards with direct "Üben" practice |
 | **Data (*Daten*)** | Validated JSON export/import, two-step reset confirmation, live storage/quota status |
 
-**Scope:** 22 subjects · 121 topics · **376 study cards**.
+**Scope:** 22 subjects (15 WPFG I focus subjects highlighted by default) · 138 topics · **419 study cards**.
 
 | Group | Subjects |
 |---|---|
@@ -86,6 +83,7 @@ tools/
   stoff2.py                Core subject texts & 48 topics + 71 extra cards
   stoff3.py                15 additional subjects (English to Sport): 58 topics, 93 cards
   stoff4.py                Supplementary core curriculum topics: 15 topics, 41 cards
+  stoff5.py                WPFG I Grade 8 full-year chapters (BEREICHE_MAP) + expansion (17 topics, 43 cards)
   build.py                 Generates index.html, data/karten.json, stoff/*.md, docs/
 data/karten.json           Machine-readable curriculum database (22 subjects)
 stoff/*.md                 Human-readable Markdown study modules
