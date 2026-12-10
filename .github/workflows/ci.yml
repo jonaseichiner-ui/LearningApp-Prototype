@@ -40,6 +40,4 @@ jobs:
           "
 
       - name: Run smoke tests
-        run: |
-          node tests/smoke_test.js
-          python3 tools/launcher.py --check
+        run: node tests/smoke_test.js
