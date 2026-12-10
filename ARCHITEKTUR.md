@@ -148,13 +148,15 @@ Animations use pure CSS keyframes with `.anim`; `body.bewegung-aus .anim` and `@
 
 ---
 
-## 9. Tests & CI
+## 9. Tests, CI & Windows Desktop Release
 
-`tests/smoke_test.js` runs `index.html`'s inline JS inside a Node VM DOM harness and verifies embedded JSON parity with `data/karten.json`, syntax validity, all views, all 121 topic SVGs, the 3-phase loop, all 5 formats, coordinate/abbreviation edge cases in `Reihenfolge`, `vergleicheAntwort` (including sign and chemical formula checks), search with umlaut normalization and custom cards, practice exams, JSON validation/image sanitization, storage quota warnings, and curriculum consistency.
+`tests/smoke_test.js` runs `index.html`'s inline JS inside a Node VM DOM harness and verifies embedded JSON parity with `data/karten.json`, syntax validity, all views, all 121 topic SVGs, the 3-phase loop, keyboard shortcuts, gap-drill quick launch, all 5 formats, coordinate/abbreviation edge cases in `Reihenfolge`, `vergleicheAntwort` (including sign and chemical formula checks), search with umlaut normalization and custom cards, practice exams, JSON validation/image sanitization, storage quota warnings, and curriculum consistency.
 
 ```bash
 python3 tools/build.py
 node tests/smoke_test.js
+python3 tools/launcher.py --check
 ```
 
-`.github/workflows/ci.yml` runs the build parity check (`git diff --exit-code`), inline JS `node --check`, and `node tests/smoke_test.js` on every push and pull request.
+- `.github/workflows/ci.yml` runs the build parity check (`git diff --exit-code`), inline JS `node --check`, `node tests/smoke_test.js`, and `python3 tools/launcher.py --check` on every push and pull request.
+- `.github/workflows/release.yml` runs on `windows-latest` (triggered by `v*` tags or manual dispatch), bundles `index.html` and `tools/lernpfad.ico` via PyInstaller + `pywebview` (`tools/launcher.py`) into `Lernpfad.exe`, and publishes both `Lernpfad.exe` and `index.html` to a GitHub Release.

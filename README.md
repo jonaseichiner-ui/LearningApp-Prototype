@@ -17,6 +17,9 @@ index.html        # open in any browser — done
 # Option 2: local server (e.g., for preview)
 python3 -m http.server 8000
 # then open http://localhost:8000
+
+# Option 3: Windows desktop app (GitHub Release asset)
+# Download Lernpfad.exe from the repository's Releases page
 ```
 
 **Sync progress across devices:** In the app under *Daten* → „JSON herunterladen". On another device under *Daten*, paste the JSON or choose the file.
@@ -84,12 +87,15 @@ tools/
   stoff3.py                15 additional subjects (English to Sport): 58 topics, 93 cards
   stoff4.py                Supplementary core curriculum topics: 15 topics, 41 cards
   build.py                 Generates index.html, data/karten.json, stoff/*.md, docs/
+  launcher.py              Desktop window launcher for Lernpfad.exe (127.0.0.1 + pywebview/Edge)
+  lernpfad.ico             Application icon bundled into Lernpfad.exe
 data/karten.json           Machine-readable curriculum database (22 subjects)
 stoff/*.md                 Human-readable Markdown study modules
 stoff/physik-thermodynamik.md   Detailed thermodynamics exam prep module
 docs/stoff-uebersicht.md   Topic overview
 tests/smoke_test.js        Node VM DOM test suite covering all views and flows
 .github/workflows/ci.yml   CI: build verification + JS syntax check + smoke tests
+.github/workflows/release.yml  Windows PyInstaller build -> GitHub Release (Lernpfad.exe + index.html)
 .gitignore                 Ignores Python cache, secrets, editor/OS artifacts
 ```
 

@@ -319,6 +319,23 @@ click({ act: 'lernen', fach: 'englisch' });
 click({ act: 'thema-start', fach: 'englisch' }); check('thema-start starts subject session', 'Kurz einordnen', 'Englisch');
 click({ act: 'nav', view: 'heute' }); click({ act: 'start', modus: 'notfall' });
 check('2-minute mode', '2-Minuten-Modus');
+// Verify keyboard shortcuts in session (Enter -> phase2, 1/2/3 in MC/Phase3)
+handlers.keydown({ key: 'Enter', target: { tagName: 'BODY' }, preventDefault() {} });
+check('Keyboard Enter advances Phase 1 -> Phase 2', 'Abfragen – ohne Blick');
+click({ act: 'format', format: 'mc' });
+handlers.keydown({ key: '1', target: { tagName: 'BODY' }, preventDefault() {} });
+check('Keyboard 1 selects MC option -> Phase 3', 'Abgleichen & verstehen');
+handlers.keydown({ key: '1', target: { tagName: 'BODY' }, preventDefault() {} });
+check('Keyboard 1 rates card -> Geschafft', 'Geschafft');
+
+// Verify start-luecken button and session flow when a gap exists
+click({ act: 'nav', view: 'heute' }); click({ act: 'karte', id: 'p02' });
+click({ act: 'phase2' }); click({ act: 'phase3', vorgemerkt: '1' }); click({ act: 'bewerten', ok: '0' });
+click({ act: 'nav', view: 'heute' });
+check('Heute shows Lücken üben quick button', 'Lücken üben (1)');
+click({ act: 'start-luecken' });
+check('start-luecken launches gap drill session', 'Kurz einordnen');
+click({ act: 'nav', view: 'heute' }); click({ act: 'start', modus: 'notfall' });
 click({ act: 'bewegung' }); check('Motion toggleable', 'Abbrechen', 'Lernbegleiter');
 click({ act: 'nav', view: 'heute' }); check('Back to Heute', 'Aktuelles · 3 Dinge');
 

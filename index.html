@@ -70,6 +70,7 @@
   .btn.ghost:hover{background:var(--sanft);color:var(--blau)}
   .btn.small{padding:6px 11px;font-size:12px}
   .btn.warn{color:var(--rot)}
+  button:focus-visible,.thema:focus-visible{outline:2px solid var(--blau);outline-offset:2px}
   .reihe{display:flex;gap:9px;flex-wrap:wrap;align-items:center}
   .bar{height:9px;background:#e7edf3;border-radius:99px;overflow:hidden;margin:10px 0}
   .bar i{display:block;height:100%;background:var(--tuerk);border-radius:99px;transition:width .35s}
@@ -153,21 +154,27 @@
   .kartezeile{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-bottom:1px solid var(--rand)}
   .kartezeile:last-child{border-bottom:0}
   .kartezeile .txt{flex:1;min-width:0}
-  .pfad{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;padding:6px 0}
-  .knoten{width:92px;text-align:center;cursor:pointer;border:0;background:none;font:inherit}
-  .knoten .rund{width:66px;height:66px;margin:0 auto;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  .pfad{display:grid;grid-template-columns:repeat(auto-fill,minmax(106px,1fr));gap:14px 10px;padding:8px 0}
+  .knoten{width:auto;text-align:center;cursor:pointer;border:0;background:none;font:inherit;padding:4px 2px;border-radius:10px}
+  .knoten:hover{background:var(--sanft)}
+  .knoten .rund{width:62px;height:62px;margin:0 auto;border-radius:50%;display:flex;align-items:center;justify-content:center;
     font-size:22px;font-weight:800;color:#fff;border-bottom:5px solid rgba(0,0,0,.15);transition:transform .12s}
   .knoten:hover .rund{transform:translateY(-3px)}
-  .knoten .name{font-size:11px;font-weight:800;margin-top:6px;text-transform:uppercase;letter-spacing:.3px}
+  .knoten .name{font-size:11px;font-weight:800;margin-top:6px;text-transform:uppercase;letter-spacing:.3px;line-height:1.25}
   .knoten .sub{font-size:10.5px;color:var(--muted);font-weight:700}
   .journal-eintrag{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--rand);font-size:13px}
   .journal-eintrag:last-child{border-bottom:0}
   .journal-eintrag .zeit{color:var(--muted);font-size:11px;font-weight:700;white-space:nowrap;width:110px;flex:none}
+  .kbd{display:inline-block;font-size:10px;font-weight:800;padding:1px 5px;border-radius:4px;border:1px solid #d5dfe8;background:#f7f9fb;color:var(--muted);margin-left:4px;vertical-align:middle}
   footer{max-width:1080px;margin:0 auto;padding:0 28px 36px;color:var(--muted);font-size:11px}
   @media(max-width:900px){
     .shell{display:block}.side{width:100%;height:auto;position:static;border-right:0;border-bottom:1px solid var(--rand)}
-    .side-scroll{max-height:210px}.topbar{padding:11px 16px}main{padding:18px 14px 60px}
-    .grid,.grid2{grid-template-columns:1fr}.stats{font-size:11px;gap:9px}
+    .side-scroll{max-height:250px}.topbar{padding:11px 16px}main{padding:18px 14px 60px}
+    .grid,.grid2{grid-template-columns:1fr}.stats{font-size:11px;gap:9px}.kbd{display:none}
+  }
+  @media print{
+    .side,.topbar,footer,.btn,.formate,.coach{display:none!important}
+    .shell{display:block}main{padding:0;max-width:none}.box{box-shadow:none;break-inside:avoid}
   }
 </style>
 </head>
@@ -189,10 +196,10 @@
     <div class="side-scroll">
       <div class="side-label">Suche</div>
       <input id="suche" type="text" placeholder="Thema oder Frage suchen …" autocomplete="off">
-      <div class="side-label">Fächer</div>
-      <div id="fachnav"></div>
       <div class="side-label">Bereiche</div>
       <div id="bereichnav"></div>
+      <div class="side-label">Fächer</div>
+      <div id="fachnav"></div>
     </div>
     <div class="side-foot">
       <button id="bewegung-toggle" data-act="bewegung">Bewegung: an</button>
@@ -418,6 +425,7 @@ function grafik(id,titel){
 
 /* ===================== Navigation ===================== */
 function renderNav(){
+  const due=faellig().length, luecken=offeneLuecken().length;
   document.getElementById('fachnav').innerHTML=STOFF.faecher.map(function(f){
     return '<button class="navitem '+(view==='lernen'&&fachId===f.id?'aktiv':'')+'" data-act="lernen" data-fach="'+esc(f.id)+'">'+
       '<span class="dot" style="background:'+esc(f.farbe)+'"></span>'+esc(f.name)+
@@ -426,12 +434,14 @@ function renderNav(){
   document.getElementById('bereichnav').innerHTML=BEREICHE.map(function(b){
     const aktiv=(view===b.id)||(view==='thema'&&b.id==='lernen')||(view==='suche'&&b.id==='lernen')||
       (view==='session'&&b.id==='heute')||(view.indexOf('probe')===0&&b.id==='probe');
+    const cnt=b.id==='luecken'&&luecken?luecken:(b.id==='heute'&&due?due:0);
     return '<button class="navitem '+(aktiv?'aktiv':'')+'" data-act="nav" data-view="'+b.id+'">'+
-      '<span style="width:16px;text-align:center;color:'+(aktiv?'var(--blau)':'var(--muted)')+'">'+b.ico+'</span>'+esc(b.name)+'</button>';
+      '<span style="width:16px;text-align:center;color:'+(aktiv?'var(--blau)':'var(--muted)')+'">'+b.ico+'</span>'+esc(b.name)+
+      (cnt?'<span class="cnt">'+cnt+'</span>':'')+'</button>';
   }).join('');
   document.getElementById('kopf-tage').textContent=tageDabei();
   document.getElementById('kopf-xp').textContent=S.xp;
-  document.getElementById('kopf-luecken').textContent=offeneLuecken().length;
+  document.getElementById('kopf-luecken').textContent=luecken;
   document.getElementById('bewegung-toggle').textContent='Bewegung: '+(S.bewegung?'an':'aus');
   document.body.classList.toggle('bewegung-aus',!S.bewegung);
   const crumb=document.getElementById('crumb');
@@ -446,10 +456,11 @@ function renderNav(){
 /* ===================== Heute ===================== */
 function renderHeute(){
   const h=heute(), erledigt=Math.min(S.tage[h]||0,3), due=faellig().length, luecken=offeneLuecken().length;
+  const gesamt=alleKarten().length, begonnen=Object.keys(S.fortschritt).length;
   const d1=plusTage(1),d3=plusTage(3),d7=plusTage(7); let m1=0,m3=0,m7=0,sp=0;
   Object.keys(S.fortschritt).forEach(function(id){ const d=S.fortschritt[id].due;
     if(d===d1)m1++; else if(d>d1&&d<=d3)m3++; else if(d>d3&&d<=d7)m7++; else if(d>d7)sp++; });
-  let html='<h1>Guten Tag 👋</h1><p class="muted">'+esc(datumLang())+' · '+STOFF.faecher.length+' Fächer · '+alleKarten().length+' Fragen</p>';
+  let html='<h1>Guten Tag 👋</h1><p class="muted">'+esc(datumLang())+' · '+STOFF.faecher.length+' Fächer · '+gesamt+' Fragen</p>';
   html+=coach(erledigt?'Du warst heute schon dran. Weiter im gleichen Tempo – 3 Dinge reichen.':'Kurz einordnen, dann abfragen. Ich erkläre dir sofort, wenn etwas nicht sitzt.');
   html+='<div class="grid" style="margin:16px 0"><div class="stat"><b>'+due+'</b><span>heute fällig</span></div>'+
     '<div class="stat"><b>'+luecken+'</b><span>offene Lücken</span></div>'+
@@ -457,6 +468,7 @@ function renderHeute(){
   html+='<div class="box"><h2>Aktuelles · 3 Dinge</h2><div class="bar"><i style="width:'+(erledigt/3*100)+'%"></i></div>'+
     '<p class="klein muted">Fällige Karten und Lücken kommen zuerst. Keine Streak-Strafe, kein Zeitdruck.</p>'+
     '<div class="reihe" style="margin-top:14px"><button class="btn primary" data-act="start" data-modus="normal">▶ 3 Aufgaben starten</button>'+
+    (luecken?'<button class="btn" data-act="start-luecken">🎯 Lücken üben ('+luecken+')</button>':'')+
     '<button class="btn" data-act="start" data-modus="notfall">Nur 2 Minuten</button></div></div>';
   if(!erledigt) html+='<div class="box sanft klein">Noch nichts gemacht heute? Eine einzige Karte reicht – „Nur 2 Minuten".</div>';
   html+='<div class="grid2"><div class="box"><h2>So lernst du hier</h2><ol style="padding-left:19px;margin:6px 0">'+ 
@@ -464,7 +476,7 @@ function renderHeute(){
     '<li><b>Fehler sofort erklären</b></li><li><b>Wiederkommen</b> an Tag 1 / 3 / 7 / 14</li></ol>'+
     '<p class="klein muted" style="margin-top:10px">Mehrmals durchlesen fühlt sich nach Lernen an, ist aber nur Wiedererkennen.</p></div>'+
     '<div class="box"><h2>Was kommt wieder</h2><p class="klein">Morgen: <b>'+m1+'</b> · In 1–3 Tagen: <b>'+m3+'</b><br>In 4–7 Tagen: <b>'+m7+'</b> · Später: <b>'+sp+'</b></p>'+
-    '<p class="klein muted">Offene Lücken werden automatisch zuerst eingeplant.</p></div></div>';
+    '<p class="klein muted">'+begonnen+' von '+gesamt+' Fragen gestartet · offene Lücken werden zuerst eingeplant.</p></div></div>';
   html+='<div class="box"><h2>Dein Lernpfad</h2><p class="klein muted">Fach anklicken = 3 Aufgaben aus genau diesem Fach.</p><div class="pfad">';
   STOFF.faecher.forEach(function(f){ const gelernt=f.karten.filter(function(k){return S.fortschritt[k.id];}).length;
     const pct=f.karten.length?Math.round(gelernt/f.karten.length*100):0;
@@ -498,7 +510,7 @@ function themenListe(fid,q){
     const offen=offeneLuecken().filter(function(l){return ks.some(function(k){return k.id===l.cardId;});}).length;
     const zustand=gelernt===ks.length&&ks.length?'fertig':(gelernt?'arbeit':'offen');
     const label=zustand==='fertig'?'Bearbeitet':zustand==='arbeit'?'In Arbeit':'Offen';
-    return '<div class="thema anim-ein" data-act="thema" data-fach="'+esc(fid)+'" data-tid="'+esc(t.id)+'">'+
+    return '<div class="thema anim-ein" tabindex="0" role="button" style="border-left-color:'+esc(f.farbe||'#2f6da8')+'" data-act="thema" data-fach="'+esc(fid)+'" data-tid="'+esc(t.id)+'">'+
       '<div class="ico">'+symb(fid)+'</div><div class="txt"><strong>'+esc(t.titel)+'</strong>'+
       '<div class="ziel">'+esc(t.lernziel)+'</div><div class="meta"><span>◷ '+t.dauer+' Min</span>'+
       '<span class="niveau">'+'●'.repeat(t.niveau)+'○'.repeat(3-t.niveau)+'</span>'+
@@ -512,7 +524,8 @@ function renderThema(){
   if(!f||!t) return '<p>Thema nicht gefunden.</p>';
   const ks=kartenVonThema(fachId,themaId);
   const gelernt=ks.filter(function(k){return S.fortschritt[k.id];}).length;
-  let html='<button class="btn ghost small" data-act="lernen" data-fach="'+esc(fachId)+'">← Alle Themen in '+esc(f.name)+'</button>';
+  let html='<div class="reihe" style="justify-content:space-between"><button class="btn ghost small" data-act="lernen" data-fach="'+esc(fachId)+'">← Alle Themen in '+esc(f.name)+'</button>'+
+    '<button class="btn ghost small" data-act="drucken">Drucken / PDF</button></div>';
   html+='<h1 style="margin-top:12px">'+esc(t.titel)+'</h1>'+
     '<p class="muted"><b>Lernziel:</b> '+esc(t.lernziel)+' · ca. '+t.dauer+' Min · Niveau '+t.niveau+'/3 · '+ks.length+' Fragen</p>';
   html+='<div class="box" style="margin-top:16px"><h2>Kurz erklärt</h2>'+grafik(t.grafik,t.titel);
@@ -520,7 +533,8 @@ function renderThema(){
   html+='<div class="beispiel" style="margin-top:14px"><b>Beispiel:</b> '+esc(t.beispiel)+'</div>';
   html+='<p class="klein muted" style="margin-top:12px">Einmal lesen reicht. Danach wird abgefragt – nicht nochmal durchlesen.</p></div>';
   html+='<div class="box"><div class="reihe" style="justify-content:space-between"><h2 style="margin:0">Fragen zu diesem Thema</h2>'+
-    '<span class="badge grau">'+gelernt+' / '+ks.length+' bearbeitet</span></div>';
+    '<span class="badge grau">'+gelernt+' / '+ks.length+' bearbeitet</span></div>'+
+    '<div class="bar"><i style="width:'+(ks.length?gelernt/ks.length*100:0)+'%"></i></div>';
   ks.forEach(function(k){ const st=stand(k.id);
     html+='<div class="kartezeile"><div class="txt"><span class="badge grau">'+esc(TYP[k.typ]||k.typ)+'</span> '+
       '<span class="badge '+(S.fortschritt[k.id]?'gruen':'')+'">'+(S.fortschritt[k.id]?'Stufe '+st.level:'neu')+'</span> '+
@@ -697,9 +711,10 @@ function renderSession(){
       '<button class="btn ghost" data-act="nav" data-view="heute">Zu Heute</button></div></div>';
   }
   const k=sess.karten[sess.idx], st=stand(k.id);
-  let html='<div class="reihe" style="justify-content:space-between;margin-bottom:12px">'+
+  let html='<div class="reihe" style="justify-content:space-between;margin-bottom:6px">'+
     '<button class="btn ghost small" data-act="nav" data-view="heute">← Abbrechen</button>'+
     '<span class="klein muted">'+(sess.idx+1)+' / '+sess.karten.length+(sess.modus==='notfall'?' · 2-Minuten-Modus':'')+'</span></div>';
+  html+='<div class="bar" style="margin:0 0 12px;height:6px"><i style="width:'+((sess.idx+(sess.phase-1)/3)/sess.karten.length*100)+'%"></i></div>';
   html+='<div class="reihe" style="margin-bottom:8px"><span class="badge">'+esc(k.fachName)+'</span>'+
     '<span class="badge grau">'+esc(TYP[k.typ]||k.typ)+'</span><span class="badge grau">'+esc(k.thema)+'</span>'+
     (S.fortschritt[k.id]?'<span class="badge gruen">Wiederholung · Stufe '+st.level+'</span>':'<span class="badge gelb">neu</span>')+'</div>';
@@ -731,9 +746,9 @@ function renderSession(){
       formatKnopf('reihenfolge','Reihenfolge',!hatRf,'Nur bei 2–7 Schritten verfügbar')+
       formatKnopf('skizze','Skizze',false,'')+formatKnopf('frei','Selbst schreiben',false,'')+'</div>';
     if(sess.format==='mc'){
-      html+='<p class="klein muted">Eine Antwort auswählen. Falsche Antworten kommen automatisch aus anderen Karten – wenn eine unsinnig klingt, wechsle auf „Selbst schreiben".</p>';
+      html+='<p class="klein muted">Eine Antwort auswählen (oder Taste <span class="kbd">1</span>–<span class="kbd">3</span>). Falsche Antworten kommen automatisch aus anderen Karten – wenn eine unsinnig klingt, wechsle auf „Selbst schreiben".</p>';
       (sess.optionen? sess.optionen.liste:[]).forEach(function(o,i){
-        html+='<button class="option '+(sess.gewaehlt===i?'gewaehlt':'')+'" data-act="mc" data-i="'+i+'">'+esc(o)+'</button>';
+        html+='<button class="option '+(sess.gewaehlt===i?'gewaehlt':'')+'" data-act="mc" data-i="'+i+'"><span class="kbd" style="margin:0 8px 0 0">'+(i+1)+'</span>'+esc(o)+'</button>';
       });
     } else if(sess.format==='wortbank'||sess.format==='reihenfolge'){
       html+='<p class="klein muted">'+(sess.format==='wortbank'?'Tippe die Wörter in der richtigen Reihenfolge an.':'Bring die Schritte in die richtige Reihenfolge.')+'</p>';
@@ -748,8 +763,8 @@ function renderSession(){
       html+='<div class="reihe" style="margin-top:12px"><button class="btn primary" data-act="pruefen">Fertig – vergleichen</button>'+
         '<button class="btn ghost small" data-act="skizze-leeren">Leeren</button></div>';
     } else {
-      html+='<label for="antwortfeld">Deine Antwort</label><textarea id="antwortfeld" placeholder="Aus dem Kopf aufschreiben."></textarea>';
-      html+='<div class="reihe" style="margin-top:14px"><button class="btn primary" data-act="pruefen">Vergleichen</button></div>';
+      html+='<label for="antwortfeld">Deine Antwort</label><textarea id="antwortfeld" placeholder="Aus dem Kopf aufschreiben. (Strg+Enter zum Vergleichen)"></textarea>';
+      html+='<div class="reihe" style="margin-top:14px"><button class="btn primary" data-act="pruefen">Vergleichen <span class="kbd">Strg+↵</span></button></div>';
     }
     html+='<div class="reihe" style="margin-top:16px"><button class="btn ghost small" data-act="phase3" data-vorgemerkt="1">Erklärung zeigen, ich weiß nicht</button></div></div>';
     return html;
@@ -777,9 +792,9 @@ function renderSession(){
   const safeImg=sicheresBild(k.bild);
   if(safeImg) html+='<img class="bild" src="'+esc(safeImg)+'" alt="Mitschrieb" style="max-width:100%;border-radius:10px;margin-top:10px">';
   html+='<p class="klein muted" style="margin-top:14px">Ehrlich bewerten. Kleine Fehler zählen als „Fast“ – das ist keine Lücke.</p>';
-  html+='<div class="reihe"><button class="btn gruen'+(vorschlag==='1'?' vorschlag':'')+'" data-act="bewerten" data-ok="1">✓ Wusste ich</button>'+
-    '<button class="btn gelb'+(vorschlag==='2'?' vorschlag':'')+'" data-act="bewerten" data-ok="2">≈ Fast (kleiner Fehler)</button>'+
-    '<button class="btn rot'+(vorschlag==='0'?' vorschlag':'')+'" data-act="bewerten" data-ok="0">✗ Wusste ich nicht</button></div></div>';
+  html+='<div class="reihe"><button class="btn gruen'+(vorschlag==='1'?' vorschlag':'')+'" data-act="bewerten" data-ok="1">✓ Wusste ich <span class="kbd">1</span></button>'+
+    '<button class="btn gelb'+(vorschlag==='2'?' vorschlag':'')+'" data-act="bewerten" data-ok="2">≈ Fast (kleiner Fehler) <span class="kbd">2</span></button>'+
+    '<button class="btn rot'+(vorschlag==='0'?' vorschlag':'')+'" data-act="bewerten" data-ok="0">✗ Wusste ich nicht <span class="kbd">3</span></button></div></div>';
   return html;
 }
 function initSkizze(){
@@ -972,7 +987,10 @@ function render(){
   }
   app.innerHTML=html;
   const s=document.getElementById('suche'); if(s&&s.value!==suchbegriff) s.value=suchbegriff;
-  if(view==='session'&&sess&&!sess.fertig&&sess.phase===2&&sess.format==='skizze') initSkizze();
+  if(view==='session'&&sess&&!sess.fertig&&sess.phase===2){
+    if(sess.format==='skizze') initSkizze();
+    else if(sess.format==='frei'){ const af=document.getElementById('antwortfeld'); if(af&&typeof af.focus==='function') af.focus(); }
+  }
 }
 
 /* ===================== Aktionen ===================== */
@@ -985,7 +1003,13 @@ document.addEventListener('click',function(ev){
     case 'thema': fachId=el.dataset.fach; themaId=el.dataset.tid; setView('thema'); break;
     case 'suche': setView('suche'); break;
     case 'bewegung': S.bewegung=!S.bewegung; speichern(S); render(); break;
+    case 'drucken': if(typeof window!=='undefined'&&typeof window.print==='function') window.print(); break;
     case 'start': neueSession(bauQueue(el.dataset.modus==='notfall'?1:3),el.dataset.modus); break;
+    case 'start-luecken': {
+      const ks=[], seen={};
+      offeneLuecken().forEach(function(l){ const k=karteById(l.cardId); if(k&&!seen[k.id]&&ks.length<5){ seen[k.id]=1; ks.push(k); } });
+      neueSession(ks,'luecken'); break;
+    }
     case 'pfad': neueSession(bauQueue(3,el.dataset.fach),'pfad'); break;
     case 'thema-start': neueSession(bauQueue(3,el.dataset.fach),'pfad'); break;
     case 'thema-ueben': neueSession(shuffle(kartenVonThema(el.dataset.fach,el.dataset.tid)).slice(0,5),'thema'); break;
@@ -1127,6 +1151,41 @@ document.addEventListener('change',function(ev){
       const d2=JSON.parse(r.result); if(!isPlainObj(d2)) throw 0;
       S=normalisieren(d2); speichern(S); sage('Fortschritt aus Datei übernommen.');
     }catch(e){ sage('Datei ist kein gültiges JSON-Objekt.'); } }; r.readAsText(d);
+  }
+});
+
+/* ===================== Tastaturkürzel ===================== */
+document.addEventListener('keydown',function(ev){
+  const tag=(ev.target&&ev.target.tagName)||'';
+  const imFeld=(tag==='INPUT'||tag==='TEXTAREA'||tag==='SELECT');
+  if((ev.key==='Enter'||ev.key===' ')&&ev.target&&ev.target.classList&&ev.target.classList.contains('thema')){
+    ev.preventDefault(); fachId=ev.target.dataset.fach; themaId=ev.target.dataset.tid; setView('thema'); return;
+  }
+  if(view==='session'&&sess&&!sess.fertig){
+    if(sess.phase===2&&sess.format==='frei'&&(ev.ctrlKey||ev.metaKey)&&ev.key==='Enter'){
+      ev.preventDefault();
+      const f=document.getElementById('antwortfeld'); if(f) sess.antwort=f.value;
+      sess.vergleich=vergleicheAntwort(sess.antwort,sess.karten[sess.idx].antwort);
+      sess.phase=3; render(); window.scrollTo(0,0); return;
+    }
+    if(imFeld) return;
+    if(sess.phase===1&&ev.key==='Enter'){
+      ev.preventDefault(); sess.phase=2; render(); window.scrollTo(0,0); return;
+    }
+    if(sess.phase===2&&sess.format==='mc'&&(ev.key==='1'||ev.key==='2'||ev.key==='3')){
+      const idx=parseInt(ev.key,10)-1;
+      if(sess.optionen&&sess.optionen.liste[idx]!==undefined){
+        ev.preventDefault();
+        const opt=sess.optionen.liste[idx];
+        sess.gewaehlt=idx; sess.antwort=opt; sess.automatisch=(opt===sess.optionen.richtig);
+        sess.phase=3; render(); window.scrollTo(0,0);
+      }
+      return;
+    }
+    if(sess.phase===3&&(ev.key==='1'||ev.key==='2'||ev.key==='3')){
+      ev.preventDefault();
+      bewerten(ev.key==='1'?1:(ev.key==='2'?2:0));
+    }
   }
 });
 
