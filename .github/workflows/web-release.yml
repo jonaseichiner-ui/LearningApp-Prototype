@@ -1,0 +1,37 @@
+name: Web Release (index.html only)
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag (e.g. v2.0.0)
+        required: true
+        default: v2.0.0
+
+permissions:
+  contents: write
+
+jobs:
+  release-web:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Build and verify standalone index.html
+        run: |
+          python3 tools/build.py
+          node tests/smoke_test.js
+      - name: Publish web-only GitHub Release (index.html)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ inputs.tag }}
+        run: |
+          gh release create "$TAG" index.html \
+            --target "${{ github.sha }}" \
+            --title "Lernpfad $TAG (Web-App · WPFG I Klasse 8)" \
+            --notes "Reine Web-Version (nur \`index.html\`, keine \`.exe\`). Einfach \`index.html\` herunterladen und im Browser öffnen."
