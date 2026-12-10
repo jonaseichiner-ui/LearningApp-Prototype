@@ -428,3 +428,72 @@ Immer zuerst Planfigur, dann Reihenfolge der Schritte notieren.
 - **Erklärung:** Saubere Hilfslinien dünn, Ergebnislinien kräftig zeichnen.
 
 ---
+
+## Quadratische Terme & Extremwerte (Mathe I)
+
+**Lernziel:** Extremwerte quadratischer Terme der Form ax² + bx + c durch quadratische Ergänzung bestimmen.
+
+**Dauer:** ca. 10 Min · **Niveau:** 3/3 · **Grafik:** `koordinaten`
+
+### Kurz erklärt
+
+Ein quadratischer Term T(x) = a·(x − x_S)² + y_S heißt Scheitelform – an ihr liest man den Extremwert direkt ab.
+
+Ist a > 0, besitzt der Term ein Minimum T_min = y_S für x = x_S (Parabel nach oben offen).
+
+Ist a < 0, besitzt der Term ein Maximum T_max = y_S für x = x_S (Parabel nach unten offen).
+
+Liegt T(x) = ax² + bx + c vor, klammert man zuerst a aus den x-Gliedern aus und ergänzt quadratisch mit +(p/2)² − (p/2)².
+
+**Beispiel:** T(x) = 2(x − 3)² + 5 hat für x = 3 das Minimum T_min = 5, weil 2(x − 3)² ≥ 0 ist.
+
+### Abfrage-Fragen (3)
+
+**[w8_ma01 · rechnen]** Bestimme Extremwertart, Extremwert und zugehöriges x für T(x) = −3(x + 2)² + 7.
+
+- **Antwort:** Maximum T_max = 7 für x = −2.
+- **Erklärung:** Da der Faktor a = −3 < 0 ist, öffnet die Parabel nach unten → Maximum bei x = −2.
+
+**[w8_ma02 · rechnen]** Bringe T(x) = 2x² − 12x + 23 durch quadratische Ergänzung in Scheitelform und lies das Minimum ab.
+
+- **Antwort:** T(x) = 2(x² − 6x) + 23 = 2[(x − 3)² − 9] + 23 = 2(x − 3)² + 5 → T_min = 5 für x = 3.
+- **Erklärung:** Erst den Vorfaktor 2 aus den x-Gliedern ausklammern, dann mit (6/2)² = 9 ergänzen.
+
+**[w8_ma03 · fehler]** Worauf muss man achten, wenn man aus T(x) = 4(x − 1)² − 9 das Minimum abliest?
+
+- **Antwort:** Das Minimum liegt bei x = +1 (Vorzeichen in der Klammer umkehren!), und der Minimalwert ist −9.
+- **Erklärung:** Für x = 1 wird die Klammer (x − 1)² gleich 0.
+
+---
+
+## Geraden & Flächeninhalt mit Determinanten (Mathe I)
+
+**Lernziel:** Parallele/orthogonale Geraden aufstellen und Dreiecks-/Vierecksflächen im Koordinatensystem berechnen.
+
+**Dauer:** ca. 10 Min · **Niveau:** 3/3 · **Grafik:** `koordinaten`
+
+### Kurz erklärt
+
+Zwei Geraden g₁ und g₂ sind genau dann parallel, wenn ihre Steigungen gleich sind (m₁ = m₂).
+
+Sie stehen senkrecht aufeinander (orthogonal), wenn das Produkt ihrer Steigungen −1 ergibt: m₁ · m₂ = −1.
+
+Den Flächeninhalt eines Dreiecks ABC berechnet man im Koordinatensystem aus zwei aufspannenden Vektoren u = AB und v = AC per Determinante:
+
+A = ½ · |det(u, v)| = ½ · |u_x · v_y − u_y · v_x| (Vektoren gegen den Uhrzeigersinn ordnen!).
+
+**Beispiel:** Für u = (4|1) und v = (2|5) gilt A = ½ · |4·5 − 1·2| = ½ · 18 = 9 FE.
+
+### Abfrage-Fragen (2)
+
+**[w8_ma04 · rechnen]** Eine Gerade g hat die Steigung m₁ = 2. Welche Steigung m₂ hat jede zu g senkrechte (orthogonale) Gerade?
+
+- **Antwort:** m₂ = −0,5 (bzw. −1/2), weil m₁ · m₂ = −1 gelten muss.
+- **Erklärung:** Negativer Kehrwert: Vorzeichen umdrehen und Zähler/Nenner tauschen.
+
+**[w8_ma05 · rechnen]** Berechne den Flächeninhalt des Dreiecks mit den aufspannenden Vektoren u = (5|1) und v = (2|4).
+
+- **Antwort:** A = ½ · |5 · 4 − 1 · 2| = ½ · |20 − 2| = 9 FE.
+- **Erklärung:** Mit der zweireihigen Determinante |u_x · v_y − u_y · v_x| spart man aufwendige Höhenberechnungen.
+
+---

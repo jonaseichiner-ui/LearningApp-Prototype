@@ -1,6 +1,6 @@
 # Informationstechnologie — Klasse 8 (Stoff-Modul)
 
-**Thema:** Modular über Jgst. 5–10 · Programmierung, Tabellen, Netze, Grafik
+**Thema:** Klasse 8 (WPFG I): Algorithmen, Tabellen, Datenbanken, CAD & Datennetze
 
 **Hinweis:** Der Lehrplan ist modular und nicht nach Jahrgangsstufen sortiert – die Schule waehlt die Module aus.
 
@@ -32,7 +32,7 @@ Eingabeereignisse (Benutzereingabe, Sensorwert) und Ausgabeereignisse (Bild, Ton
 
 **Beispiel:** Wenn Temperatur > 30, dann Luefter an, sonst aus – eine zweiseitige Auswahl.
 
-### Abfrage-Fragen (2)
+### Abfrage-Fragen (3)
 
 **[it01 · definition]** Nenne die algorithmischen Grundbausteine.
 
@@ -43,6 +43,11 @@ Eingabeereignisse (Benutzereingabe, Sensorwert) und Ausgabeereignisse (Bild, Ton
 
 - **Antwort:** Ein benannter Speicherplatz mit einem Wert, der im Programm verändert werden kann.
 - **Erklärung:** Bezeichner + Wertzuweisung, z. B. zaehler = zaehler + 1.
+
+**[w8_it06 · definition]** Was beschreibt das EVA-Prinzip in der Datenverarbeitung?
+
+- **Antwort:** Eingabe → Verarbeitung → Ausgabe: Daten werden eingelesen, vom Programm verarbeitet und als Ergebnis ausgegeben.
+- **Erklärung:** Gilt vom Taschenrechner bis zum Webbrowser.
 
 ---
 
@@ -153,5 +158,74 @@ Technisches Zeichnen (WPFG I / Werken): Ansichten, Massstaebe, Masslinien, Linie
 
 - **Antwort:** Klare Gliederung, wenig Text pro Folie, passende Bilder/Grafiken, Quellenangaben, Adressatenbezug.
 - **Erklärung:** Nicht vorlesen, was auf der Folie steht.
+
+---
+
+## Datenbanksysteme: Tabellen, Schlüssel & Abfragen
+
+**Lernziel:** Relationale Datenbanken aus Tabellen, Datensätzen, Feldern und Primärschlüsseln aufbauen und abfragen.
+
+**Dauer:** ca. 9 Min · **Niveau:** 2/3 · **Grafik:** `computer`
+
+### Kurz erklärt
+
+Eine Datenbank speichert große Datenmengen strukturiert, widerspruchsfrei und schnell durchsuchbar in Tabellen (Relationen).
+
+Jede Zeile ist ein Datensatz (Objekt), jede Spalte ein Attribut (Feld mit festgelegtem Datentyp wie Text, Zahl, Datum).
+
+Der Primärschlüssel identifiziert jeden Datensatz eindeutig (z. B. KundenNr oder SchülerID – niemals doppelt!).
+
+Mit einem Fremdschlüssel verknüpft man zwei Tabellen (Beziehung, z. B. 1:n); Abfragen filtern gezielt (SELECT … FROM … WHERE …).
+
+**Beispiel:** In einer Ausleih-Datenbank verweist der Fremdschlüssel „BuchID“ in der Ausleih-Tabelle auf den Primärschlüssel der Tabelle „Bücher“.
+
+### Abfrage-Fragen (3)
+
+**[w8_it01 · definition]** Was ist der Unterschied zwischen Datensatz, Attribut und Primärschlüssel in einer Datenbanktabelle?
+
+- **Antwort:** Ein Datensatz ist eine Zeile (ein Objekt), ein Attribut ist eine Spalte (eine Eigenschaft), und der Primärschlüssel identifiziert jeden Datensatz eindeutig.
+- **Erklärung:** Zwei Schüler können gleich heißen – daher braucht man eine eindeutige SchülerID als Primärschlüssel.
+
+**[w8_it02 · warum]** Wozu braucht man in relationalen Datenbanken einen Fremdschlüssel?
+
+- **Antwort:** Er verknüpft Datensätze einer Tabelle eindeutig mit dem Primärschlüssel einer anderen Tabelle, um doppelte Datenspeicherung (Redundanz) zu vermeiden.
+- **Erklärung:** Beispiel: In der Bestelltabelle steht nur die KundenNr, nicht jedes Mal Name und Adresse.
+
+**[w8_it03 · anwendung]** Was bewirkt die Abfrage „SELECT Name FROM Schueler WHERE Klasse = '8a'“?
+
+- **Antwort:** Sie gibt aus der Tabelle „Schueler“ die Namen aller Datensätze aus, bei denen im Feld „Klasse“ der Wert „8a“ steht.
+- **Erklärung:** SELECT wählt Spalten, FROM die Tabelle und WHERE filtert Zeilen.
+
+---
+
+## Technisches Zeichnen & CAD (WPFG I)
+
+**Lernziel:** Dreitafelprojektion, Bemaßung und Grundkörper im CAD-System korrekt anwenden.
+
+**Dauer:** ca. 9 Min · **Niveau:** 2/3 · **Grafik:** `werk`
+
+### Kurz erklärt
+
+Im technischen Zeichnen und CAD (Computer Aided Design) werden Werkstücke eindeutig in Vorderansicht, Draufsicht und Seitenansicht dargestellt.
+
+Sichtbare Kanten zeichnet man als Volllinie, verdeckte Kanten als Strichlinie, Symmetrieachsen als Strichpunktlinie.
+
+Maßzahlen stehen immer in Millimeter (ohne „mm“ dahinter) mittig über bzw. links neben der Maßlinie.
+
+Im 3D-CAD entstehen Körper oft aus einer 2D-Skizze durch Extrusion (Herausziehen) oder Rotation sowie boolesche Operationen (Vereinigen, Abziehen).
+
+**Beispiel:** Ein Quader 60 × 40 × 20 mit durchgehender Bohrung Ø 12 wird im CAD durch Extrusion und Abziehen eines Zylinders modelliert.
+
+### Abfrage-Fragen (2)
+
+**[w8_it04 · merksatz]** Welche drei Linienarten unterscheidet man beim Technischen Zeichnen für sichtbare Kanten, verdeckte Kanten und Symmetrieachsen?
+
+- **Antwort:** Volllinie für sichtbare Kanten, Strichlinie für verdeckte Kanten, Strichpunktlinie für Symmetrie- bzw. Mittelachsen.
+- **Erklärung:** Ohne diese Normung könnten Werkstätten Baupläne missverstehen.
+
+**[w8_it05 · fehler]** Was ist beim Bemaßen technischer Zeichnungen an Maßzahlen unbedingt zu beachten?
+
+- **Antwort:** Maßzahlen stehen in Millimeter (ohne Einheit „mm“), zentriert über waagerechten bzw. links neben senkrechten Maßlinien.
+- **Erklärung:** Einheit „mm“ weglassen, weil Millimeter der verbindliche Standard im Maschinenbau/CAD ist.
 
 ---

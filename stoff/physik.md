@@ -1,6 +1,6 @@
 # Physik — Klasse 8 (Stoff-Modul)
 
-**Thema:** Thermodynamik I (Kapitel seit Schuljahresbeginn)
+**Thema:** Klasse 8 (WPFG I): Thermodynamik, Mechanik & Energie, Elektrizitätslehre, Wahlbereich
 
 **Hinweis:** Pruefungsrelevant laut Ansage der Lehrkraft: Temperatur, innere Energie, Temperaturmessung/-geraete, Waermestroemung, -leitung, -strahlung. Aufgabenarten: Merksaetze, Definitionen, Teilchenmodell-Erklaerungen, Versuche, Beobachtungen, Versuchsskizzen.
 
@@ -526,5 +526,170 @@ Sender-Empfänger-Modell: Quelle → Medium → Ohr/Mikrofon. Anwendungen: Ultra
 
 - **Antwort:** Schallquelle (Sender) → schwingendes Medium → Ohr/Mikrofon (Empfänger).
 - **Erklärung:** Anwendungen: Ultraschallbildgebung, Sonar, Doppler-Effekt.
+
+---
+
+## Ausdehnung & Anomalie des Wassers
+
+**Lernziel:** Längen-/Volumenänderung von Körpern und die Besonderheit von Wasser bei 4 °C erklären.
+
+**Dauer:** ca. 9 Min · **Niveau:** 2/3 · **Grafik:** `anomalie`
+
+### Kurz erklärt
+
+Fast alle festen, flüssigen und gasförmigen Stoffe dehnen sich beim Erwärmen aus, weil die Teilchen heftiger schwingen und mehr Platz brauchen.
+
+Beim Abkühlen ziehen sie sich wieder zusammen – Gase deutlich stärker als Flüssigkeiten und Feststoffe.
+
+Wasser ist eine wichtige Ausnahme (Anomalie): Es hat bei +4 °C seine größte Dichte. Kühlt es weiter von 4 °C auf 0 °C ab, dehnt es sich wieder aus!
+
+Darum schwimmt Eis oben auf dem See, und am Grund bleibt flüssiges 4-°C-Wasser für Fische übrig.
+
+**Beispiel:** Eine im Gefrierfach vergessene volle Glasflasche platzt, weil sich Wasser beim Gefrieren zu Eis um ca. 9 % ausdehnt.
+
+### Abfrage-Fragen (2)
+
+**[w8_ph01 · warum]** Warum schwimmt Eis auf flüssigem Wasser und wieso gefriert ein tiefer See meist nicht bis zum Grund?
+
+- **Antwort:** Weil Wasser bei +4 °C seine größte Dichte hat; beim weiteren Abkühlen bis 0 °C dehnt es sich aus, sodass Eis geringere Dichte besitzt und oben schwimmt, während unten 4 °C warmes Wasser bleibt.
+- **Erklärung:** Diese Anomalie des Wassers schützt Fische im Winter vor dem Erfrieren.
+
+**[w8_ph02 · fehler]** Typischer Fehler: Dehnen sich alle Flüssigkeiten beim Abkühlen immer weiter zusammen?
+
+- **Antwort:** Nein – Wasser zieht sich nur bis +4 °C zusammen und dehnt sich zwischen +4 °C und 0 °C wieder aus (Anomalie des Wassers).
+- **Erklärung:** Darum platzen volle Wasserflaschen im Gefrierfach.
+
+---
+
+## Kraftwandler: Hebel, Flaschenzug & schiefe Ebene
+
+**Lernziel:** Wirkungsweise von Kraftwandlern beschreiben und die Goldene Regel der Mechanik anwenden.
+
+**Dauer:** ca. 10 Min · **Niveau:** 2/3 · **Grafik:** `kraftwandler`
+
+### Kurz erklärt
+
+Kraftwandler wie Hebel, schiefe Ebene oder Flaschenzug verändern Betrag oder Richtung einer Kraft – sie sparen aber niemals Arbeit!
+
+Goldene Regel der Mechanik: Was man an Kraft spart, muss man an Weg zusetzen (W = F · s).
+
+Beim zweiseitigen Hebel gilt im Gleichgewicht das Hebelgesetz: Kraft · Kraftarm = Last · Lastarm (F₁ · l₁ = F₂ · l₂).
+
+Beim Flaschenzug teilt sich die Gewichtskraft auf n tragende Seilstücke: Zugkraft F = F_G / n, dafür ist der Zugweg n-mal so lang.
+
+**Beispiel:** Um eine 400 N schwere Kiste mit einem 4-Seil-Flaschenzug 1 m hochzuheben, braucht man ideal nur 100 N Zugkraft – zieht aber 4 m Seil durch.
+
+### Abfrage-Fragen (3)
+
+**[w8_ph03 · merksatz]** Wie lautet die Goldene Regel der Mechanik für Kraftwandler?
+
+- **Antwort:** Was man an Kraft spart, muss man an Weg zusetzen (die verrichtete Arbeit W = F · s bleibt im Idealfall gleich).
+- **Erklärung:** Kein Hebel und kein Flaschenzug kann Arbeit einsparen.
+
+**[w8_ph04 · rechnen]** Eine Kiste mit Gewichtskraft 600 N soll mit einem 3-Seil-Flaschenzug um 2 m gehoben werden. Wie groß sind Zugkraft F und Zugweg s (ohne Reibung)?
+
+- **Antwort:** Zugkraft F = 600 N / 3 = 200 N; Zugweg s = 3 · 2 m = 6 m.
+- **Erklärung:** W = F · s = 200 N · 6 m = 1200 J, genau wie 600 N · 2 m.
+
+**[w8_ph05 · rechnen]** Ein zweiseitiger Hebel hat links Kraftarm l₁ = 0,6 m und rechts Lastarm l₂ = 0,2 m mit Last F₂ = 300 N. Welche Kraft F₁ hält ihn im Gleichgewicht?
+
+- **Antwort:** F₁ = (F₂ · l₂) / l₁ = (300 N · 0,2 m) / 0,6 m = 100 N.
+- **Erklärung:** Dreimal längerer Kraftarm bedeutet nur ein Drittel der Kraft.
+
+---
+
+## Arbeit, Leistung & Wirkungsgrad
+
+**Lernziel:** Die physikalischen Größen Arbeit W, Leistung P und Wirkungsgrad η sauber unterscheiden und berechnen.
+
+**Dauer:** ca. 10 Min · **Niveau:** 2/3 · **Grafik:** `messung`
+
+### Kurz erklärt
+
+Mechanische Arbeit W wird verrichtet, wenn eine Kraft F längs eines Weges s wirkt: W = F · s (Einheit: 1 J = 1 N·m).
+
+Leistung P gibt an, wie schnell Arbeit verrichtet bzw. Energie übertragen wird: P = W / t (Einheit: 1 Watt = 1 J/s).
+
+Energie ist eine Speichergröße, Arbeit eine Übertragungsgröße. Energie geht nie verloren, wird aber oft teilweise in unerwünschte innere Energie (Reibung) entwertet.
+
+Der Wirkungsgrad η = E_nutz / E_zu (zwischen 0 und 1 bzw. 0 %–100 %) beschreibt die Effizienz einer Maschine.
+
+**Beispiel:** Hebt ein Kran 500 N in 5 s um 4 m, leistet er W = 2000 J und P = 2000 J / 5 s = 400 W.
+
+### Abfrage-Fragen (2)
+
+**[w8_ph06 · definition]** Wie grenzt man Arbeit W und Leistung P voneinander ab, und wie lauten ihre Formeln?
+
+- **Antwort:** Arbeit W = F · s (Einheit Joule, J) beschreibt die übertragene Energie; Leistung P = W / t (Einheit Watt, W) beschreibt, wie schnell diese Arbeit verrichtet wird.
+- **Erklärung:** Große Leistung bedeutet viel Energieumsatz in kurzer Zeit.
+
+**[w8_ph07 · rechnen]** Ein Motor erhält 500 J elektrische Energie und gibt 350 J nutzbare Hubarbeit ab. Wie groß ist sein Wirkungsgrad η?
+
+- **Antwort:** η = E_nutz / E_zu = 350 J / 500 J = 0,70 = 70 %.
+- **Erklärung:** Die restlichen 150 J gehen z. B. durch Reibung als Wärme an die Umgebung.
+
+---
+
+## Elektrostatik, elektrisches Feld & Influenz
+
+**Lernziel:** Ladungstrennung, elektrisches Feld und Ladungsverschiebung (Influenz) mit dem Kern-Hülle-Modell erklären.
+
+**Dauer:** ca. 9 Min · **Niveau:** 2/3 · **Grafik:** `elektrostatik`
+
+### Kurz erklärt
+
+Atome bestehen aus einem positiv geladenen Kern und negativ geladenen Elektronen in der Hülle. Reiben bewegt äußere Elektronen – nicht die Atomkerne!
+
+Gleichnamige Ladungen stoßen sich ab, ungleichnamige ziehen sich an. Jede Ladung ist ein Vielfaches der Elementarladung e.
+
+Um einen geladenen Körper existiert ein elektrisches Feld, das Kräfte auf andere Ladungen ausübt.
+
+Nähert man einen geladenen Stab einem ungeladenen Leiter, werden dort Elektronen verschoben (Influenz) – ohne direkte Berührung.
+
+**Beispiel:** Ein geriebener Kunststoffstab zieht Papierschnipsel an, weil er in den Schnipseln Ladungen durch Influenz verschiebt.
+
+### Abfrage-Fragen (2)
+
+**[w8_ph08 · warum]** Was passiert auf Teilchenebene, wenn ein Kunststoffstab durch Reiben negativ aufgeladen wird?
+
+- **Antwort:** Reibung überträgt Elektronen aus der Atomhülle auf den Stab; der Stab hat dann Elektronenüberschuss, während der Reibungspartner Elektronenmangel (positive Ladung) behält.
+- **Erklärung:** Positive Atomkerne bleiben im Festkörper an ihrem Platz.
+
+**[w8_ph09 · definition]** Was versteht man unter elektrischer Influenz?
+
+- **Antwort:** Die Verschiebung freier Ladungen innerhalb eines Leiters durch ein äußeres elektrisches Feld, ohne dass ein direkter Kontakt stattfindet.
+- **Erklärung:** Dadurch werden z. B. leichte Papierschnipsel von einem geladenen Kamm angezogen.
+
+---
+
+## Elektrischer Stromkreis, Stromstärke & Sicherheit
+
+**Lernziel:** Elektrischen Strom als gerichtete Teilchenbewegung beschreiben, Stromstärke I messen und Schutzmaßnahmen nennen.
+
+**Dauer:** ca. 9 Min · **Niveau:** 2/3 · **Grafik:** `stromkreis`
+
+### Kurz erklärt
+
+Elektrischer Strom ist die gerichtete Bewegung freier Ladungsträger: in Metallen freie Elektronen, in Flüssigkeiten und Gasen Ionen.
+
+Die elektrische Stromstärke I gibt an, wie viel Ladung Q pro Zeit t durch den Leiterquerschnitt fließt: I = Q / t (Einheit: Ampere, A).
+
+Ein Stromstärkemessgerät (Amperemeter) wird stets in Reihe zum Verbraucher geschaltet.
+
+Ab wenigen zehn Milliampere (ca. 30–50 mA) durch den Körper droht Lebensgefahr; FI-Schutzschalter und Sicherungen schalten bei Fehlern blitzschnell ab.
+
+**Beispiel:** Fließen 6 C Ladung in 2 s durch ein Kabel, beträgt die Stromstärke I = 6 C / 2 s = 3 A.
+
+### Abfrage-Fragen (2)
+
+**[w8_ph10 · rechnen]** Durch einen Draht fließt in 4 Sekunden eine Ladung von 12 C. Wie groß ist die elektrische Stromstärke I?
+
+- **Antwort:** I = Q / t = 12 C / 4 s = 3 A.
+- **Erklärung:** 1 Ampere entspricht 1 Coulomb Ladung pro Sekunde.
+
+**[w8_ph11 · fehler]** Wie muss ein Stromstärkemessgerät (Amperemeter) in den Stromkreis geschaltet werden, und warum darf es nie parallel zur Quelle angeschlossen werden?
+
+- **Antwort:** Es wird in Reihe zum Verbraucher geschaltet; parallel zur Quelle würde wegen des sehr kleinen Innenwiderstands ein gefährlicher Kurzschluss entstehen.
+- **Erklärung:** Stromstärke fließt DURCH das Amperemeter – daher Reihenschaltung.
 
 ---

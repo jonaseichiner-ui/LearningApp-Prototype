@@ -13,8 +13,8 @@ tools/karten.py   ─┐
 tools/stoff2.py   ─┤
 tools/stoff3.py   ─┼─→ tools/build.py ─→ data/karten.json
 tools/stoff4.py   ─┤                   ├─→ stoff/<subject>.md
-app.template.html ┘                   ├─→ docs/stoff-uebersicht.md
-                                       └─→ index.html   (template + inline JSON)
+tools/stoff5.py   ─┤                   ├─→ docs/stoff-uebersicht.md
+app.template.html ┘                   └─→ index.html   (template + inline JSON)
 ```
 
 `index.html` is **generated**. Never edit it directly.
@@ -24,6 +24,7 @@ app.template.html ┘                   ├─→ docs/stoff-uebersicht.md
 - `tools/stoff2.py`: 48 topics with learning texts + 71 extra cards for the 7 core subjects (3rd arg = topic ID).
 - `tools/stoff3.py`: 15 additional subjects (English through Sport) via `FAECHER_EXTRA`, `THEMEN_EXTRA`, `KARTEN_EXTRA`.
 - `tools/stoff4.py`: Supplementary core-subject curriculum areas (Physics mechanics/electricity/astronomy/acoustics, Math triangles/congruence, German drama/grammar, History wars, Geo current issues, Biology evolution, Chemistry atomic structure/alkanes).
+- `tools/stoff5.py`: Grade 8 WPFG I curriculum expansion (+17 topics, +43 cards across Physics I, Math I, English, IT, Chemistry I, German, Geography), `WPFG1_FAECHER`, and full-year chapter groupings (`BEREICHE_MAP`).
 
 **Other German states:** Create `tools/stoff_<state>.py` following the structure of `tools/stoff3.py` and import it in `tools/build.py`.
 

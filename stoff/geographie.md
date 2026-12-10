@@ -351,3 +351,33 @@ Fachbegriffe nicht übersetzen, sondern in beiden Sprachen sicher zuordnen.
 - **Erklärung:** Weitere: fair trade, eco-labels, globalisation, hurricanes and tornadoes.
 
 ---
+
+## USA vs. Brasilien: Wirtschaft, Grenzen & Lebensweisen
+
+**Lernziel:** Wirtschaftskraft sowie äußere und innere Grenzen in Nord- und Südamerika vergleichen.
+
+**Dauer:** ca. 8 Min · **Niveau:** 2/3 · **Grafik:** `globus`
+
+### Kurz erklärt
+
+Die USA sind eine führende Hochtechnologie- und Dienstleistungsnation mit weltweitem kulturellem Einfluss; Brasilien ist das größte Schwellenland Südamerikas mit starken Rohstoff- und Agrarexporten.
+
+In beiden Großräumen gibt es starke soziale Gegensätze zwischen Arm und Reich sowie räumliche Abgrenzungen.
+
+Man unterscheidet äußere politische Grenzen (z. B. USA–Mexiko mit Grenzsicherung und Migration) von inneren sozialen Grenzen wie Gated Communities neben Favelas in Metropolen wie São Paulo.
+
+**Beispiel:** Gated Communities sind abgeschottete, bewachte Wohnanlagen reicher Bewohner inmitten sozial ungleicher Großstädte.
+
+### Abfrage-Fragen (2)
+
+**[w8_ge01 · definition]** Was unterscheidet äußere politische Grenzen von inneren sozialen Grenzen am Beispiel Amerikas?
+
+- **Antwort:** Äußere Grenzen trennen Staaten politisch (z. B. USA–Mexiko); innere Grenzen entstehen innerhalb von Städten zwischen Arm und Reich (z. B. Gated Communities neben Favelas).
+- **Erklärung:** Beide Grenzformen zeigen wirtschaftliche und soziale Ungleichheiten im Raum.
+
+**[w8_ge02 · warum]** Warum zählt Brasilien trotz großer Städte und Industrie als Schwellenland statt als Industrieland wie die USA?
+
+- **Antwort:** Trotz starker Rohstoff- und Agrarexporte gibt es große regionale und soziale Gegensätze (Armut, informelle Siedlungen, geringeres Pro-Kopf-Einkommen).
+- **Erklärung:** Die USA hingegen sind geprägt von Hochtechnologie, Dienstleistungen und hohem Wohlstandsniveau – bei dennoch spürbarer sozialer Spannbreite.
+
+---

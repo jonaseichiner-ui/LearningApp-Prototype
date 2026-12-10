@@ -62,8 +62,8 @@ Export JSON under *Daten* → import on the new device/chat. Never commit person
 
 ## 6. Current State (2026-12-10, Version 3)
 
-- **Built and tested:** 22 subjects · 121 topics · 376 questions · 3-phase learning loop · 5 exercise formats · rule-based coach · learning texts + animated SVG diagrams · umlaut-normalized search (including custom cards) · learning journal · gaps list · practice exam (*Probe-Arbeit*) · notes import · validated JSON export/import & quota handling.
-- **Curriculum files:** `tools/karten.py` (171 base cards), `tools/stoff2.py` (48 topics + 71 extra cards), `tools/stoff3.py` (15 additional subjects, 58 topics, 93 cards), `tools/stoff4.py` (supplementary core topics, 15 topics, 41 cards).
+- **Built and tested:** 22 subjects (15 WPFG I focus subjects toggleable to all 22) · 138 topics · 419 questions · 3-level hierarchy (`Fach -> Themenbereich -> Unterthemen/Modi`) · Arena.ai Research Dark-Mode default (+ Light toggle) · 3-phase learning loop · 5 exercise formats · rule-based coach · structured reading texts + upgraded SVG diagrams + interactive 4-step offline Mini-Erklärvideos · umlaut-normalized search · learning journal · gaps list · practice exam (*Probe-Arbeit*) · notes import · validated JSON export/import & quota handling.
+- **Curriculum files:** `tools/karten.py` (171 base cards), `tools/stoff2.py` (48 topics + 71 extra cards), `tools/stoff3.py` (15 additional subjects, 58 topics, 93 cards), `tools/stoff4.py` (supplementary core topics, 15 topics, 41 cards), `tools/stoff5.py` (WPFG I full-year chapters `BEREICHE_MAP` + 17 topics, 43 cards).
 - **Bavaria / LehrplanPLUS** is the baseline. Other German states require a separate `tools/stoff_<state>.py` module wired into `tools/build.py`.
 - **Open items:** Teacher-specific wording/formulas from the learner's notebook/OneNote (only the learner can supply these).
 - **Known limits:** No OCR for photos; MC distractors are sampled from other cards; free-text comparison is advisory (self-rating stays with the user); preview iframes may block `localStorage`.
