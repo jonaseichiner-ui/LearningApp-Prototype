@@ -12,7 +12,7 @@
 - https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/8/sozialwesen
 
 **Rechtliches:** Es wurden keine Aufgaben aus Schulbüchern kopiert. Alle Fragen sind neu formuliert; Grundlage sind öffentlich zugängliche Lehrpläne und Materialien.
-**Wichtig:** Es zaehlt, was die Lehrkraft tatsaechlich im Unterricht / OneNote behandelt hat.
+**Wichtig:** Es zählt, was die Lehrkraft tatsächlich im Unterricht / OneNote behandelt hat.
 
 ---
 
@@ -104,7 +104,7 @@ Hilfsangebote und Beratungsstellen kennen und benennen koennen.
 
 ### Kurz erklärt
 
-Vorbereitung: Einrichtung recherchieren, Erwartungen klaeren, Beobachtungsauftraege formulieren. Durchfuehrung: Protokoll/Tagebuch, Verschwiegenheit, Puengtlichkeit.
+Vorbereitung: Einrichtung recherchieren, Erwartungen klaeren, Beobachtungsauftraege formulieren. Durchfuehrung: Protokoll/Tagebuch, Verschwiegenheit, Pünktlichkeit.
 
 Nachbereitung: Reflexion, Ausstellung oder mediengestuetzte Praesentation, Berufsbild Erzieher/in (Voraussetzungen, Taetigkeitsfelder).
 

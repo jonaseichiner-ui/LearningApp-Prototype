@@ -1,76 +1,73 @@
-# AI-HANDOFF — für eine andere KI / einen neuen Chat
+# AI-HANDOFF — Technical Guide for AI Assistants / New Chats
 
-> **Zuerst lesen.** Der Nutzer hängt in einem neuen Chat `projekt.md` an und sagt „Lies projekt.md".
-> Diese Datei ergänzt `projekt.md` um die technischen Regeln. Bei Widerspruch gilt `projekt.md`.
+> **Read first.** In a new chat, the user attaches `projekt.md` and says "Read projekt.md".
+> This file complements `projekt.md` with technical rules. On any conflict, `projekt.md` wins.
 
-## 1. Wer hier lernt
+## 1. Learner Profile
 
-Eine Person, Realschule Klasse 8, Bayern. Mehrere Fächer im roten Bereich.
-**Kernproblem:** Im Unterricht wird nur abgeschrieben, zu Hause mehrfach durchgelesen, später vergessen.
-**Konsequenz:** Nicht mehr Lesestoff erzeugen. Erst kurz erklären → abfragen ohne Blick → Fehler sofort erklären → verteilt wiederholen.
+One student, Realschule Grade 8, Bavaria (Germany). Several subjects need recovery.
+**Core issue:** Notes are copied in class, re-read passively at home, and forgotten before tests.
+**Implication:** Do not generate more passive reading material. Follow: brief explanation → recall without looking → immediate explanation of mistakes → spaced repetition.
 
-## 2. Kommunikation (vom Nutzer ausdrücklich gewünscht)
+## 2. Communication Preferences (Explicit User Requirements)
 
-- **Immer kurz antworten.** Du-Form, Deutsch, einfache Sätze.
-- **Fragen über das Fragen-Tool stellen**, nicht als Fließtext.
-- **Brutal ehrlich** sein: keine „das schaffst du locker"-Versprechen, kein Schönreden von Noten oder von Gamification.
-- Nicht nach Dingen fragen, die schon geklärt sind (siehe `projekt.md` Abschnitt 8 + Änderungslog).
-- Der Nutzer sagt oft „entscheide du", „du hast kein Zeitlimit", „arbeite autonom" → dann entscheiden und umsetzen, nicht nachfragen.
+- **Keep answers concise.** Friendly German *Du*-form in user-facing German study UI; match the user's language in chat.
+- **Use the structured question tool** for clarifying questions instead of burying questions in prose (except when the user explicitly requests autonomous work).
+- **Be brutally honest:** no empty encouragement ("you'll easily get a 2"), no sugarcoating grades or gamification.
+- Do not re-ask questions already settled in `projekt.md`.
+- When the user says "decide yourself", "no time limit", or "work autonomously" → decide, implement, verify, and report concisely.
 
-## 3. Was NIEMALS tun
+## 3. Never Do These
 
-- ❌ `index.html` direkt editieren. Sie wird von `tools/build.py` überschrieben. → `app.template.html` ändern.
-- ❌ Wiederholtes Durchlesen, Markieren oder Zusammenfassen als Lernmethode empfehlen (empirisch schwacher Nutzen).
-- ❌ Herzen, Streak-Verlust, Noten, Ranglisten oder Zeitdruck einbauen. Bewusst weggelassen; Begründung in `ARCHITEKTUR.md` §8.
-- ❌ API-Keys, `.env`-Dateien mit Secrets oder persönliche Daten (Namen, Noten, Klasse, Lehrer-Nachrichten) ins Repo schreiben.
-- ❌ Externe CDNs, Schriften, Skripte, Tracker oder Netzwerkaufrufe ergänzen. Die App muss offline laufen.
-- ❌ Aufgaben aus Schulbüchern kopieren. Alle Fragen sind neu formuliert.
-- ❌ Eine KI/LLM für den Coach einbauen, ohne vorher ausdrücklich nachzufragen. Aktuell: regelbasiert, bewusst so entschieden.
-- ❌ Den Stoff für „fertig" erklären. Der Lehrplan ist die Grundlage; es zählt, was die Lehrkraft tatsächlich im OneNote/Heft behandelt hat.
+- ❌ Never edit `index.html` directly — `tools/build.py` overwrites it. Edit `app.template.html`.
+- ❌ Never recommend passive re-reading, highlighting, or summarizing as a primary study method.
+- ❌ Never add lives/hearts, streak-loss penalties, grades, leaderboards, or countdown timers (rationale in `ARCHITEKTUR.md` §8).
+- ❌ Never write API keys, `.env` secrets, or personal data (names, grades, class labels, teacher messages) into the repo.
+- ❌ Never add external CDNs, remote fonts, scripts, trackers, or network calls. The app must run 100% offline.
+- ❌ Never copy exercises from copyrighted textbooks. All cards must be freshly authored.
+- ❌ Never add an AI/LLM backend for the coach without explicit user approval. The coach is intentionally rule-based.
+- ❌ Never declare the curriculum "complete" for exams — the official curriculum is the baseline, while the teacher's actual notebook/OneNote material determines test specifics.
 
-## 4. Typische Aufgaben
+## 4. Common Engineering Tasks
 
-### Stoff ergänzen oder korrigieren
-1. Stoff-Datei wählen: `tools/karten.py` (Basis), `tools/stoff2.py` (Hauptfächer), `tools/stoff3.py` (weitere Fächer), `tools/stoff4.py` (Nachtrag Hauptfächer).
-2. Neue Karte: `K("eindeutige-id", "typ", "thema", "Frage?", "Antwort.", "Erklärung.")`
-   - In `stoff2.EXTRA` ist das 3. Argument bereits die **Themen-ID** (z. B. `"ma-funktionen"`).
-   - In `karten.py` ist es ein alter Themen-String, der über `stoff2.ZUORDNUNG` gemappt wird.
-3. Neues Thema: Eintrag in `stoff2.THEMEN` mit `id`, `titel`, `lernziel`, `text` (5–8 Zeilen, `\n`), `beispiel`, `grafik`, `dauer`, `niveau`.
-   - `grafik` muss einer der Vorlagen in `app.template.html` → `grafik()` entsprechen (unbekannte IDs fallen auf „Lerntext"-Vorlage zurück).
-4. `python3 tools/build.py` → `node tests/smoke_test.js`.
+### Adding or Fixing Curriculum Content
+1. Pick the right file: `tools/karten.py` (core base), `tools/stoff2.py` (core texts & extras), `tools/stoff3.py` (15 additional subjects), `tools/stoff4.py` (supplementary core curriculum).
+2. Add a card: `K("unique-id", "typ", "topic", "Question?", "Answer.", "Explanation.")`
+   - In `stoff2.EXTRA`, `stoff3.KARTEN_EXTRA`, and `stoff4.KARTEN_ZUSATZ`, the 3rd argument is the **topic ID** (e.g., `"ma-funktionen"`).
+   - In `karten.py`, it is a legacy topic string mapped via `stoff2.ZUORDNUNG`.
+   - IDs must be globally unique across all 22 subjects (`tools/build.py` rejects duplicates).
+3. Add a topic: entry in `THEMEN` / `THEMEN_EXTRA` / `THEMEN_ZUSATZ` with `id`, `titel`, `lernziel`, `text` (5–8 lines with `\n`), `beispiel`, `grafik`, `dauer`, `niveau`.
+   - `grafik` must match a template case in `app.template.html` → `grafik()`.
+4. Run `python3 tools/build.py` → `node tests/smoke_test.js`.
 
-### UI ändern
-`app.template.html` bearbeiten → `python3 tools/build.py` → `node tests/smoke_test.js`.
-Der Platzhalter `{{STOFF_JSON}}` muss erhalten bleiben.
+### Updating the UI or Study Logic
+Edit `app.template.html` → `python3 tools/build.py` → `node tests/smoke_test.js`.
+Preserve the `{{STOFF_JSON}}` placeholder inside `<script id="stoff-data" type="application/json">{{STOFF_JSON}}</script>`.
 
-### Neues Aufgabenformat
-In `app.template.html`: `defaultFormat()`, `vorbereitenFormat()`, `formatKnopf()`-Liste, `renderSession()` Phase 2 (case), `case 'pruefen'` im Klick-Handler. Auto-Fallback auf `frei` einbauen, wenn eine Karte nicht zum Format passt. Test in `tests/smoke_test.js` ergänzen.
+### Adding an Exercise Format
+Update `app.template.html` across: `defaultFormat()`, `vorbereitenFormat()`, `formatKnopf()` list in `renderSession()`, Phase 2 `renderSession()`, and `case 'pruefen'` in the click handler. Auto-fall back to `frei` when a card does not fit the format, disable unavailable format buttons, and add coverage in `tests/smoke_test.js`.
 
-### Fortschritt des Nutzers übernehmen
-JSON unter *Daten* exportieren → im neuen Gerät/Chat importieren. Nicht in die Stoff-Dateien schreiben.
+### Preserving User Progress
+Export JSON under *Daten* → import on the new device/chat. Never commit personal progress JSON into curriculum files.
 
-## 5. Reihenfolge beim Einlesen
+## 5. Recommended Reading Order
 
-1. `projekt.md` — Ziel, Taktik, Regeln, STATUS, Änderungslog
-2. `AI-HANDOFF.md` — diese Datei
-3. `ARCHITEKTUR.md` — Datenmodell, Build, Lernlogik, Designentscheidungen
-4. `README.md` — Überblick, Schnellstart, Quellen
-5. `tools/build.py` — was beim Bauen passiert
-6. `tools/karten.py` + `tools/stoff2.py` — Inhalt
-7. `app.template.html` — UI und Logik
+1. `projekt.md` — Goals, method, rules, status, changelog
+2. `AI-HANDOFF.md` — This file
+3. `ARCHITEKTUR.md` — Data model, build, learning logic, design choices
+4. `README.md` — Overview, quick start, sources
+5. `tools/build.py` — Build & validation script
+6. `tools/karten.py`, `tools/stoff2.py`, `tools/stoff3.py`, `tools/stoff4.py` — Curriculum data
+7. `app.template.html` — UI and application logic
 
-## 6. Aktueller Stand (2026-12-10, Version 3)
+## 6. Current State (2026-12-10, Version 3)
 
-- **Gebaut und getestet:** 22 Fächer · 121 Themen · 376 Fragen · 3-Phasen-Lernschleife · 5 Aufgabentypen · regelbasierter Coach · Lerntexte + animierte SVG-Grafiken · Suche · Lernjournal · Lückenliste · Probe-Arbeit · Mitschrieb-Import · JSON-Export.
-- **Stoff-Dateien:** `tools/karten.py` (171 Basis), `tools/stoff2.py` (48 Themen + 71 Fragen Hauptfächer), `tools/stoff3.py` (15 weitere Fächer, 58 Themen, 93 Fragen), `tools/stoff4.py` (Nachtrag Lernbereiche Hauptfächer, 15 Themen, 41 Fragen).
-- **Bayern / LehrplanPLUS** ist die verbindliche Grundlage. Andere Bundesländer erfordern eine eigene Datei (`tools/stoff_nrw.py` etc.) + Einhängen in `build.py`.
-- **Design:** LearningView-artige Struktur, ruhig, keine Bestrafungsmechanik.
-- **Keine KI, kein API-Key, kein Upload.** Vom Nutzer so entschieden.
-- **Kein OneNote-Material** eingegangen – Stoff ausschließlich aus öffentlich zugänglichen Lehrplänen/Materialien recherchiert.
-- **Offen:** Die genauen Themen/Formulierungen der Lehrkraft (nur der Nutzer kann sie liefern). Chemie-Thema der anstehenden Arbeit wurde nicht nachgereicht.
-- **Hinweis zu Bundesländern:** Lehrpläne sind Ländersache. Diese Plattform ist Bayern/LehrplanPLUS. Für andere Bundesländer: neue Datei `tools/stoff_<land>.py` mit `FAECHER_EXTRA`, `THEMEN_EXTRA`, `KARTEN_EXTRA` anlegen (Struktur wie stoff3.py) und in `build.py` importieren.
-- **Bekannte Grenzen:** keine OCR für Fotos, automatische MC-Distraktoren gelegentlich unpassend, keine automatische Freitext-Korrektur, `localStorage` in Vorschau-Iframes ggf. blockiert.
+- **Built and tested:** 22 subjects · 121 topics · 376 questions · 3-phase learning loop · 5 exercise formats · rule-based coach · learning texts + animated SVG diagrams · umlaut-normalized search (including custom cards) · learning journal · gaps list · practice exam (*Probe-Arbeit*) · notes import · validated JSON export/import & quota handling.
+- **Curriculum files:** `tools/karten.py` (171 base cards), `tools/stoff2.py` (48 topics + 71 extra cards), `tools/stoff3.py` (15 additional subjects, 58 topics, 93 cards), `tools/stoff4.py` (supplementary core topics, 15 topics, 41 cards).
+- **Bavaria / LehrplanPLUS** is the baseline. Other German states require a separate `tools/stoff_<state>.py` module wired into `tools/build.py`.
+- **Open items:** Teacher-specific wording/formulas from the learner's notebook/OneNote (only the learner can supply these).
+- **Known limits:** No OCR for photos; MC distractors are sampled from other cards; free-text comparison is advisory (self-rating stays with the user); preview iframes may block `localStorage`.
 
-## 7. Wenn der Nutzer „bau alles fertig" sagt
+## 7. When the User Says "Build / Fix Everything Autonomously"
 
-Nicht fragen. Autonom arbeiten, alle betroffenen Dateien aktualisieren (`projekt.md` STATUS + Änderungslog!), Build und Tests ausführen, Hauptdatei präsentieren. Am Ende **kurz** berichten, was neu ist – und ehrlich sagen, was das für die Noten *nicht* leistet.
+Do not ask unnecessary questions. Work autonomously, update all affected files (including `projekt.md` status + changelog), run `python3 tools/build.py` and `node tests/smoke_test.js`, and summarize concisely — including an honest note on what software alone cannot do for grades.

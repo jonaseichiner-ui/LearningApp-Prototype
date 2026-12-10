@@ -15,7 +15,7 @@
 - https://projekte.zum.de/wiki/Benutzer:Buss-Haskert/W%C3%A4rmelehre/W%C3%A4rmetransport
 
 **Rechtliches:** Es wurden keine Aufgaben aus Schulbüchern kopiert. Alle Fragen sind neu formuliert; Grundlage sind öffentlich zugängliche Lehrpläne und Materialien.
-**Wichtig:** Es zaehlt, was die Lehrkraft tatsaechlich im Unterricht / OneNote behandelt hat.
+**Wichtig:** Es zählt, was die Lehrkraft tatsächlich im Unterricht / OneNote behandelt hat.
 
 ---
 
@@ -33,7 +33,7 @@ Temperatur ist ein Maß für die mittlere Bewegungsenergie dieser Teilchen: Je s
 
 Wichtig: Die Temperatur beschreibt einen Zustand. Wärme ist dagegen Energie, die unterwegs ist – vom wärmeren zum kälteren Körper.
 
-**Beispiel:** Eine Tasse Tee und ein See können 40 °C haben. Der See hat viel mehr innere Energie, aber die gleiche Temperatur –weil die Teilchen im Mittel gleich schnell sind, es aber viel mehr davon sind.
+**Beispiel:** Eine Tasse Tee und ein See können 40 °C haben. Der See hat viel mehr innere Energie, aber die gleiche Temperatur – weil die Teilchen im Mittel gleich schnell sind, es aber viel mehr davon sind.
 
 ### Abfrage-Fragen (8)
 
@@ -89,7 +89,7 @@ Wichtig: Die Temperatur beschreibt einen Zustand. Wärme ist dagegen Energie, di
 
 Die innere Energie ist die Summe aus Bewegungsenergie und Lageenergie aller Teilchen eines Körpers. Sie ist eine Zustandsgröße, Einheit Joule.
 
-Sie ändert sich, wenn Wärme zugeführt oder abgeben wird – oder wenn Arbeit verrichtet wird (Reibung, Kompression): ΔEᵢ = W + Q.
+Sie ändert sich, wenn Wärme zugeführt oder abgegeben wird – oder wenn Arbeit verrichtet wird (Reibung, Kompression): ΔEᵢ = W + Q.
 
 Beim Schmelzen steigt die Temperatur nicht, obwohl Wärme zugeführt wird: Die Energie vergrößert die Abstände der Teilchen, nicht ihre Geschwindigkeit.
 
@@ -255,11 +255,11 @@ Ohne Strömung (z. B. in festen Körpern) gibt es keine Konvektion.
 **[p14 · definition]** Was ist Konvektion (Waermestroemung) und wo kommt sie vor?
 
 - **Antwort:** In Fluessigkeiten und Gasen: erwaermter Stoff dehnt sich aus, hat geringere Dichte, steigt auf; kaelterer sinkt ab. Der Stroemungskreislauf transportiert Waerme mit dem Stoff.
-- **Erklärung:** Begruendung laut Lehrplan: Dichteunterschiede infolge von TemperaturAenderungen.
+- **Erklärung:** Begruendung laut Lehrplan: Dichteunterschiede infolge von Temperaturaenderungen.
 
 **[p17 · warum]** Warum steigt warme Luft auf? Begruende mit der Dichte.
 
-- **Antwort:** Erwarmte Luft dehnt sich aus, ihre Dichte wird kleiner als die der kuehleren Umgebung, sie steigt auf; kaeltere Luft sinkt nach unten.
+- **Antwort:** Erwaermte Luft dehnt sich aus, ihre Dichte wird kleiner als die der kuehleren Umgebung, sie steigt auf; kaeltere Luft sinkt nach unten.
 - **Erklärung:** Typischer Fehler: Waerme steigt auf. Richtig: warme Luft bzw. warmer Stoff steigt auf.
 
 ---
@@ -355,7 +355,7 @@ In der Skizze braucht es Gefäß, Wärmequelle, Messgerät, Pfeile für die Str�
 **[p29 · versuch]** Versuch V7 – schwarzer und weisser Kolben: Beobachtung und Auswertung.
 
 - **Antwort:** Zwei gleiche Gefaesse, eines schwarz, eines weiss, werden gleich bestrahlt. Im schwarzen steigt die Temperatur schneller; es kuehlt auch schneller ab.
-- **Erklärung:** Auswertung: Dunkle Flaechen absorbieren und emittieren Staerker, helle reflektieren.
+- **Erklärung:** Auswertung: Dunkle Flaechen absorbieren und emittieren staerker, helle reflektieren.
 
 **[p30 · versuch]** Versuch V8 – Reibung und Kompression: Was wird gezeigt?
 

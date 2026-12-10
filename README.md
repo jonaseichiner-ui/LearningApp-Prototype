@@ -1,160 +1,145 @@
-# Lernpfad — persönliche Lernplattform
+# Lernpfad — Personal Learning Platform
 
-Eine **offline lauffähige Lernplattform für eine Person**: Realschule, Klasse 8, Bayern.
-Kein Konto, kein Server, keine Werbung, keine API-Keys, keine externen Abhängigkeiten.
-Eine einzige HTML-Datei genügt.
+An **offline-capable personal learning platform**: Bavarian Realschule, Grade 8 (Germany).
+No account, no server, no ads, no API keys, no external dependencies.
+A single HTML file is all you need.
 
-> **Kurz gesagt:** Stoff kurz erklären → **abfragen ohne Blick** → Fehler sofort erklären → an Tag 1 / 3 / 7 / 14 wiederkommen. Alles andere ist Deko.
+> **In short:** Explain the concept briefly → **recall without looking** → explain mistakes immediately → return on Day 1 / 3 / 7 / 14. Everything else is decoration.
 
 ---
 
-## Schnellstart
+## Quick Start
 
 ```bash
-# Variante 1: einfach doppelklicken
-index.html        # im Browser öffnen – fertig
+# Option 1: simply double-click
+index.html        # open in any browser — done
 
-# Variante 2: lokaler Server (z. B. für die Vorschau)
+# Option 2: local server (e.g., for preview)
 python3 -m http.server 8000
-# dann http://localhost:8000
+# then open http://localhost:8000
 ```
 
-**Fortschritt mitnehmen:** In der App auf *Daten* → „JSON herunterladen". Auf dem anderen Gerät unter *Daten* wieder einfügen oder die Datei wählen.
-Alle Daten liegen in `localStorage` des Browsers. Wird das blockiert (z. B. in einem Vorschau-Iframe), greift automatisch ein Arbeitsspeicher-Fallback.
+**Sync progress across devices:** In the app under *Daten* → „JSON herunterladen". On another device under *Daten*, paste the JSON or choose the file.
+All data is stored in browser `localStorage`. If blocked (e.g., inside a preview iframe) or if the storage quota is exceeded, an in-memory fallback takes over automatically and surfaces a status warning under *Daten*.
 
 ---
 
-## Was drin ist
+## What's Inside
 
-| Bereich | Funktion |
+| Area | Feature |
 |---|---|
-| **Heute** | 3 feste Aufgaben, fällige Karten zuerst, 2-Minuten-Notfallmodus, Vorschau „Was kommt wieder" |
-| **Fächer & Themen** | LearningView-artige Struktur: Fach → Suchfeld → Thema mit Lernziel, Niveau, Dauer, Bearbeitungsstatus |
-| **Lerntexte** | 121 kurze Erklärtexte in einfacher Sprache, je ein Beispiel, animierte SVG-Grafik (abschaltbar) |
-| **Aufgabentypen** | Auswahl (Multiple Choice), Wortbank, Reihenfolge sortieren, Skizze auf Canvas, Freitext – pro Frage frei wählbar |
-| **Toleranter Vergleich** | Freitext wird mit der Lösung verglichen (Zahlen numerisch, Text normalisiert): „Passt", „Fast richtig – nur 1 Zeichen Unterschied" o. Ä. Kleine Fehler zählen als **„Fast“** – keine Lücke, Wiederholung in 2 Tagen |
-| **Lernbegleiter** | Regelbasierter Coach: reagiert auf Fehler, verweist auf die Erklärung, kündigt die nächste Wiederholung an. **Keine KI, kein API-Key** |
-| **Wiederhol-Plan** | 1 / 3 / 7 / 14 / 30 Tage; „wusste ich nicht" → Stufe 0, morgen fällig; „Fast (kleiner Fehler)" → Stufe bleibt, in 2 Tagen fällig |
-| **Lückenliste** | Automatisch befüllt, nach Fach gruppiert, schließt sich bei der ersten richtigen Antwort |
-| **Lernjournal** | Chronologische Aktivitäten mit Zeitstempel |
-| **Probe-Arbeit** | 5/10/15 Fragen ohne Lösung, danach ehrlicher Abgleich → Auswertung als **Lücken statt Note** |
-| **Mitschrieb** | Text zeilenweise → je 2 Karten (Wiedergabe + Warum-Frage), Foto → Skizzen-Übung, eigene Karten |
-| **Daten** | JSON-Export/-Import, Reset mit Sicherheitsabfrage, Speicherstatus |
+| **Heute** | 3 daily tasks, due cards first, 2-minute emergency mode, "what's coming back" preview |
+| **Fächer & Themen** | LearningView-style hierarchy: Subject → Search box → Topic with learning objective, difficulty level, duration, completion status |
+| **Learning Texts** | 121 short explanations in plain German, one example each, animated SVG diagram (toggleable; explicit templates for all 22 subjects) |
+| **Exercise Formats** | Multiple Choice (*Auswahl*), Word Bank (*Wortbank*), Ordering (*Reihenfolge*), Canvas Sketch (*Skizze*), Free Text (*Freitext*) — freely selectable per card when supported |
+| **Tolerant Answer Check** | Compares free-text answers against the solution (numeric equivalence, sign & chemical subscript awareness, normalized text, Levenshtein distance): suggests "Passt" or "Fast richtig" with hints. Small mistakes count as **„Fast“** — no gap created, repeated in 2 days |
+| **Learning Coach** | Rule-based coach: responds to mistakes, links back to the explanation, announces the next review interval. **No AI, no API key** |
+| **Spaced Repetition** | 1 / 3 / 7 / 14 / 30 days; "missed" → level 0, due tomorrow; "Fast (kleiner Fehler)" → level kept, due in 2 days |
+| **Gaps List (*Lücken*)** | Automatically populated, grouped by subject, closes upon the first correct answer |
+| **Learning Journal** | Chronological activity log with timestamps |
+| **Practice Exam (*Probe-Arbeit*)** | 5/10/15 questions without answers, followed by honest self-grading → output as **gaps to study instead of grades** |
+| **Notes Import (*Mitschrieb*)** | Line-by-line text → 2 cards per line (recall + why-question), photo → sketch drill, plus custom cards with direct "Üben" practice |
+| **Data (*Daten*)** | Validated JSON export/import, two-step reset confirmation, live storage/quota status |
 
-**Umfang:** 22 Fächer · 121 Themen · **376 Abfrage-Karten**.
+**Scope:** 22 subjects · 121 topics · **376 study cards**.
 
-| Bereich | Fächer |
+| Group | Subjects |
 |---|---|
-| **Hauptfächer** | Physik, Mathematik, Deutsch, Geschichte, Geographie, Biologie, Chemie |
-| **Fremdsprachen** | Englisch (Pflicht), Französisch (WPFG IIIa) |
-| **Wirtschaft/Recht** | Wirtschaft & Recht, BwR/Rechnungswesen (WPFG II) |
-| **Religion/Ethik** | katholisch, evangelisch, Ethik (alternativ) |
-| **Digitales** | Informationstechnologie (modular 5–10) |
-| **Musisch/Gestalterisch** | Musik, Kunst, Werken, Textiles Gestalten |
-| **Gesundheit/Soziales** | Ernährung & Gesundheit, Sozialwesen, Sport (WPFG IIIb / für alle) |
+| **Core Subjects** | Physik, Mathematik, Deutsch, Geschichte, Geographie, Biologie, Chemie |
+| **Foreign Languages** | Englisch (mandatory), Französisch (WPFG IIIa) |
+| **Economics & Law** | Wirtschaft & Recht, BwR/Rechnungswesen (WPFG II) |
+| **Religion / Ethics** | Religion (kath.), Religion (ev.), Ethik (alternative) |
+| **Digital** | Informationstechnologie (modular 5–10) |
+| **Arts & Crafts** | Musik, Kunst, Werken, Textiles Gestalten |
+| **Health & Social** | Ernährung & Gesundheit, Sozialwesen, Sport (WPFG IIIb / general) |
 
 ---
 
-## Warum diese Lernmethode?
+## Why This Study Method?
 
-| Methode | Bewertung |
+| Method | Effectiveness |
 |---|---|
-| Abfragen / Selbsterklären (**Retrieval Practice**) | hoher Nutzen |
-| Verteiltes Üben (**Spaced Practice**) | hoher Nutzen |
-| Mehrmals durchlesen, Markieren, Zusammenfassen | geringer Nutzen |
+| Retrieval Practice / Self-Explanation | High utility |
+| Distributed / Spaced Practice | High utility |
+| Re-reading, Highlighting, Summarizing | Low utility |
 
-Quellen: [Dunlosky et al. 2013](https://pubmed.ncbi.nlm.nih.gov/26173288/), [Agarwal et al. 2021](https://eric.ed.gov/?id=EJ1319572), [Überblick mit Feedback/Erst-Erklärung](https://www.thebehavioralscientist.com/learn/evidence/retrieval-practice).
+References: [Dunlosky et al. 2013](https://pubmed.ncbi.nlm.nih.gov/26173288/), [Agarwal et al. 2021](https://eric.ed.gov/?id=EJ1319572), [Overview with feedback / pre-explanation](https://www.thebehavioralscientist.com/learn/evidence/retrieval-practice).
 
-Deshalb: **erst ein kurzer Lerntext, dann die Frage**. Wer noch nichts versteht, bekommt sofort eine Erklärung – aber die Frage kommt trotzdem zuerst, nicht das fünfte Mal Lesen.
+Therefore: **one brief explanation first, then active recall**. Anyone who doesn't understand something gets an explanation right away — but the question comes first rather than reading notes five times.
 
 ---
 
-## Repo-Struktur
+## Repository Structure
 
 ```
-index.html                 FERTIGE APP · allein lauffähig · für GitHub Pages geeignet
-app.template.html          UI-Quelle (hier Änderungen machen, nicht in index.html)
-projekt.md                 Einstiegsdatei für neue Chats: „Lies projekt.md"
-AI-HANDOFF.md              Anleitung für andere KIs
-ARCHITEKTUR.md             Datenmodell, Build, Lernlogik, Designentscheidungen
-README.md                  diese Datei
+index.html                 BUILT APP · standalone · GitHub Pages ready
+app.template.html          UI source (edit this, never index.html directly)
+projekt.md                 Entry point for new chats: "Read projekt.md"
+AI-HANDOFF.md              Technical rules for AI contributors
+ARCHITEKTUR.md             Data model, build pipeline, learning logic, design decisions
+README.md                  This file
 tools/
-  karten.py                Basis-Fragen der 7 Hauptfächer (171)
-  stoff2.py                Lerntexte & Themen Hauptfächer + 71 Zusatzfragen
-  stoff3.py                15 weitere Fächer (Englisch bis Sport) mit 58 Themen, 93 Fragen
-  stoff4.py                Nachtrag: fehlende Lernbereiche Hauptfächer (15 Themen, 41 Fragen)
-  build.py                 erzeugt index.html, data/karten.json, stoff/*.md, docs/
-data/karten.json           maschinenlesbare Stoff-Datenbank (22 Fächer)
-stoff/*.md                 lesbare Stoff-Module mit Lerntexten
-stoff/physik-thermodynamik.md   zusätzlich: ausführliche Prüfungsvorbereitung Physik
-docs/stoff-uebersicht.md   Themenübersicht
-tests/smoke_test.js        Node-DOM-Test aller Views und Abläufe
-.github/workflows/ci.yml   Build + Syntax + Smoke-Test
+  karten.py                Base questions for the 7 core subjects (171 cards)
+  stoff2.py                Core subject texts & 48 topics + 71 extra cards
+  stoff3.py                15 additional subjects (English to Sport): 58 topics, 93 cards
+  stoff4.py                Supplementary core curriculum topics: 15 topics, 41 cards
+  build.py                 Generates index.html, data/karten.json, stoff/*.md, docs/
+data/karten.json           Machine-readable curriculum database (22 subjects)
+stoff/*.md                 Human-readable Markdown study modules
+stoff/physik-thermodynamik.md   Detailed thermodynamics exam prep module
+docs/stoff-uebersicht.md   Topic overview
+tests/smoke_test.js        Node VM DOM test suite covering all views and flows
+.github/workflows/ci.yml   CI: build verification + JS syntax check + smoke tests
+.gitignore                 Ignores Python cache, secrets, editor/OS artifacts
 ```
 
-### Stoff ändern
+### Modifying Content or UI
 
 ```bash
-# 1. tools/karten.py oder tools/stoff2.py bearbeiten
-# 2. neu bauen
+# 1. Edit app.template.html or tools/*.py
+# 2. Rebuild generated files
 python3 tools/build.py
-# 3. testen
+# 3. Run the test suite
 node tests/smoke_test.js
 ```
 
-`index.html` wird **überschrieben** – nie direkt editieren. UI-Änderungen gehören in `app.template.html`.
+`index.html` is **overwritten** on build — never edit it directly. UI changes belong in `app.template.html`.
 
 ---
 
-## Stoff-Quellen & Rechtliches
+## Curriculum Sources & Copyright
 
-Grundlage sind **öffentlich zugängliche** Materialien:
+Based on **publicly available** materials:
 
-- [LehrplanPLUS Bayern, Realschule, Jahrgangsstufe 8](https://www.lehrplanplus.bayern.de/schulart/realschule) – Fachlehrpläne **aller 22 Fächer** inkl. Wahlpflichtfächergruppen I/II/IIIa/IIIb, Religion/Ethik, IT, Musik, Kunst, Werken, Textiles Gestalten, Ernährung & Gesundheit, Sozialwesen, Sport
-- ISB / LehrplanPLUS: *Grundlegende Inhalte* Mathematik 8 (I) und (II/III), *Grundlegende Daten und Begriffe* Geschichte 8
-- Frei zugängliche Grundwissen-PDFs bayerischer Schulen und öffentliche Themenübersichten (Links in `tools/stoff2.py`)
+- [LehrplanPLUS Bavaria, Realschule, Grade 8](https://www.lehrplanplus.bayern.de/schulart/realschule) — subject curricula across **all 22 subjects** including elective groups I/II/IIIa/IIIb, Religion/Ethics, IT, Music, Art, Crafts, Textiles, Nutrition & Health, Social Studies, and Sport
+- ISB / LehrplanPLUS: *Grundlegende Inhalte* Mathematics 8 (I) and (II/III), *Grundlegende Daten und Begriffe* History 8
+- Publicly accessible basic-knowledge PDFs from Bavarian schools and topic overviews (links in `tools/stoff2.py`)
 
-**Hinweis zu anderen Bundesländern:** Lehrpläne sind Ländersache – diese Plattform ist **Bayern / LehrplanPLUS**. Für andere Bundesländer braucht es eine eigene Stoffdatei (siehe `AI-HANDOFF.md`).
+**Note on other German states:** Curricula vary by state — this platform targets **Bavaria / LehrplanPLUS**. Other states require a dedicated curriculum module (see `AI-HANDOFF.md`).
 
-**Es wurden keine Aufgaben aus urheberrechtlich geschützten Schulbüchern kopiert.** Alle 376 Fragen sind neu formuliert. Die Plattform ersetzt nicht das eigene Heft/OneNote: Welche Formulierungen, Versuche und Formeln die Lehrkraft tatsächlich verwendet, muss vor Arbeiten abgeglichen werden.
+**No exercises were copied from copyrighted textbooks.** All 376 questions are freshly written. The platform does not replace the student's own notebook/OneNote: exact phrasing, experiments, and formulas used by the teacher must be checked before exams.
 
 ---
 
 ## Design
 
-Die Informationsarchitektur orientiert sich an [LearningView](https://www.learningview.org/) (Fächer → Themen → Lernziele → Aufgaben, Status, Lernjournal, Niveaupunkte, Zeitaufwand), kombiniert mit klaren, freundlichen Übungsformen. **Bewusst nicht übernommen:** Herzen, Streak-Verlust, Noten, Ranglisten, Zeitdruck. Begründung in `ARCHITEKTUR.md`.
+The information architecture draws on [LearningView](https://www.learningview.org/) (Subjects → Topics → Learning Objectives → Tasks, Status, Learning Journal, Difficulty Dots, Time Estimates), paired with calm, friendly exercise formats. **Intentionally omitted:** hearts/lives, streak-loss penalties, grades, leaderboards, timers. Rationale in `ARCHITEKTUR.md`.
 
-Animationen sind reines CSS/SVG, abschaltbar und respektieren `prefers-reduced-motion`.
-
----
-
-## Privatsphäre & Grenzen
-
-- Keine Namen, Noten, Klassenbezeichnungen oder Lehrer-Nachrichten in den Dateien. **Repo privat halten.**
-- Kein API-Key, kein Netzwerkaufruf, keine CDN-Schriften oder -Skripte.
-- Bilder werden **nicht automatisch gelesen** (kein OCR) – sie werden zu Skizzen-Übungen.
-- Multiple-Choice-Distraktoren werden automatisch aus anderen Karten erzeugt; sie können unpassend klingen. Dann einfach „Selbst schreiben" wählen.
-- Freitext-Antworten bekommen einen **toleranten Vergleich als Hilfestellung** („Fast richtig – nur 1 Zeichen Unterschied"), aber keine Endnote: Die ehrliche Selbsteinschätzung (Wusste ich / Fast / Wusste ich nicht) bleibt beim Nutzer.
-- Im Vorschau-Iframe kann `localStorage` blockiert sein → Fortschritt gilt dann nur bis zum Neuladen.
+Animations are pure CSS/SVG, can be toggled off in the UI, and respect `prefers-reduced-motion`.
 
 ---
 
-## Ins eigene GitHub-Repo
+## Privacy & Known Limitations
 
-Arena bietet keinen GitHub-Connector; die Dateien müssen manuell übertragen werden.
-
-```bash
-git init
-git add .
-git commit -m "Lernpfad: erste Version"
-git remote add origin <URL-deines-privaten-Repos>
-git push -u origin main
-```
-
-Für eine öffentliche Seite: *Settings → Pages → Deploy from branch → main / root*. Dann ist `index.html` direkt erreichbar. **Vorher prüfen, dass keine privaten Daten in den Dateien stehen.**
+- No personal names, grades, class labels, or teacher messages in any tracked files. **Keep the repository private.**
+- No API keys, no network calls, no CDN fonts or scripts.
+- Uploaded photos are **not OCR-parsed** — they become sketch-recall exercises (restricted to safe image data URLs).
+- Multiple-choice distractors are drawn automatically from other cards and can occasionally sound mismatched — switch to *Freitext* whenever needed.
+- Free-text answers get a **tolerant comparison hint**, not an automatic final grade: honest self-assessment remains with the learner.
+- Preview iframes may block `localStorage` → progress then lives in memory until reload unless exported as JSON.
 
 ---
 
-## Lizenz
+## License
 
-Code: MIT (siehe `LICENSE`). Inhalte sind neu formuliert; die amtlichen Lehrpläne und verlinkten Materialien unterliegen den Bedingungen ihrer jeweiligen Herausgeber.
+Code: MIT (see `LICENSE`). Curriculum content is newly authored; official curricula and linked resources remain subject to their respective publishers' terms.

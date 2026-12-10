@@ -126,6 +126,7 @@
   .formate button{font:inherit;font-size:11.5px;font-weight:700;padding:6px 11px;border:1px solid var(--rand);
     border-radius:99px;background:#fff;color:var(--muted);cursor:pointer}
   .formate button.aktiv{background:var(--blau);border-color:var(--blau);color:#fff}
+  .formate button:disabled{opacity:.42;cursor:not-allowed}
   .option{display:block;width:100%;text-align:left;font:inherit;font-size:14px;font-weight:600;padding:13px 15px;
     border:1px solid var(--rand);border-bottom:3px solid #dde5ec;border-radius:10px;background:#fff;
     cursor:pointer;margin-bottom:9px;color:var(--text)}
@@ -223,10 +224,36 @@ const STOFF = JSON.parse(document.getElementById('stoff-data').textContent);
 const KEY = 'lernpfad.v2';
 const STUFEN = [1,3,7,14,30];
 const app = document.getElementById('app');
-let memState = null, meldung = '';
+let memState = null, meldung = '', speicherFehler = '', skizzeEnde = null;
 
-function laden(){ try{ const s=localStorage.getItem(KEY); if(s) return JSON.parse(s); }catch(e){} return memState?JSON.parse(JSON.stringify(memState)):null; }
-function speichern(s){ memState=JSON.parse(JSON.stringify(s)); try{ localStorage.setItem(KEY,JSON.stringify(s)); }catch(e){} }
+function isPlainObj(x){ return !!x && typeof x === 'object' && !Array.isArray(x); }
+function sicheresBild(u){ return (typeof u === 'string' && /^data:image\/(png|jpeg|jpg|gif|webp);base64,[a-z0-9+/=]+$/i.test(u.trim())) ? u.trim() : ''; }
+function normalisieren(d){
+  if(!isPlainObj(d)) return leer();
+  const out = {
+    version: 2,
+    fortschritt: isPlainObj(d.fortschritt) ? d.fortschritt : {},
+    luecken: Array.isArray(d.luecken) ? d.luecken.filter(function(l){ return isPlainObj(l) && typeof l.cardId === 'string'; }) : [],
+    eigene: Array.isArray(d.eigene) ? d.eigene.filter(function(k){ return isPlainObj(k) && typeof k.id === 'string' && typeof k.frage === 'string' && typeof k.antwort === 'string'; }).map(function(k){
+      const copy = Object.assign({}, k);
+      if(copy.bild) copy.bild = sicheresBild(copy.bild);
+      if(!copy.bild) delete copy.bild;
+      return copy;
+    }) : [],
+    tage: isPlainObj(d.tage) ? d.tage : {},
+    journal: Array.isArray(d.journal) ? d.journal.filter(function(e){ return isPlainObj(e) && typeof e.frage === 'string'; }) : [],
+    xp: (typeof d.xp === 'number' && isFinite(d.xp) && d.xp >= 0) ? d.xp : 0,
+    bewegung: typeof d.bewegung === 'boolean' ? d.bewegung : true,
+    erstellt: typeof d.erstellt === 'string' ? d.erstellt : heute()
+  };
+  return out;
+}
+function laden(){ try{ const s=localStorage.getItem(KEY); if(s) return normalisieren(JSON.parse(s)); }catch(e){} return memState?normalisieren(JSON.parse(JSON.stringify(memState))):null; }
+function speichern(s){
+  memState=JSON.parse(JSON.stringify(s));
+  try{ localStorage.setItem(KEY,JSON.stringify(s)); speicherFehler=''; return true; }
+  catch(e){ speicherFehler=(e&&e.name==='QuotaExceededError')?'Speicher voll (localStorage-Limit erreicht)':'localStorage blockiert'; return false; }
+}
 function speicherOK(){ try{ localStorage.setItem('__t','1'); localStorage.removeItem('__t'); return true; }catch(e){ return false; } }
 function iso(d){ return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); }
 function heute(){ return iso(new Date()); }
@@ -235,9 +262,6 @@ function plusTage(n){ const d=new Date(); d.setDate(d.getDate()+n); return iso(d
 function datumLang(){ return new Date().toLocaleDateString('de-DE',{weekday:'long',day:'numeric',month:'long',year:'numeric'}); }
 function leer(){ return {version:2,fortschritt:{},luecken:[],eigene:[],tage:{},journal:[],xp:0,bewegung:true,erstellt:heute()}; }
 let S = laden() || leer();
-['fortschritt','luecken','eigene','tage','journal'].forEach(function(k){ if(!S[k]) S[k]=(k==='fortschritt'||k==='tage')?{}:[]; });
-if(typeof S.xp!=='number') S.xp=0;
-if(typeof S.bewegung!=='boolean') S.bewegung=true;
 
 function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
 function kuerzen(s,n){ s=String(s||''); return s.length>n?s.slice(0,n).trim()+'…':s; }
@@ -245,7 +269,16 @@ function shuffle(a){ a=a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.fl
 function fach(id){ return STOFF.faecher.find(function(f){return f.id===id;}); }
 function fachName(id){ const f=fach(id); return f?f.name:id; }
 function thema(fid,tid){ const f=fach(fid); return f?f.themen.find(function(t){return t.id===tid;}):null; }
-function symb(fid){ return {physik:'⚛',mathematik:'∑',deutsch:'✎',geschichte:'⌛',geographie:'🌎',biologie:'🧬',chemie:'⚗'}[fid]||'◆'; }
+function symb(fid){
+  return {
+    physik:'⚛',mathematik:'∑',deutsch:'✎',geschichte:'⌛',geographie:'🌎',biologie:'🧬',chemie:'⚗',
+    englisch:'🇬🇧',franzoesisch:'🇫🇷','wirtschaft-und-recht':'⚖','bwl-rechnungswesen':'📊',
+    ethik:'💭','religion-katholisch':'✝','religion-evangelisch':'🕊',informationstechnologie:'💻',
+    musik:'♪',kunst:'🎨',werken:'🔨','textiles-gestalten':'🧵','ernaehrung-und-gesundheit':'🥗',
+    sozialwesen:'🤝',sport:'⚽'
+  }[fid]||'◆';
+}
+function suchNorm(s){ return String(s||'').toLowerCase().replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue').replace(/ß/g,'ss'); }
 
 function alleKarten(){
   const out=[];
@@ -319,18 +352,62 @@ function grafik(id,titel){
           '<text x="'+(48+i*77)+'" y="86" text-anchor="middle" font-size="10" fill="#fff" font-weight="700">'+w+'</text></g>'+
           (i<3?'<path class="anim anim-pfeil" d="M'+(84+i*77)+' 81 l8 0" stroke="#72808d" stroke-width="3"/>':'');
       }).join('')+'<text x="160" y="138" text-anchor="middle" font-size="11" fill="#72808d">Erst beschreiben, dann deuten</text>'; cap='Schritt für Schritt'; break;
-    case 'gerade': case 'baum': case 'viereck': case 'drehung': case 'koerper': case 'formel': case 'waage': case 'bruch':
+    case 'gerade': case 'baum': case 'viereck': case 'drehung': case 'koerper': case 'formel': case 'waage': case 'bruch': case 'rechnen':
       inner='<rect x="20" y="18" width="280" height="120" rx="10" fill="#fff" stroke="#dceaf4"/>'+
         '<path d="M20 118 H300 M40 18 V138" stroke="#cfdde8" stroke-width="1.5"/>'+
         '<path class="anim anim-ein" d="M40 118 L270 38" stroke="'+B+'" stroke-width="3.5" fill="none"/>'+
         '<circle cx="155" cy="78" r="6" fill="'+R+'"/>'+
-        '<text x="160" y="154" text-anchor="middle" font-size="11" fill="#72808d">Steigung m · y-Achsenabschnitt t</text>'; cap='Darstellung & Zusammenhang'; break;
+        '<text x="160" y="154" text-anchor="middle" font-size="11" fill="#72808d">Zusammenhang & Berechnung</text>'; cap='Darstellung & Zusammenhang'; break;
     case 'zeitstrahl': case 'karte': case 'quelle': case 'fabrik': case 'stadt': case 'plantage':
       inner='<path d="M24 82 H296" stroke="#cfdde8" stroke-width="4" stroke-linecap="round"/>'+
         ['1776','1789','1815','1848','1871'].map(function(j,i){
           const x=40+i*60; return '<circle class="anim anim-puls" style="animation-delay:'+(i*.2)+'s" cx="'+x+'" cy="82" r="9" fill="'+(i%2?T:B)+'"/>'+
             '<text x="'+x+'" y="110" text-anchor="middle" font-size="10" fill="#72808d">'+j+'</text>';
         }).join('')+'<text x="160" y="146" text-anchor="middle" font-size="11" fill="#72808d">Ursache → Ereignis → Folge</text>'; cap='Zeit & Raum'; break;
+    case 'text': case 'sprache': case 'zeitung':
+      inner='<rect x="34" y="22" width="252" height="110" rx="10" fill="#fff" stroke="#dceaf4"/>'+
+        '<rect x="52" y="38" width="110" height="10" rx="4" fill="'+B+'" opacity=".85"/>'+
+        [0,1,2].map(function(i){ return '<rect x="52" y="'+(60+i*18)+'" width="'+(210-i*26)+'" height="7" rx="3" fill="'+(i===0?T:'#dbe6ef')+'"/>'; }).join('')+
+        '<text x="160" y="152" text-anchor="middle" font-size="11" fill="#72808d">Kernaussage · Sprache · Beleg</text>'; cap='Text & Sprache'; break;
+    case 'computer':
+      inner='<rect x="64" y="24" width="192" height="92" rx="10" fill="#fff" stroke="#cfdde8" stroke-width="2"/>'+
+        '<rect x="78" y="38" width="76" height="8" rx="4" fill="'+B+'"/><rect x="92" y="54" width="108" height="8" rx="4" fill="'+T+'"/>'+
+        '<rect x="92" y="70" width="88" height="8" rx="4" fill="'+O+'"/><rect x="78" y="86" width="60" height="8" rx="4" fill="'+G+'"/>'+
+        '<rect x="135" y="118" width="50" height="10" rx="4" fill="#cfdde8"/>'+
+        '<text x="160" y="152" text-anchor="middle" font-size="11" fill="#72808d">Eingabe → Verarbeitung → Ausgabe</text>'; cap='Algorithmus & Daten'; break;
+    case 'geld': case 'recht':
+      inner='<line x1="160" y1="28" x2="160" y2="122" stroke="#72808d" stroke-width="3"/>'+
+        '<line x1="78" y1="54" x2="242" y2="54" stroke="'+B+'" stroke-width="4" stroke-linecap="round"/>'+
+        '<circle class="anim anim-puls" cx="78" cy="84" r="22" fill="'+T+'" opacity=".22"/><circle cx="78" cy="84" r="14" fill="'+T+'"/>'+
+        '<circle class="anim anim-puls" cx="242" cy="84" r="22" fill="'+O+'" opacity=".22"/><circle cx="242" cy="84" r="14" fill="'+O+'"/>'+
+        '<text x="160" y="150" text-anchor="middle" font-size="11" fill="#72808d">'+(id==='recht'?'Recht · Vertrag · Abwägung':'Kosten · Nutzen · Gleichgewicht')+'</text>'; cap='Wirtschaft & Recht'; break;
+    case 'glueck':
+      inner='<circle class="anim anim-puls" cx="122" cy="76" r="34" fill="'+T+'" opacity=".25"/><circle class="anim anim-puls" cx="198" cy="76" r="34" fill="'+B+'" opacity=".25"/>'+
+        '<circle cx="122" cy="76" r="22" fill="'+T+'" opacity=".85"/><circle cx="198" cy="76" r="22" fill="'+B+'" opacity=".85"/>'+
+        '<text x="160" y="150" text-anchor="middle" font-size="11" fill="#72808d">Ich · Gemeinschaft · Verantwortung</text>'; cap='Werte & Miteinander'; break;
+    case 'musik':
+      inner='<rect x="30" y="26" width="260" height="102" rx="12" fill="#fff" stroke="#dceaf4"/>'+
+        [48,64,80,96,112].map(function(y){ return '<line x1="48" y1="'+y+'" x2="272" y2="'+y+'" stroke="#dbe6ef" stroke-width="1.5"/>'; }).join('')+
+        '<circle class="anim anim-punkt" cx="104" cy="96" r="8" fill="'+B+'"/><line x1="112" y1="96" x2="112" y2="52" stroke="'+B+'" stroke-width="3"/>'+
+        '<circle class="anim anim-punkt" cx="164" cy="80" r="8" fill="'+T+'"/><line x1="172" y1="80" x2="172" y2="42" stroke="'+T+'" stroke-width="3"/>'+
+        '<circle class="anim anim-punkt" cx="224" cy="64" r="8" fill="'+O+'"/><line x1="232" y1="64" x2="232" y2="34" stroke="'+O+'" stroke-width="3"/>'+
+        '<text x="160" y="150" text-anchor="middle" font-size="11" fill="#72808d">Rhythmus · Melodie · Form</text>'; cap='Musik & Theorie'; break;
+    case 'bild': case 'stoff':
+      inner='<rect x="38" y="24" width="110" height="106" rx="8" fill="'+B+'" opacity=".18" stroke="'+B+'" stroke-width="2"/>'+
+        '<rect x="172" y="24" width="110" height="50" rx="8" fill="'+O+'" opacity=".25" stroke="'+O+'" stroke-width="2"/>'+
+        '<rect x="172" y="80" width="110" height="50" rx="8" fill="'+T+'" opacity=".25" stroke="'+T+'" stroke-width="2"/>'+
+        '<circle class="anim anim-ein" cx="93" cy="77" r="24" fill="'+R+'" opacity=".75"/>'+
+        '<text x="160" y="152" text-anchor="middle" font-size="11" fill="#72808d">'+(id==='stoff'?'Muster · Kontrast · Verarbeitung':'Komposition · Kontrast · Raum')+'</text>'; cap='Gestaltung'; break;
+    case 'werk':
+      inner='<rect x="44" y="42" width="232" height="72" rx="10" fill="#fff" stroke="#cfdde8" stroke-width="2"/>'+
+        '<path d="M74 78 H246" stroke="'+O+'" stroke-width="10" stroke-linecap="round"/>'+
+        '<path class="anim anim-pfeil" d="M126 56 L194 56" stroke="'+B+'" stroke-width="4" stroke-linecap="round"/>'+
+        '<text x="160" y="148" text-anchor="middle" font-size="11" fill="#72808d">Entwurf · Material · Sicherheit</text>'; cap='Werkstoff & Planung'; break;
+    case 'ball':
+      inner='<circle class="anim anim-punkt" cx="96" cy="76" r="24" fill="'+G+'" opacity=".85"/>'+
+        '<path d="M134 76 H244" stroke="'+T+'" stroke-width="4" stroke-dasharray="7 6"/>'+
+        '<polygon class="anim anim-pfeil" points="244,68 262,76 244,84" fill="'+T+'"/>'+
+        '<text x="160" y="148" text-anchor="middle" font-size="11" fill="#72808d">Training · Fairness · Technik</text>'; cap='Bewegung & Sport'; break;
     default:
       inner='<rect x="40" y="26" width="240" height="104" rx="10" fill="#fff" stroke="#dceaf4"/>'+
         [0,1,2,3,4].map(function(i){ return '<rect x="60" y="'+(44+i*16)+'" width="'+(200-i*22)+'" height="6" rx="3" fill="'+(i===1?B:'#dbe6ef')+'"/>'; }).join('')+
@@ -342,7 +419,6 @@ function grafik(id,titel){
 /* ===================== Navigation ===================== */
 function renderNav(){
   document.getElementById('fachnav').innerHTML=STOFF.faecher.map(function(f){
-    const due=f.karten.filter(function(k){return stand(k.id).due<=heute();}).length;
     return '<button class="navitem '+(view==='lernen'&&fachId===f.id?'aktiv':'')+'" data-act="lernen" data-fach="'+esc(f.id)+'">'+
       '<span class="dot" style="background:'+esc(f.farbe)+'"></span>'+esc(f.name)+
       '<span class="cnt">'+f.themen.length+'</span></button>';
@@ -389,11 +465,11 @@ function renderHeute(){
     '<p class="klein muted" style="margin-top:10px">Mehrmals durchlesen fühlt sich nach Lernen an, ist aber nur Wiedererkennen.</p></div>'+
     '<div class="box"><h2>Was kommt wieder</h2><p class="klein">Morgen: <b>'+m1+'</b> · In 1–3 Tagen: <b>'+m3+'</b><br>In 4–7 Tagen: <b>'+m7+'</b> · Später: <b>'+sp+'</b></p>'+
     '<p class="klein muted">Offene Lücken werden automatisch zuerst eingeplant.</p></div></div>';
-  const farben=['#2f6da8','#2f8f83','#8a5a8f','#a5693f','#4a7f55','#6b8e3f','#b0762f'];
   html+='<div class="box"><h2>Dein Lernpfad</h2><p class="klein muted">Fach anklicken = 3 Aufgaben aus genau diesem Fach.</p><div class="pfad">';
-  STOFF.faecher.forEach(function(f,i){ const gelernt=f.karten.filter(function(k){return S.fortschritt[k.id];}).length;
-    html+='<button class="knoten" data-act="pfad" data-fach="'+esc(f.id)+'"><div class="rund" style="background:'+farben[i%farben.length]+'">'+symb(f.id)+'</div>'+
-      '<div class="name">'+esc(f.name)+'</div><div class="sub">'+Math.round(gelernt/f.karten.length*100)+'% gestartet</div></button>'; });
+  STOFF.faecher.forEach(function(f){ const gelernt=f.karten.filter(function(k){return S.fortschritt[k.id];}).length;
+    const pct=f.karten.length?Math.round(gelernt/f.karten.length*100):0;
+    html+='<button class="knoten" data-act="pfad" data-fach="'+esc(f.id)+'"><div class="rund" style="background:'+esc(f.farbe||'#2f6da8')+'">'+symb(f.id)+'</div>'+
+      '<div class="name">'+esc(f.name)+'</div><div class="sub">'+pct+'% gestartet</div></button>'; });
   html+='</div></div>';
   return html;
 }
@@ -413,8 +489,8 @@ function renderLernen(){
 }
 function themenListe(fid,q){
   const f=fach(fid); if(!f) return '';
-  q=(q||'').trim().toLowerCase();
-  const list=f.themen.filter(function(t){ return !q||(t.titel+' '+t.lernziel+' '+t.text).toLowerCase().indexOf(q)>=0; });
+  q=suchNorm(q).trim();
+  const list=f.themen.filter(function(t){ return !q||suchNorm(t.titel+' '+t.lernziel+' '+t.text).indexOf(q)>=0; });
   if(!list.length) return '<div class="box sanft klein">Kein Thema gefunden. Anderen Suchbegriff probieren.</div>';
   return list.map(function(t){
     const ks=kartenVonThema(fid,t.id);
@@ -460,15 +536,19 @@ const TYP={definition:'Definition',merksatz:'Merksatz',warum:'Warum-Frage',versu
 
 /* ===================== Suche ===================== */
 function renderSuche(){
-  const q=suchbegriff.trim().toLowerCase();
+  const q=suchNorm(suchbegriff).trim();
   let html='<h1>Suche</h1><p class="muted">Themen und Fragen in allen Fächern. Suchbegriff: <b>'+esc(suchbegriff||'–')+'</b></p>';
   if(!q) return html+'<div class="box sanft klein">Oben links in der Sidebar ein Thema oder Stichwort eingeben, z. B. „Bruchterme", „Monsun" oder „Antikörper".</div>';
   const treffer=[];
   STOFF.faecher.forEach(function(f){
-    f.themen.forEach(function(t){ if((t.titel+' '+t.lernziel+' '+t.text).toLowerCase().indexOf(q)>=0)
+    f.themen.forEach(function(t){ if(suchNorm(t.titel+' '+t.lernziel+' '+t.text).indexOf(q)>=0)
       treffer.push({art:'thema',f:f,t:t}); });
-    f.karten.forEach(function(k){ if((k.frage+' '+k.antwort+' '+k.thema).toLowerCase().indexOf(q)>=0)
+    f.karten.forEach(function(k){ if(suchNorm(k.frage+' '+k.antwort+' '+k.thema).indexOf(q)>=0)
       treffer.push({art:'karte',f:f,k:k}); });
+  });
+  S.eigene.forEach(function(k){
+    if(suchNorm(k.frage+' '+k.antwort+' '+fachName(k.fach)).indexOf(q)>=0)
+      treffer.push({art:'karte',f:{id:k.fach,name:fachName(k.fach)+' (eigene)'},k:k});
   });
   html+='<p class="klein muted">'+treffer.length+' Treffer</p>';
   const themenT=treffer.filter(function(x){return x.art==='thema';});
@@ -494,7 +574,13 @@ function defaultFormat(k){
   return 'mc';
 }
 function segmente(text){
-  const s=String(text||'').split(/\s*(?:→|\||;|\.\s)\s*/).map(function(x){return x.trim();}).filter(function(x){return x.length>3;});
+  let t=String(text||'').trim();
+  if(!t) return null;
+  t=t.replace(/\b(z|u|d|v)\.\s*([Bbah])\.\s*/g,'$1.\u0000$2.\u0000')
+     .replace(/(^|\s)(\d+)\.\s+/g,'$1$2.\u0000');
+  const s=t.split(/\s*→\s*|\s+\|\s+|\s*;\s*|\.\s+|\?\s+(?=\d+\.\u0000)|,\s+(?=\d+\.\u0000)/).map(function(x){
+    return x.replace(/\u0000/g,' ').trim();
+  }).filter(Boolean);
   return (s.length>=2&&s.length<=7)?s:null;
 }
 function woerter(text){
@@ -503,39 +589,56 @@ function woerter(text){
 }
 function mcOptionen(k){
   const richtig=kuerzen(k.antwort,170);
-  const pool=alleKarten().filter(function(x){ return x.fach===k.fach&&x.id!==k.id&&x.antwort.length>25&&x.antwort.length<420; });
-  const falsch=shuffle(pool).slice(0,2).map(function(x){ return kuerzen(x.antwort,170); });
+  const seen={}; seen[richtig]=true;
+  let pool=alleKarten().filter(function(x){ return x.fach===k.fach&&x.id!==k.id&&x.antwort.length>25&&x.antwort.length<420; });
+  if(pool.length<2) pool=alleKarten().filter(function(x){ return x.id!==k.id&&x.antwort.length>25&&x.antwort.length<420; });
+  const falsch=[];
+  shuffle(pool).forEach(function(x){
+    if(falsch.length>=2) return;
+    const cand=kuerzen(x.antwort,170);
+    if(!seen[cand]){ seen[cand]=true; falsch.push(cand); }
+  });
   return {liste:shuffle([richtig].concat(falsch)),richtig:richtig};
 }
 function neueSession(karten,modus){
   if(!karten.length){ sage('Keine Karten gefunden.'); return; }
-  sess={karten:karten,idx:0,phase:1,antwort:'',vorgemerkt:false,modus:modus||'normal',fertig:false,
-    format:null,optionen:null,gewaehlt:null,automatisch:null,vergleich:null,gebaut:[],verfuegbar:[],skizzenDaten:null};
+  sess={karten:karten,idx:0,phase:1,antwort:'',vorgemerkt:false,modus:modus||'normal',fertig:false,xp:0,
+    format:null,optionen:null,gewaehlt:null,automatisch:null,vergleich:null,gebaut:[],verfuegbar:[],ziel:null,skizzenDaten:null};
   sess.format=defaultFormat(sess.karten[0]);
   vorbereitenFormat();
   view='session'; meldung=''; render(); window.scrollTo(0,0);
 }
 function vorbereitenFormat(){
   const k=sess.karten[sess.idx];
-  sess.gewaehlt=null; sess.automatisch=null; sess.vergleich=null; sess.antwort=''; sess.gebaut=[]; sess.verfuegbar=[]; sess.skizzenDaten=null;
+  sess.gewaehlt=null; sess.automatisch=null; sess.vergleich=null; sess.antwort=''; sess.gebaut=[]; sess.verfuegbar=[]; sess.ziel=null; sess.skizzenDaten=null;
   if(sess.format==='mc') sess.optionen=mcOptionen(k);
   else if(sess.format==='wortbank'){
-    const w=woerter(k.antwort); if(w) sess.verfuegbar=shuffle(w.map(function(t,i){return {t:t,i:i};})); else sess.format='frei';
+    const w=woerter(k.antwort); if(w){ sess.ziel=w; sess.verfuegbar=shuffle(w.map(function(t,i){return {t:t,i:i};})); } else sess.format='frei';
   } else if(sess.format==='reihenfolge'){
-    const s=segmente(k.antwort); if(s) sess.verfuegbar=shuffle(s.map(function(t,i){return {t:t,i:i};})); else sess.format='frei';
+    const s=segmente(k.antwort); if(s){ sess.ziel=s; sess.verfuegbar=shuffle(s.map(function(t,i){return {t:t,i:i};})); } else sess.format='frei';
   }
 }
-function formatKnopf(id,name){ return '<button data-act="format" data-format="'+id+'" class="'+(sess.format===id?'aktiv':'')+'">'+name+'</button>'; }
-/* Toleranter Antwortvergleich: kleine Fehler zaehlen nicht als falsch.
-   Zahlen werden numerisch verglichen (5,0 == 5), Text wird normalisiert
-   (Gross/Klein, Umlaute, Satzzeichen), Rest per Levenshtein-Distanz. */
-function normText(s){ return (s||'').toLowerCase()
+function formatKnopf(id,name,deaktiv,grund){
+  return '<button data-act="format" data-format="'+id+'" class="'+(sess.format===id?'aktiv':'')+'"'+
+    (deaktiv?' disabled title="'+esc(grund||'')+'"':'')+'>'+name+'</button>';
+}
+/* Toleranter Antwortvergleich: kleine Fehler zählen nicht als falsch.
+   Zahlen werden numerisch verglichen (5,0 == 5, Vorzeichen bleiben erhalten),
+   Text wird normalisiert (Groß/Klein, Umlaute, Tiefstellungen, Satzzeichen),
+   Rest per Levenshtein-Distanz. */
+function normChemUndMinus(s){
+  return String(s||'').replace(/\u2212/g,'-')
+    .replace(/₀/g,'0').replace(/₁/g,'1').replace(/₂/g,'2').replace(/₃/g,'3').replace(/₄/g,'4')
+    .replace(/₅/g,'5').replace(/₆/g,'6').replace(/₇/g,'7').replace(/₈/g,'8').replace(/₉/g,'9');
+}
+function normText(s){ return normChemUndMinus(s).toLowerCase()
   .replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue').replace(/ß/g,'ss')
-  .replace(/²/g,'2').replace(/³/g,'3').replace(/°/g,'')
+  .replace(/²/g,'2').replace(/³/g,'3').replace(/ᵢ/g,'i').replace(/ₙ/g,'n').replace(/°/g,'')
+  .replace(/-(?=\d)/g,' minus ')
   .replace(/[^a-z0-9]+/g,' ').trim(); }
-function ohneZahlen(s){ return normText((s||'').replace(/-?\d+(?:[.,]\d+)?/g,'#')); }
+function ohneZahlen(s){ return normText(normChemUndMinus(s).replace(/-?\d+(?:[.,]\d+)?/g,'#')); }
 function zahlenAus(s){
-  const t=(s||'').replace(/\s/g,'').replace(/(\d),(\d)/g,'$1.$2');
+  const t=normChemUndMinus(s).replace(/(\d),(\d)/g,'$1.$2');
   const m=t.match(/-?\d+(?:\.\d+)?/g); return m?m.map(Number):[];
 }
 function levenshtein(a,b){
@@ -550,21 +653,23 @@ function levenshtein(a,b){
 function vergleicheAntwort(eingabe,loesung){
   eingabe=(eingabe||'').trim(); loesung=(loesung||'').trim();
   if(!eingabe||!loesung) return null;
-  const e=normText(eingabe), l=normText(loesung);
-  if(!e||!l) return null;
-  if(e===l) return {stufe:'stimmt',hinweis:'Passt – Schreibweise und Gross/Klein egal.'};
   const ze=zahlenAus(eingabe), zl=zahlenAus(loesung);
   if(zl.length&&ze.length===zl.length){
     const restD=levenshtein(ohneZahlen(eingabe),ohneZahlen(loesung));
     const gleich=ze.every(function(z,i){ return Math.abs(z-zl[i])<0.001; });
     if(gleich){
       if(restD===0) return {stufe:'stimmt',hinweis:'Passt – die Zahlen stimmen.'};
-      if(restD<=2) return {stufe:'fast',hinweis:'Zahlen stimmen – bitte Einheit/Formulierung pruefen.'};
+      if(restD<=2) return {stufe:'fast',hinweis:'Zahlen stimmen – bitte Einheit/Formulierung prüfen.'};
     } else {
-      const nah=ze.every(function(z,i){ return Math.abs(z-zl[i])<=0.5||Math.abs(z-zl[i])<=0.15*Math.max(Math.abs(zl[i]),1); });
+      const vorzeichenFehler=ze.some(function(z,i){ return z!==0&&zl[i]!==0&&Math.sign(z)!==Math.sign(zl[i]); });
+      const nah=!vorzeichenFehler&&ze.every(function(z,i){ return Math.abs(z-zl[i])<=0.5||Math.abs(z-zl[i])<=0.15*Math.max(Math.abs(zl[i]),1); });
       if(nah&&restD<=2) return {stufe:'fast',hinweis:'Kleiner Zahlenfehler: du hast '+ze.join(', ')+', richtig ist '+zl.join(', ')+'.'};
+      return {stufe:'offen',hinweis:vorzeichenFehler?'Vorzeichen prüfen: du hast '+ze.join(', ')+', richtig ist '+zl.join(', ')+'.':''};
     }
   }
+  const e=normText(eingabe), l=normText(loesung);
+  if(!e||!l) return null;
+  if(e===l) return {stufe:'stimmt',hinweis:'Passt – Schreibweise und Groß/Klein egal.'};
   const d=levenshtein(e,l), len=Math.max(e.length,l.length);
   if(len>=6&&d<=2) return {stufe:'fast',hinweis:'Fast richtig – nur '+d+' Zeichen Unterschied.'};
   if(len>=12&&d<=Math.max(2,Math.round(len*0.12))) return {stufe:'fast',hinweis:'Fast richtig – kleiner Unterschied.'};
@@ -576,7 +681,6 @@ function spruchCoach(){
   if(sess.phase===1) return (st.falsch?'Das hattest du schon mal nicht gewusst. Kein Stress – kurz einordnen, dann nochmal.':'Erst kurz einordnen. Ich frage dich gleich – ohne Blick ins Heft.');
   if(sess.phase===2) return 'Jetzt aus dem Kopf. Wenn du gar nicht weiterkommst: „Erklärung zeigen" – das ist kein Versagen, das ist eine Lücke.';
   if(sess.automatisch===true) return 'Richtig. Das kommt in '+STUFEN[Math.min(st.level,STUFEN.length-1)]+' Tagen wieder dran.';
-  if(sess.automatisch==='fast') return 'Fast! Ein kleiner Fehler ist keine Lücke – in 2 Tagen schauen wir nochmal.';
   if(sess.automatisch===false||sess.vorgemerkt) return 'Daneben. Ich schreib es auf die Lückenliste – morgen frag ich wieder. Genau so funktioniert das.';
   if(sess.phase===3&&sess.vergleich&&sess.vergleich.stufe==='stimmt') return 'Passt. Drück „Wusste ich“ – und weiter.';
   if(sess.phase===3&&sess.vergleich&&sess.vergleich.stufe==='fast') return 'Fast richtig! Kleine Fehler zählen nicht als Lücke. Kurz angucken, dann „Fast“ drücken.';
@@ -586,7 +690,7 @@ function renderSession(){
   if(!sess) return '<p>Keine Übung aktiv.</p>';
   if(sess.fertig){
     return '<div class="box" style="text-align:center;padding:34px"><div style="font-size:30px">✓</div><h1>Geschafft</h1>'+
-      '<p class="muted">'+sess.karten.length+' '+(sess.karten.length===1?'Frage':'Fragen')+' bearbeitet · +'+sess.karten.length*10+' XP · '+S.xp+' XP gesamt</p>'+
+      '<p class="muted">'+sess.karten.length+' '+(sess.karten.length===1?'Frage':'Fragen')+' bearbeitet · +'+sess.xp+' XP · '+S.xp+' XP gesamt</p>'+
       '<p class="klein muted">Kein Streak-Verlust, kein Druck. Falsches steht jetzt in der Lückenliste.</p>'+
       '<div class="reihe" style="justify-content:center;margin-top:18px"><button class="btn primary" data-act="start" data-modus="normal">Noch 3 Aufgaben</button>'+
       '<button class="btn" data-act="nav" data-view="luecken">Lücken ansehen</button>'+
@@ -619,10 +723,13 @@ function renderSession(){
   }
 
   if(sess.phase===2){
+    const hatWb=!!woerter(k.antwort), hatRf=!!segmente(k.antwort);
     html+='<div class="box"><div class="schritt"><b>2</b> Abfragen – ohne Blick</div>';
     html+='<div class="frage">'+esc(k.frage)+'</div>';
-    html+='<div class="formate">'+formatKnopf('mc','Auswahl')+formatKnopf('wortbank','Wortbank')+
-      formatKnopf('reihenfolge','Reihenfolge')+formatKnopf('skizze','Skizze')+formatKnopf('frei','Selbst schreiben')+'</div>';
+    html+='<div class="formate">'+formatKnopf('mc','Auswahl',false,'')+
+      formatKnopf('wortbank','Wortbank',!hatWb,'Nur bei 3–14 Wörtern verfügbar')+
+      formatKnopf('reihenfolge','Reihenfolge',!hatRf,'Nur bei 2–7 Schritten verfügbar')+
+      formatKnopf('skizze','Skizze',false,'')+formatKnopf('frei','Selbst schreiben',false,'')+'</div>';
     if(sess.format==='mc'){
       html+='<p class="klein muted">Eine Antwort auswählen. Falsche Antworten kommen automatisch aus anderen Karten – wenn eine unsinnig klingt, wechsle auf „Selbst schreiben".</p>';
       (sess.optionen? sess.optionen.liste:[]).forEach(function(o,i){
@@ -652,19 +759,23 @@ function renderSession(){
   const v=sess.vergleich;
   let ton='neutral', ueber='Lösung & Erklärung', vorschlag='';
   if(sess.automatisch===true){ ton='gut'; ueber='Richtig'; vorschlag='1'; }
-  else if(sess.automatisch==='fast'){ ton='fast'; ueber='Fast richtig'; vorschlag='2'; }
   else if(sess.automatisch===false||sess.vorgemerkt){ ton='schlecht'; ueber='Noch eine Lücke'; vorschlag='0'; }
   else if(v&&v.stufe==='stimmt'){ ton='gut'; ueber='Passt'; vorschlag='1'; }
   else if(v&&v.stufe==='fast'){ ton='fast'; ueber='Fast richtig'; vorschlag='2'; }
   html+='<div class="box"><div class="schritt"><b>3</b> Abgleichen & verstehen</div>';
   html+='<div class="frage" style="font-size:17px">'+esc(k.frage)+'</div>';
-  if(sess.antwort&&sess.antwort.trim()) html+='<p class="klein muted" style="margin-bottom:4px">Deine Antwort</p><div class="antwortfeld">'+esc(sess.antwort)+'</div>';
+  if(sess.skizzenDaten){
+    html+='<p class="klein muted" style="margin-bottom:4px">Deine Skizze</p><img class="bild" src="'+esc(sess.skizzenDaten)+'" alt="Deine Skizze" style="max-width:100%;border:1px solid var(--rand);border-radius:10px;background:#fff;margin-bottom:10px">';
+  } else if(sess.antwort&&sess.antwort.trim()){
+    html+='<p class="klein muted" style="margin-bottom:4px">Deine Antwort</p><div class="antwortfeld">'+esc(sess.antwort)+'</div>';
+  }
   html+='<div class="feedback '+ton+'"><b>'+ueber+'</b>'+esc(k.antwort)+'</div>';
   if(v&&v.hinweis) html+='<p class="klein" style="color:#8a6d1a;margin:2px 0 0">'+esc(v.hinweis)+'</p>';
   if(k.erklaerung) html+='<div class="beispiel" style="margin-top:10px"><b>Erklärung:</b> '+esc(k.erklaerung)+'</div>';
   const t=(k.fach!=='eigen'&&k.topic!=='eigen')?thema(k.fach,k.topic):null;
   if(t) html+='<div style="margin-top:14px">'+grafik(t.grafik,t.titel)+'</div>';
-  if(k.bild) html+='<img class="bild" src="'+esc(k.bild)+'" alt="Mitschrieb" style="max-width:100%;border-radius:10px;margin-top:10px">';
+  const safeImg=sicheresBild(k.bild);
+  if(safeImg) html+='<img class="bild" src="'+esc(safeImg)+'" alt="Mitschrieb" style="max-width:100%;border-radius:10px;margin-top:10px">';
   html+='<p class="klein muted" style="margin-top:14px">Ehrlich bewerten. Kleine Fehler zählen als „Fast“ – das ist keine Lücke.</p>';
   html+='<div class="reihe"><button class="btn gruen'+(vorschlag==='1'?' vorschlag':'')+'" data-act="bewerten" data-ok="1">✓ Wusste ich</button>'+
     '<button class="btn gelb'+(vorschlag==='2'?' vorschlag':'')+'" data-act="bewerten" data-ok="2">≈ Fast (kleiner Fehler)</button>'+
@@ -680,15 +791,15 @@ function initSkizze(){
   function anfang(e){ e.preventDefault(); malen=true; const p=pos(e); ctx.beginPath(); ctx.moveTo(p.x,p.y); }
   function ziehen(e){ if(!malen)return; e.preventDefault(); const p=pos(e); ctx.lineTo(p.x,p.y); ctx.stroke(); }
   function ende(){ malen=false; }
+  if(skizzeEnde && window.removeEventListener) window.removeEventListener('mouseup',skizzeEnde);
+  skizzeEnde=ende;
   c.addEventListener('mousedown',anfang); c.addEventListener('mousemove',ziehen);
-  window.addEventListener('mouseup',ende);
+  window.addEventListener('mouseup',skizzeEnde);
   c.addEventListener('touchstart',anfang,{passive:false}); c.addEventListener('touchmove',ziehen,{passive:false});
   c.addEventListener('touchend',ende);
 }
-function bewerten(wahl){
-  if(!sess||sess.fertig) return;
-  const ok=parseInt(wahl,10)===2?2:(parseInt(wahl,10)===1?1:0);
-  const k=sess.karten[sess.idx], st=stand(k.id);
+function verbuchen(k,ok){
+  const st=stand(k.id);
   st.neu=false; st.letzte=heute();
   if(ok===1){
     st.richtig=(st.richtig||0)+1; st.level=Math.min((st.level||0)+1,STUFEN.length);
@@ -703,10 +814,19 @@ function bewerten(wahl){
     if(!S.luecken.some(function(l){return l.cardId===k.id&&!l.geschlossen;}))
       S.luecken.push({cardId:k.id,fach:k.fach,fachName:k.fachName,frage:k.frage,seit:heute(),geschlossen:false});
   }
-  S.fortschritt[k.id]=st; S.xp=(S.xp||0)+(ok===1?15:ok===2?12:10);
+  S.fortschritt[k.id]=st;
+  const pkt=(ok===1?15:ok===2?12:10);
+  S.xp=(S.xp||0)+pkt;
   const h=heute(); S.tage[h]=(S.tage[h]||0)+1;
   S.journal.unshift({d:h,z:uhrzeit(),fach:k.fachName,frage:k.frage,ok:ok===2?'fast':ok===1});
   if(S.journal.length>200) S.journal.length=200;
+  return pkt;
+}
+function bewerten(wahl){
+  if(!sess||sess.fertig) return;
+  const ok=parseInt(wahl,10)===2?2:(parseInt(wahl,10)===1?1:0);
+  const k=sess.karten[sess.idx];
+  sess.xp=(sess.xp||0)+verbuchen(k,ok);
   speichern(S);
   sess.idx++;
   if(sess.idx>=sess.karten.length){ sess.fertig=true; }
@@ -778,7 +898,8 @@ function renderProbeErgebnis(){
   const l=probe.karten.filter(function(k,i){return probe.bewertung[i]===0;});
   const gut=probe.karten.filter(function(k,i){return probe.bewertung[i]===1;}).length;
   const fast=probe.karten.filter(function(k,i){return probe.bewertung[i]===2;}).length;
-  let html='<div class="box" style="text-align:center;padding:28px"><h1>Auswertung</h1><p class="muted">'+gut+' von '+probe.karten.length+' gekonnt'+(fast?' · '+fast+' fast (kleiner Fehler)':'')+' · '+l.length+' Lücken übernommen.</p>'+
+  const offen=probe.karten.length-gut-fast-l.length;
+  let html='<div class="box" style="text-align:center;padding:28px"><h1>Auswertung</h1><p class="muted">'+gut+' von '+probe.karten.length+' gekonnt'+(fast?' · '+fast+' fast (kleiner Fehler)':'')+' · '+l.length+' Lücken übernommen'+(offen?' · '+offen+' unbewertet':'')+'.</p>'+
     '<p class="klein">Keine Note, keine Punkte – nur Stellen zum Üben.</p></div>';
   if(l.length){ html+='<div class="box"><h2>Deine Lücken</h2>';
     l.forEach(function(k){ html+='<div class="kartezeile"><div class="txt"><span class="badge grau">'+esc(k.fachName)+'</span> <strong>'+esc(k.frage)+'</strong></div>'+
@@ -805,21 +926,23 @@ function renderImport(){
   html+='<div class="box"><h2>Deine Karten ('+S.eigene.length+')</h2>';
   if(!S.eigene.length) html+='<p class="klein muted">Noch keine eigenen Karten.</p>';
   S.eigene.slice().reverse().forEach(function(k){ html+='<div class="kartezeile"><div class="txt"><span class="badge grau">'+esc(fachName(k.fach))+'</span> <strong>'+esc(k.frage)+'</strong>'+
-    '<div class="klein muted">'+esc(kuerzen(k.antwort,120))+'</div></div><button class="btn small ghost warn" data-act="eigene-loeschen" data-id="'+esc(k.id)+'">Löschen</button></div>'; });
+    '<div class="klein muted">'+esc(kuerzen(k.antwort,120))+'</div></div><div class="reihe"><button class="btn small" data-act="karte" data-id="'+esc(k.id)+'">Üben</button>'+
+    '<button class="btn small ghost warn" data-act="eigene-loeschen" data-id="'+esc(k.id)+'">Löschen</button></div></div>'; });
   html+='</div>';
   return html;
 }
 function renderDaten(){
   const json=JSON.stringify(S,null,1);
+  const speicherStatus=speicherFehler?'<b style="color:var(--rot)">'+esc(speicherFehler)+' (aktuell nur im Arbeitsspeicher)</b>':(speicherOK()?'<b>lokal im Browser</b>':'<b>nur im Arbeitsspeicher</b> (Vorschau blockt localStorage)');
   let html='<h1>Daten & Weiterarbeiten</h1><p class="muted">Für neue Chats, neue Geräte und dein privates Repo.</p>';
-  html+='<div class="box"><h2>Fortschritt sichern</h2><p class="klein">Speicher: '+(speicherOK()?'<b>lokal im Browser</b>':'<b>nur im Arbeitsspeicher</b> (Vorschau blockt localStorage)')+'</p>'+
+  html+='<div class="box"><h2>Fortschritt sichern</h2><p class="klein">Speicher: '+speicherStatus+'</p>'+
     '<div class="reihe" style="margin:12px 0"><button class="btn primary" data-act="export">JSON herunterladen</button></div>'+
     '<label for="jsonfeld">Oder kopieren / einfügen</label><textarea id="jsonfeld" style="min-height:130px;font-size:11.5px">'+esc(json)+'</textarea>'+
     '<div class="reihe" style="margin-top:10px"><button class="btn small" data-act="import-json">Aus Textfeld übernehmen</button>'+
     '<label class="btn small" style="margin:0;cursor:pointer">JSON-Datei wählen<input type="file" id="json-datei" accept=".json,application/json" style="display:none"></label></div></div>';
   html+='<div class="box"><h2>Für einen neuen Chat / eine andere KI</h2><ol style="padding-left:19px">'+
     '<li><code>projekt.md</code> anhängen + „Lies projekt.md"</li><li><code>AI-HANDOFF.md</code> und <code>ARCHITEKTUR.md</code> liegen im Repo</li>'+
-    '<li>Stoff ändern: <code>tools/karten.py</code> / <code>tools/stoff2.py</code> → <code>python3 tools/build.py</code></li>'+
+    '<li>Stoff ändern: <code>tools/karten.py</code> / <code>tools/stoff2.py</code>–<code>stoff4.py</code> → <code>python3 tools/build.py</code></li>'+
     '<li>UI ändern: <code>app.template.html</code> (nicht <code>index.html</code> direkt)</li></ol></div>';
   html+='<div class="box sanft"><h2>Privatsphäre</h2><p class="klein">Keine API-Keys, keine Serververbindung, keine externen Schriften oder Skripte. Keine Noten, keine Namen in den Dateien.</p></div>';
   html+='<div class="box"><h2>Zurücksetzen</h2><p class="klein muted">Löscht Fortschritt, Lücken, Journal und eigene Karten. Der eingebaute Stoff bleibt.</p>'+
@@ -874,7 +997,7 @@ document.addEventListener('click',function(ev){
       const f=document.getElementById('antwortfeld'); if(f) sess.antwort=f.value;
       sess.vorgemerkt=el.dataset.vorgemerkt==='1'; sess.phase=3; render(); window.scrollTo(0,0); break;
     }
-    case 'format': sess.format=el.dataset.format; vorbereitenFormat(); render(); break;
+    case 'format': if(el.disabled) break; sess.format=el.dataset.format; vorbereitenFormat(); render(); break;
     case 'mc': {
       const i=parseInt(el.dataset.i,10), opt=sess.optionen.liste[i];
       sess.gewaehlt=i; sess.antwort=opt; sess.automatisch=(opt===sess.optionen.richtig);
@@ -887,11 +1010,20 @@ document.addEventListener('click',function(ev){
     case 'bau-leeren': sess.verfuegbar=sess.verfuegbar.concat(sess.gebaut); sess.gebaut=[]; render(); break;
     case 'skizze-leeren': { const c=document.getElementById('skizze'); if(c&&c.getContext) c.getContext('2d').clearRect(0,0,c.width,c.height); break; }
     case 'pruefen': {
-      if(sess.format==='frei'){ const f=document.getElementById('antwortfeld'); if(f) sess.antwort=f.value; }
-      else if(sess.format==='wortbank') sess.antwort=sess.gebaut.map(function(x){return x.t;}).join(' ');
-      else if(sess.format==='reihenfolge') sess.antwort=sess.gebaut.map(function(x){return x.t;}).join(' → ');
-      else if(sess.format==='skizze') sess.antwort='(Skizze gezeichnet – mit der Grafik vergleichen)';
-      sess.vergleich=vergleicheAntwort(sess.antwort,sess.karten[sess.idx].antwort);
+      if(sess.format==='frei'){
+        const f=document.getElementById('antwortfeld'); if(f) sess.antwort=f.value;
+        sess.vergleich=vergleicheAntwort(sess.antwort,sess.karten[sess.idx].antwort);
+      } else if(sess.format==='wortbank'||sess.format==='reihenfolge'){
+        sess.antwort=sess.gebaut.map(function(x){return x.t;}).join(sess.format==='wortbank'?' ':' → ');
+        sess.automatisch=(Array.isArray(sess.ziel)&&sess.gebaut.length===sess.ziel.length&&
+          sess.gebaut.every(function(x,i){return x.t===sess.ziel[i];}));
+        sess.vergleich=null;
+      } else if(sess.format==='skizze'){
+        const c=document.getElementById('skizze');
+        if(c&&typeof c.toDataURL==='function'){ try{ sess.skizzenDaten=c.toDataURL('image/png'); }catch(e){} }
+        sess.antwort='(Skizze gezeichnet – mit der Grafik vergleichen)';
+        sess.vergleich=null;
+      }
       sess.phase=3; render(); window.scrollTo(0,0); break;
     }
     case 'bewerten': bewerten(parseInt(el.dataset.ok,10)); break;
@@ -902,6 +1034,7 @@ document.addEventListener('click',function(ev){
     case 'probe-start': {
       const fid=document.getElementById('probefach').value, n=parseInt(document.getElementById('probeanzahl').value,10);
       let pool=alleKarten().filter(function(k){return fid==='alle'||k.fach===fid;});
+      if(!pool.length){ sage('Keine Fragen für dieses Fach gefunden.'); break; }
       pool=shuffle(pool).sort(function(x,y){ return (S.fortschritt[y.id]?S.fortschritt[y.id].falsch||0:0)-(S.fortschritt[x.id]?S.fortschritt[x.id].falsch||0:0); });
       probe={karten:shuffle(pool.slice(0,Math.max(0,n*3))).slice(0,n),antworten:[],bewertung:{}};
       view='probelauf'; meldung=''; render(); window.scrollTo(0,0); break;
@@ -909,10 +1042,10 @@ document.addEventListener('click',function(ev){
     case 'probe-auswerten': document.querySelectorAll('textarea[data-probe]').forEach(function(t){ probe.antworten[parseInt(t.dataset.probe,10)]=t.value; });
       view='probeabgleich'; render(); window.scrollTo(0,0); break;
     case 'probe-toggle': probe.bewertung[parseInt(el.dataset.i,10)]=parseInt(el.dataset.w,10); render(); break;
-    case 'probe-speichern': probe.karten.forEach(function(k,i){ if(probe.bewertung[i]===0){
-        if(!S.luecken.some(function(l){return l.cardId===k.id&&!l.geschlossen;}))
-          S.luecken.push({cardId:k.id,fach:k.fach,fachName:k.fachName,frage:k.frage,seit:heute(),geschlossen:false});
-      } }); speichern(S); view='probeergebnis'; render(); window.scrollTo(0,0); break;
+    case 'probe-speichern': probe.karten.forEach(function(k,i){
+      const w=probe.bewertung[i];
+      if(w===0||w===1||w===2) verbuchen(k,w);
+    }); speichern(S); view='probeergebnis'; render(); window.scrollTo(0,0); break;
 
     case 'import-karten': {
       const fid=document.getElementById('importfach').value, txt=document.getElementById('importtext').value||'';
@@ -929,11 +1062,13 @@ document.addEventListener('click',function(ev){
           erklaerung:'Diese Warum-Frage kann nur dein Mitschrieb beantworten. Schlag nach und schreib es selbst auf.'});
         count+=2;
       });
-      if(bildDaten){ S.eigene.push({id:'e'+Date.now().toString(36)+'bild',typ:'versuch',thema:'Meine Skizze',topic:'eigen',fach:fid,
+      const safeBild=sicheresBild(bildDaten);
+      if(safeBild){ S.eigene.push({id:'e'+Date.now().toString(36)+'bild',typ:'versuch',thema:'Meine Skizze',topic:'eigen',fach:fid,
         frage:'Zeichne den Versuch / die Tafelskizze aus dem Foto aus dem Kopf nach.',
         antwort:'Skizze mit Aufbau, Beobachtung, Auswertung und Beschriftung.',
-        erklaerung:'Erst zeichnen, dann mit dem Foto vergleichen – nicht abzeichnen!',bild:bildDaten}); count++; }
-      speichern(S); bildDaten=''; view='import'; sage(count+' Karten erzeugt.'); break;
+        erklaerung:'Erst zeichnen, dann mit dem Foto vergleichen – nicht abzeichnen!',bild:safeBild}); count++; }
+      const okSave=speichern(S); bildDaten=''; view='import';
+      sage(count+' Karten erzeugt.'+(okSave?'':' Hinweis: '+speicherFehler+'.')); break;
     }
     case 'import-manuell': {
       const fr=(document.getElementById('eigenefrage').value||'').trim(), an=(document.getElementById('eigeneantwort').value||'').trim(),
@@ -941,7 +1076,7 @@ document.addEventListener('click',function(ev){
       if(!fr||!an){ sage('Bitte Frage und Antwort ausfüllen.'); break; }
       S.eigene.push({id:'e'+Date.now().toString(36)+Math.random().toString(36).slice(2,6),typ:'definition',
         thema:'Meine Karten',topic:'eigen',fach:fid,frage:fr,antwort:an,erklaerung:'Eigene Karte – mit dem Heft vergleichen.'});
-      speichern(S); view='import'; sage('Karte gespeichert.'); break;
+      const okSave=speichern(S); view='import'; sage('Karte gespeichert.'+(okSave?'':' Hinweis: '+speicherFehler+'.')); break;
     }
     case 'eigene-loeschen': S.eigene=S.eigene.filter(function(k){return k.id!==id;}); delete S.fortschritt[id];
       S.luecken=S.luecken.filter(function(l){return l.cardId!==id;}); speichern(S); view='import'; sage('Karte gelöscht.'); break;
@@ -953,14 +1088,12 @@ document.addEventListener('click',function(ev){
         setTimeout(function(){URL.revokeObjectURL(url);},2000); sage('JSON heruntergeladen. Falls nichts passiert: Textfeld kopieren.');
       }catch(e){ sage('Download hier nicht möglich – bitte Textfeld kopieren.'); } break;
     }
-    case 'import-json': try{ const d=JSON.parse(document.getElementById('jsonfeld').value); if(!d||typeof d!=='object')throw 0;
-      S=d; normalisieren(); speichern(S); sage('Fortschritt übernommen.'); }catch(e){ sage('Kein gültiges JSON.'); } break;
+    case 'import-json': try{ const d=JSON.parse(document.getElementById('jsonfeld').value); if(!isPlainObj(d))throw 0;
+      S=normalisieren(d); speichern(S); sage('Fortschritt übernommen.'); }catch(e){ sage('Kein gültiges JSON-Objekt.'); } break;
     case 'reset': if(!resetSicher){ resetSicher=true; render(); break; }
       S=leer(); speichern(S); resetSicher=false; sage('Alles zurückgesetzt.'); break;
   }
 });
-function normalisieren(){ ['fortschritt','luecken','eigene','tage','journal'].forEach(function(k){ if(!S[k]) S[k]=(k==='fortschritt'||k==='tage')?{}:[]; });
-  if(typeof S.xp!=='number')S.xp=0; if(typeof S.bewegung!=='boolean')S.bewegung=true; }
 
 /* ===================== Input-Events ===================== */
 document.addEventListener('input',function(ev){
@@ -982,12 +1115,18 @@ document.addEventListener('change',function(ev){
     const st=document.getElementById('bild-status');
     function melden(t){ if(st) st.textContent=t; else sage(t); }
     if(d.size>1200000){ melden('Bild > 1,2 MB – bitte kleineres Foto.'); ev.target.value=''; return; }
-    const r=new FileReader(); r.onload=function(){ bildDaten=r.result; melden('Bild angehängt – jetzt „Karten erzeugen".'); }; r.readAsDataURL(d);
+    const r=new FileReader(); r.onload=function(){
+      const safe=sicheresBild(r.result);
+      if(!safe){ melden('Nicht unterstütztes Bildformat (bitte PNG, JPG, GIF oder WebP).'); return; }
+      bildDaten=safe; melden('Bild angehängt – jetzt „Karten erzeugen".');
+    }; r.readAsDataURL(d);
   }
   if(ev.target.id==='json-datei'){
     const d=ev.target.files&&ev.target.files[0]; if(!d)return;
-    const r=new FileReader(); r.onload=function(){ try{ S=JSON.parse(r.result); normalisieren(); speichern(S); sage('Fortschritt aus Datei übernommen.'); }
-      catch(e){ sage('Datei ist kein gültiges JSON.'); } }; r.readAsText(d);
+    const r=new FileReader(); r.onload=function(){ try{
+      const d2=JSON.parse(r.result); if(!isPlainObj(d2)) throw 0;
+      S=normalisieren(d2); speichern(S); sage('Fortschritt aus Datei übernommen.');
+    }catch(e){ sage('Datei ist kein gültiges JSON-Objekt.'); } }; r.readAsText(d);
   }
 });
 

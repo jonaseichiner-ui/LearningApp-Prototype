@@ -1,21 +1,21 @@
 # -*- coding: utf-8 -*-
 """
-Baut die Lernplattform aus den Quelldateien.
+Builds the learning platform from source files.
 
-Aufruf:  python3 tools/build.py
+Usage:  python3 tools/build.py
 
-Erzeugt/ueberschreibt:
-  data/karten.json                  -> maschinenlesbare Stoff-Datenbank (Karten + Themen)
-  stoff/<fach>.md                   -> lesbare Stoff-Module mit Lerntexten
-  docs/stoff-uebersicht.md          -> Themenuebersicht fuer Menschen / andere KIs
-  index.html                        -> fertige, allein lauffaehige App (alles inline)
+Generates/overwrites:
+  data/karten.json                  -> machine-readable curriculum database (cards + topics)
+  stoff/<subject>.md                -> readable study modules with short explanations (German)
+  docs/stoff-uebersicht.md          -> topic overview for humans and AI assistants
+  index.html                        -> standalone, self-contained app (all CSS/JS/JSON inline)
 
-Fuer andere KIs:
-  - Stoff / Fragen:  tools/karten.py und tools/karten_extra.py (bzw. stoff2.EXTRA)
-  - Lerntexte/Themen: tools/stoff2.py (THEMEN, ZUORDNUNG, DEFAULT)
-  - UI/Logik:         app.template.html  (NICHT index.html direkt editieren)
-  Danach dieses Skript ausfuehren und index.html neu ins Repo legen.
-Keine externen Abhaengigkeiten, kein Build-Framework, kein npm noetig.
+Editing guide:
+  - Curriculum / questions:  tools/karten.py, tools/stoff2.py, tools/stoff3.py, tools/stoff4.py
+  - Explanations / topics:   tools/stoff2.py (THEMEN, ZUORDNUNG, DEFAULT), stoff3.py, stoff4.py
+  - UI / app logic:          app.template.html (NEVER edit index.html directly)
+Then run `python3 tools/build.py` and `node tests/smoke_test.js`.
+No external dependencies, no build framework, and no npm required.
 """
 import json
 import os
@@ -53,7 +53,7 @@ def alle_quellen(fid):
 
 
 def alle_themen(fid, themen_basis):
-    """Themen aus stoff2 + stoff4 (für bestehende) bzw. stoff3 (für neue Fächer)."""
+    """Merge topics from stoff2 + stoff4 (core subjects) or stoff3 (additional subjects)."""
     out = []
     gesehen = set()
     for t in themen_basis + stoff4.THEMEN_ZUSATZ.get(fid, []) + stoff3.THEMEN_EXTRA.get(fid, []):
@@ -64,13 +64,13 @@ def alle_themen(fid, themen_basis):
 
 
 def fach_daten(f):
-    """Karten mit Themen-IDs anreichern und alle Zusatzquellen einhaengen."""
+    """Attach topic IDs to cards and merge all curriculum sources for a subject."""
     karten_liste = []
     themen_liste = alle_themen(f["id"], stoff2.THEMEN.get(f["id"], []))
     themen_titel = {t["id"]: t["titel"] for t in themen_liste}
     themen_ids = set(themen_titel)
 
-    # 1) Basis-Karten aus karten.py -> Thema zuordnen
+    # 1) Base cards from karten.py -> map legacy thema strings to topic IDs
     zuordnung = stoff2.ZUORDNUNG.get(f["id"], {})
     default = stoff2.DEFAULT.get(f["id"], "")
     for k in f["karten"]:
@@ -80,7 +80,7 @@ def fach_daten(f):
         kk["thema"] = themen_titel.get(kk["topic"], kk["unterthema"])
         karten_liste.append(kk)
 
-    # 2) Zusatzkarten aus stoff2, stoff3, stoff4 (haben topic als 3. Argument)
+    # 2) Additional cards from stoff2, stoff3, stoff4 (thema field holds the topic ID)
     for quelle in (stoff2.EXTRA, stoff3.KARTEN_EXTRA, stoff4.KARTEN_ZUSATZ):
         for k in quelle.get(f["id"], []):
             kk = dict(k)
@@ -89,15 +89,7 @@ def fach_daten(f):
             kk["thema"] = themen_titel.get(kk["topic"], kk.get("thema", ""))
             karten_liste.append(kk)
 
-    # Eindeutige IDs sicherstellen
-    gesehen = set()
-    for k in karten_liste:
-        if k["id"] in gesehen:
-            raise SystemExit("Doppelte Karten-ID: %s" % k["id"])
-        gesehen.add(k["id"])
-        if k["topic"] not in themen_ids:
-            raise SystemExit("Karte %s hat ungültiges Thema %s in %s" % (k["id"], k["topic"], f["id"]))
-
+    # Ensure globally unique card IDs and valid topic links per subject
     return {
         "id": f["id"],
         "name": f["name"],
@@ -107,18 +99,30 @@ def fach_daten(f):
         "themen": themen_liste,
         "quellen": alle_quellen(f["id"]),
         "karten": karten_liste,
-    }
+    }, themen_ids
 
 
 def datenbank():
     alle = list(karten.FAECHER) + list(stoff3.FAECHER_EXTRA)
+    faecher = []
+    gesehen = set()
+    for f in alle:
+        fd, themen_ids = fach_daten(f)
+        for k in fd["karten"]:
+            if k["id"] in gesehen:
+                raise SystemExit("Duplicate card ID across project: %s" % k["id"])
+            gesehen.add(k["id"])
+            if k["topic"] not in themen_ids:
+                raise SystemExit("Card %s has invalid topic %s in %s" % (k["id"], k["topic"], f["id"]))
+        faecher.append(fd)
     return {
         "meta": dict(karten.META),
-        "faecher": [fach_daten(f) for f in alle],
+        "faecher": faecher,
     }
 
 
 def stoff_modul(f):
+    """Generate a German Markdown study module for a subject."""
     quellen = "\n".join("- " + q for q in f["quellen"] if q)
     zeilen = [
         "# %s — Klasse 8 (Stoff-Modul)" % f["name"], "",
@@ -128,7 +132,7 @@ def stoff_modul(f):
         "> Fehler sofort erklären und an Tag 1 / 3 / 7 / 14 wiederholen. Nicht mehrmals durchlesen.", "",
         "## Quellen", "", quellen, "",
         "**Rechtliches:** Es wurden keine Aufgaben aus Schulbüchern kopiert. Alle Fragen sind neu formuliert; Grundlage sind öffentlich zugängliche Lehrpläne und Materialien.",
-        "**Wichtig:** Es zaehlt, was die Lehrkraft tatsaechlich im Unterricht / OneNote behandelt hat.", "",
+        "**Wichtig:** Es zählt, was die Lehrkraft tatsächlich im Unterricht / OneNote behandelt hat.", "",
         "---", "",
     ]
     for t in f["themen"]:
@@ -155,19 +159,37 @@ def stoff_modul(f):
 
 
 def uebersicht(daten):
-    z = ["# Stoff-Übersicht", "", "Realschule Klasse 8, Bayern. Alle Themen mit Lerntext und Abfrage-Fragen.", "",
-         "| Fach | Themen | Fragen |", "|---|---|---|"]
+    """Generate the English-headed curriculum overview document."""
+    z = [
+        "# Curriculum Overview",
+        "",
+        "Bavarian Realschule, Grade 8 (`LehrplanPLUS`). All topics with short explanations and active-recall questions (curriculum content is in German).",
+        "",
+        "| Subject | Topics | Questions |",
+        "|---|---|---|",
+    ]
     for f in daten["faecher"]:
         z.append("| %s | %d | %d |" % (f["name"], len(f["themen"]), len(f["karten"])))
-    z += ["", "**Gesamt:** %d Themen, %d Fragen" %
-          (sum(len(f["themen"]) for f in daten["faecher"]),
-           sum(len(f["karten"]) for f in daten["faecher"])), "", "---", ""]
+    z += [
+        "",
+        "**Total:** %d topics, %d questions across %d subjects"
+        % (
+            sum(len(f["themen"]) for f in daten["faecher"]),
+            sum(len(f["karten"]) for f in daten["faecher"]),
+            len(daten["faecher"]),
+        ),
+        "",
+        "---",
+        "",
+    ]
     for f in daten["faecher"]:
         z += ["## %s" % f["name"], ""]
         for t in f["themen"]:
             n = len([k for k in f["karten"] if k["topic"] == t["id"]])
-            z.append("- **%s** — %s _(%d Fragen, %d Min, Niveau %d)_" %
-                     (t["titel"], t["lernziel"], n, t["dauer"], t["niveau"]))
+            z.append(
+                "- **%s** — %s _(%d questions, %d min, level %d)_"
+                % (t["titel"], t["lernziel"], n, t["dauer"], t["niveau"])
+            )
         z.append("")
     return "\n".join(z)
 
@@ -178,7 +200,7 @@ def main():
 
     for f in daten["faecher"]:
         schreibe("stoff/%s.md" % f["id"], stoff_modul(f))
-    # stoff/physik-thermodynamik.md bleibt als ausführliche Prüfungsvorbereitung zusätzlich erhalten
+    # stoff/physik-thermodynamik.md is preserved separately as an extended exam-prep guide
     schreibe("docs/stoff-uebersicht.md", uebersicht(daten) + "\n")
 
     with open(os.path.join(ROOT, "app.template.html"), encoding="utf-8") as fh:
@@ -186,15 +208,15 @@ def main():
     sicher = json.dumps(daten, ensure_ascii=False, separators=(",", ":"))
     sicher = sicher.replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
     if "{{STOFF_JSON}}" not in html:
-        raise SystemExit("Fehler: Platzhalter {{STOFF_JSON}} fehlt in app.template.html")
+        raise SystemExit("Error: placeholder {{STOFF_JSON}} missing in app.template.html")
     schreibe("index.html", html.replace("{{STOFF_JSON}}", sicher))
 
     themen = sum(len(f["themen"]) for f in daten["faecher"])
     fragen = sum(len(f["karten"]) for f in daten["faecher"])
-    print("Fertig: %d Themen, %d Fragen in %d Faechern." % (themen, fragen, len(daten["faecher"])))
+    print("Done: %d topics, %d questions across %d subjects." % (themen, fragen, len(daten["faecher"])))
     for f in daten["faecher"]:
-        print("  %-12s %2d Themen · %3d Fragen" % (f["name"], len(f["themen"]), len(f["karten"])))
-    print("Geschrieben: data/karten.json, stoff/*.md, docs/stoff-uebersicht.md, index.html")
+        print("  %-26s %2d topics · %3d questions" % (f["name"], len(f["themen"]), len(f["karten"])))
+    print("Written: data/karten.json, stoff/*.md, docs/stoff-uebersicht.md, index.html")
 
 
 if __name__ == "__main__":
