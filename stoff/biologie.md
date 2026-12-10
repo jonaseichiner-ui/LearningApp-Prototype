@@ -13,7 +13,7 @@
 - https://www.schlaukopf.de/realschule/klasse8/
 
 **Rechtliches:** Es wurden keine Aufgaben aus Schulbüchern kopiert. Alle Fragen sind neu formuliert; Grundlage sind öffentlich zugängliche Lehrpläne und Materialien.
-**Wichtig:** Es zaehlt, was die Lehrkraft tatsaechlich im Unterricht / OneNote behandelt hat.
+**Wichtig:** Es zählt, was die Lehrkraft tatsächlich im Unterricht / OneNote behandelt hat.
 
 ---
 
@@ -31,7 +31,7 @@ Hefe- und Schimmelpilze sind eigene Reiche neben Tieren und Pflanzen; Pilze und 
 
 Biotechnologie nutzt das: Hefe vergärt Zucker zu Alkohol und CO₂.
 
-**Beispiel:** Brot geht auf, weil Hefe Zucker abbaut und dabei Kohlenstoffdioxid entsteht.“
+**Beispiel:** Brot geht auf, weil Hefe Zucker abbaut und dabei Kohlenstoffdioxid entsteht.
 
 ### Abfrage-Fragen (7)
 

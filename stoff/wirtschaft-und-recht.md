@@ -12,7 +12,7 @@
 - https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/8/wirtschaft-und-recht
 
 **Rechtliches:** Es wurden keine Aufgaben aus Schulbüchern kopiert. Alle Fragen sind neu formuliert; Grundlage sind öffentlich zugängliche Lehrpläne und Materialien.
-**Wichtig:** Es zaehlt, was die Lehrkraft tatsaechlich im Unterricht / OneNote behandelt hat.
+**Wichtig:** Es zählt, was die Lehrkraft tatsächlich im Unterricht / OneNote behandelt hat.
 
 ---
 
@@ -30,7 +30,7 @@ Angebot und Nachfrage bestimmen den Gleichgewichtspreis; im Modell des vollkomme
 
 Marktformen: Monopol (ein Anbieter), Oligopol (wenige), Polypol (viele).
 
-**Beispiel:** Wenn alle pltzlich Regenschirme wollen, steigt der Preis – bis mehr produziert wird.
+**Beispiel:** Wenn alle plötzlich Regenschirme wollen, steigt der Preis – bis mehr produziert wird.
 
 ### Abfrage-Fragen (3)
 

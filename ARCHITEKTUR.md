@@ -1,35 +1,35 @@
-# Architektur
+# Architecture
 
-Stand: 2026-12-10 · Version 2
+Updated: 2026-12-10 · Version 3
 
-## 1. Grundsatz
+## 1. Core Principle
 
-**Eine Datei, keine Abhängigkeiten.** `index.html` enthält CSS, JavaScript und den gesamten Stoff als inline-JSON. Sie funktioniert per Doppelklick (`file://`), auf einem statischen Server und auf GitHub Pages. Es gibt kein npm, kein Framework, keinen Build zur Laufzeit und keine Netzwerkaufrufe.
+**One file, zero dependencies.** `index.html` bundles all CSS, JavaScript, and the entire curriculum database as inline JSON. It works via double-click (`file://`), on any static HTTP server, and on GitHub Pages. There is no npm runtime dependency, no JS framework, no runtime bundler, and no network requests.
 
-Der Build ist bewusst *simpel*: ein Python-Skript setzt JSON in ein HTML-Template ein. Das macht das Projekt für einen neuen Chat / eine andere KI ohne Einarbeitung in ein Framework veränderbar.
+The build step is intentionally simple: a Python script injects JSON into an HTML template. This allows any contributor or AI assistant to understand and modify the project immediately.
 
 ```
 tools/karten.py   ─┐
 tools/stoff2.py   ─┤
 tools/stoff3.py   ─┼─→ tools/build.py ─→ data/karten.json
-tools/stoff4.py   ─┤                   ├─→ stoff/<fach>.md
+tools/stoff4.py   ─┤                   ├─→ stoff/<subject>.md
 app.template.html ┘                   ├─→ docs/stoff-uebersicht.md
-                                       └─→ index.html   (Template + inline JSON)
+                                       └─→ index.html   (template + inline JSON)
 ```
 
-`index.html` ist **generiert**. Nie direkt bearbeiten.
+`index.html` is **generated**. Never edit it directly.
 
-**Stoff-Dateien:**
-- `karten.py`: 171 Basis-Karten der 7 Hauptfächer (3. Argument = alter Themen-String, wird über `ZUORDNUNG` gemappt).
-- `stoff2.py`: 48 Themen mit Lerntexten + 71 Zusatzkarten für die 7 Hauptfächer (3. Argument = Themen-ID).
-- `stoff3.py`: 15 weitere Fächer (Englisch bis Sport) mit `FAECHER_EXTRA`, `THEMEN_EXTRA`, `KARTEN_EXTRA`.
-- `stoff4.py`: Nachtrag fehlender Lernbereiche der Hauptfächer (Physik Mechanik/Elektrizität/Astronomie/Akustik, Mathe Dreiecke, Deutsch szenisch/Grammatik, Geschichte Kriege, Geo aktuell, Bio Evolution, Chemie Atom/Stoffumsatz).
+**Curriculum modules:**
+- `tools/karten.py`: 171 base cards for the 7 core subjects (3rd positional arg = legacy topic string mapped via `ZUORDNUNG`).
+- `tools/stoff2.py`: 48 topics with learning texts + 71 extra cards for the 7 core subjects (3rd arg = topic ID).
+- `tools/stoff3.py`: 15 additional subjects (English through Sport) via `FAECHER_EXTRA`, `THEMEN_EXTRA`, `KARTEN_EXTRA`.
+- `tools/stoff4.py`: Supplementary core-subject curriculum areas (Physics mechanics/electricity/astronomy/acoustics, Math triangles/congruence, German drama/grammar, History wars, Geo current issues, Biology evolution, Chemistry atomic structure/alkanes).
 
-**Andere Bundesländer:** eigene Datei `tools/stoff_<land>.py` mit der Struktur von `stoff3.py` anlegen und in `build.py` importieren.
+**Other German states:** Create `tools/stoff_<state>.py` following the structure of `tools/stoff3.py` and import it in `tools/build.py`.
 
 ---
 
-## 2. Datenmodell (`data/karten.json`)
+## 2. Data Model (`data/karten.json`)
 
 ```jsonc
 {
@@ -54,21 +54,21 @@ app.template.html ┘                   ├─→ docs/stoff-uebersicht.md
 }
 ```
 
-**Wichtig für Erweiterungen:**
-- `topic` verknüpft jede Karte mit genau einem Thema. `tools/stoff2.py` → `ZUORDNUNG` mappt die älteren `thema`-Strings; `DEFAULT` fängt Reste ab. Neue Karten setzen `topic` direkt.
-- `typ` steuert das Standard-Aufgabenformat: `definition|merksatz|fehler|anwendung` → Auswahl, `warum` → Freitext, `versuch|rechnen|methode` → Reihenfolge.
-- Karten-IDs müssen **projektweit eindeutig** sein; `build.py` bricht bei Duplikaten ab.
-- `text` eines Themas ist ein kurzer Lerntext mit `\n` als Absatztrenner. Nicht länger machen: er soll einmal gelesen, nicht studiert werden.
+**Authoring rules:**
+- `topic` links every card to a single topic. `tools/stoff2.py` → `ZUORDNUNG` maps legacy `thema` strings; `DEFAULT` catches leftovers. New cards set `topic` directly.
+- `typ` determines the default exercise format: `definition|merksatz|fehler|anwendung` → Multiple Choice, `warum` → Free Text, `versuch|rechnen|methode` → Ordering (automatically falling back to Free Text when an answer does not yield 2–7 segments).
+- Card IDs must be **globally unique across all subjects**; `tools/build.py` validates global uniqueness and fails on duplicates.
+- A topic's `text` is a concise explanation separated by `\n` paragraphs — keep it short so it is read once before recall.
 
 ---
 
-## 3. App-State (`localStorage`, Key `lernpfad.v2`)
+## 3. Application State (`localStorage`, key `lernpfad.v2`)
 
 ```jsonc
 {
-  "fortschritt": { "<kartenId>": { "level":0, "due":"2026-12-11", "richtig":0, "falsch":0 } },
+  "fortschritt": { "<cardId>": { "level":0, "due":"2026-12-11", "richtig":0, "falsch":0 } },
   "luecken":     [ { "cardId":"…", "fach":"…", "frage":"…", "seit":"…", "geschlossen":false } ],
-  "eigene":      [ { … Karte aus Mitschreib-Import … } ],
+  "eigene":      [ { … card from notes import or manual entry … } ],
   "tage":        { "2026-12-10": 3 },
   "journal":     [ { "d":"…", "z":"18:42", "fach":"…", "frage":"…", "ok":true } ],
   "xp": 0,
@@ -76,88 +76,85 @@ app.template.html ┘                   ├─→ docs/stoff-uebersicht.md
 }
 ```
 
-- `level` 0–5 → Wiederholabstände `[1, 3, 7, 14, 30]` Tage.
-- „Wusste ich": `level + 1`, `due = heute + STUFEN[level-1]`, offene Lücke wird geschlossen.
-- „Wusste ich nicht": `level = 0`, `due = morgen`, Lücke wird angelegt (falls nicht offen), Journaleintrag.
-- `xp` und „Tage dabei" zählen nur mit. **Keine Strafe bei Lücken, kein Streak-Verlust, kein Sperren.**
-- `laden()`/`speichern()` sind gegen blockiertes `localStorage` abgesichert (Fallback auf `memState`).
+- `level` 0–5 maps to review intervals `[1, 3, 7, 14, 30]` days.
+- "Wusste ich" (`ok === 1`): `level + 1`, `due = today + STUFEN[level - 1]`, closes any open gap, +15 XP.
+- "Fast (kleiner Fehler)" (`ok === 2`): keeps `level`, `due = today + 2 days`, creates **no** gap, +12 XP.
+- "Wusste ich nicht" (`ok === 0`): `level = 0`, `due = tomorrow`, opens a gap if none exists, +5 XP.
+- Both regular study sessions and *Probe-Arbeit* self-grading route through shared `verbuchen(k, ok)` so progress, spaced repetition, journal, and gaps stay consistent.
+- `laden()` / `speichern()` guard against blocked `localStorage` and `QuotaExceededError` via `memState` fallback and surface `speicherFehler` in the *Daten* view and import notifications.
+- `normalisieren()` validates plain-object structure, field types, and sanitizes imported `bild` URLs (`sicheresBild()`, allowing only `data:image/(png|jpeg|jpg|gif|webp);base64,...`).
 
 ---
 
-## 4. Lern-Schleife (3 Phasen)
+## 4. Three-Phase Learning Loop
 
-| Phase | Inhalt | Lernprinzip |
+| Phase | Content | Learning Principle |
 |---|---|---|
-| 1 | Lerntext des Themas + SVG-Grafik + Beispiel + optional „in eigenen Worten" | kurze Erst-Erklärung, **einmal** |
-| 2 | Frage, ohne Blick beantworten. Format wählbar: Auswahl / Wortbank / Reihenfolge / Skizze / Freitext | **Retrieval Practice** |
-| 3 | Eigene Antwort, Lösung, Erklärung, Coach-Spruch, ehrliche Selbsteinschätzung | **sofortiges Feedback** |
-| ⟳ | Einplanung an Tag 1 / 3 / 7 / 14 / 30 | **Distributed Practice** |
+| 1 | Topic explanation + SVG diagram + example + optional "in your own words" | Brief initial explanation, **once** |
+| 2 | Question answered without looking. Selectable format: MC / Word Bank / Ordering / Sketch / Free Text | **Retrieval Practice** |
+| 3 | User answer (or captured canvas PNG), model answer, explanation, coach feedback, honest self-rating | **Immediate Feedback** |
+| ⟳ | Scheduled for Day 1 / 3 / 7 / 14 / 30 (or Day +2 for "Fast") | **Distributed Practice** |
 
-`„Ich weiß gar nichts"` springt direkt zu Phase 3 und vermerkt eine Lücke – verhindert Frust, ohne die Lücke zu beschönigen.
+"Ich weiß gar nichts" jumps straight to Phase 3 and flags the card as a gap without sugarcoating.
 
-**Toleranter Antwortvergleich** (`vergleicheAntwort`, ohne KI): eingegebene Freitext-Antworten werden mit der Musterlösung verglichen – Zahlen **numerisch** (5,0 == 5, „12.5" == "12,5"), Text **normalisiert** (Groß/Klein, Umlaute, Satzzeichen, cm²→cm2), Rest per Levenshtein-Distanz. Ergebnis: „Passt" (Vorschlag *Wusste ich*), „Fast richtig" mit Detailhinweis (z. B. „nur 1 Zeichen Unterschied", „Zahl stimmen – Einheit prüfen", „kleiner Zahlenfehler: 5,1 statt 5,0") oder kein Urteil (offene Frage). Der Vorschlag ist genau das – die Selbsteinschätzung bleibt beim Nutzer.
+**Tolerant Answer Comparison (`vergleicheAntwort`, rule-based):**
+- Normalizes Unicode minus (`−` → `-`) and chemical subscripts (`₀–₉` → `0–9`) before numeric extraction so `"CO2"` matches `"CO₂"` while `"9"` vs `"−9"` is **never** falsely marked as matching.
+- Compares numbers numerically (`5,0 == 5`, `12.5 == 12,5`) while preserving signs.
+- Normalizes German umlauts/ß (`ä→ae`, `ö→oe`, `ü→ue`, `ß→ss`) and exponents (`²→2`, `³→3`), then evaluates remaining character differences with Levenshtein distance.
+- Returns `{ stufe: 'stimmt' | 'fast' | 'offen', hinweis }` as an advisory hint; final self-rating stays with the learner.
 
-**„Fast (kleiner Fehler)"** ist ein eigener Ausgang: **keine Lücke**, keine Stufen-Zurücksetzung, Wiederholung in 2 Tagen, +12 XP. Ein Tippfehler oder Dezimalversehen zählt damit nicht als „falsch".
-
-**Queue-Bau** (`bauQueue(n, fachId, themaId)`): fällige Karten (älteste zuerst) → offene Lücken → neue Karten → Auffüllen aus dem Pool. So kommt Schwaches automatisch zuerst dran.
+**Queue Builder (`bauQueue(n, fachId, themaId)`):** due cards (oldest first) → open gaps → unseen cards → pool backfill.
 
 ---
 
-## 5. Aufgabentypen (alle ohne KI erzeugt)
+## 5. Exercise Formats (All Generated Without AI)
 
-| Format | Erzeugung | Grenze |
+| Format | Generation | Safeguards & Limits |
 |---|---|---|
-| Auswahl | richtige Antwort + 2 zufällige Antworten aus demselben Fach, ähnliche Länge | Distraktoren können unpassend klingen → „Selbst schreiben" als Alternative |
-| Wortbank | `antwort` in 3–14 Wörter zerlegt, gemischt, antippen | bei langen Antworten automatisch Freitext |
-| Reihenfolge | `antwort` an `→`, `\|`, `;`, `. ` in 2–7 Schritte zerlegt | bei < 2 Schritten automatisch Freitext |
-| Skizze | HTML-Canvas, Maus/Touch, Vergleich mit Themen-Grafik | keine automatische Bewertung, Selbsteinschätzung |
-| Freitext | Textarea | **toleranter Vergleich** (Zahlen/Text, s. §4) – Vorschlag, keine automatische Endwertung |
+| Multiple Choice (*Auswahl*) | Correct answer + 2 deduplicated distractors of similar length from the same subject (cross-subject fallback if needed) | Disabled if fewer than 2 distractors exist; user can switch to *Freitext* anytime |
+| Word Bank (*Wortbank*) | Splits `antwort` into 3–14 tokens, shuffled | Disabled on cards outside 3–14 words; falls back to *Freitext* when set as default |
+| Ordering (*Reihenfolge*) | Splits on `→`, ` \| `, `;`, `. `, or numbered list items (`1. `) while protecting abbreviations (`z. B.`, `u. a.`, `d. h.`, `v. a.`) | Disabled when `< 2` or `> 7` steps; exact match verified against unshuffled `sess.ziel` |
+| Sketch (*Skizze*) | HTML Canvas (mouse + touch; document listeners cleaned up between renders), PNG captured via `toDataURL` into Phase 3 | Self-assessed alongside the topic diagram |
+| Free Text (*Freitext*) | Textarea + `vergleicheAntwort` advisory feedback | Always available |
 
 ---
 
-## 6. Lernbegleiter (regelbasiert)
+## 6. Rule-Based Learning Coach
 
-`coach(text)` erzeugt eine Sprechblase. `spruchCoach()` wählt rein zustandsbasiert:
+`coach(text)` renders a speech bubble; `spruchCoach()` selects messages deterministically by phase, past mistakes, and outcome (`stimmt`, `fast`, `offen`).
 
-- Phase 1: normal / „hattest du schon mal falsch"
-- Phase 2: „ohne Blick, Erklärung zeigen ist okay"
-- Phase 3: richtig → Ankündigung des nächsten Abstands; fast → „kleiner Fehler, keine Lücke, in 2 Tagen"; falsch → Lücke notiert, morgen wieder
-- Abschluss: kein Druck
-
-**Bewusst keine KI.** Gründe: Ein API-Key in einer statischen HTML-Datei oder einem Repo ist öffentlich; Cloud-KI bricht die Offline-/Privatsphären-Zusage; lokale 7–8B-Modelle wären auf 8 GB VRAM lauffähig, bräuchten aber Ollama als zweiten Prozess und liefern bei Prüfungsstoff schwächere Erklärungen. Der regelbasierte Coach nutzt stattdessen die recherchierten Erklärtexte – deterministisch, kostenlos, github-sicher. Optional später als bewusst zugeschaltetes Modul möglich (Key nur zur Laufzeit, nie im Repo).
+**No AI by design:** An API key inside a static HTML file or GitHub repo is exposed; cloud AI breaks the offline/privacy guarantee; local 7–8B LLMs require running Ollama as a separate process and provide less reliable exam explanations than the curated `erklaerung` fields.
 
 ---
 
-## 7. Grafiken & Animation
+## 7. Diagrams, Icons & Animations
 
-`grafik(id, titel)` liefert Inline-SVG aus 10 Vorlagen (Teilchen, Kreislauf, Messung, Schritte, Koordinaten, Zeitstrahl, Text, …). Themen verweisen über `grafik` auf eine Vorlage. Animationen sind CSS-Keyframes mit der Klasse `.anim`; `body.bewegung-aus .anim` und `@media (prefers-reduced-motion)` schalten sie ab. Kein Canvas-Framework, keine Bilddateien, kein CDN.
+`grafik(id, titel)` renders inline SVGs covering all 22 subjects and all 121 topics (`teilchen`, `kreislauf`, `messung`, `schritte`, `koordinaten`, `zeit`, `text`, `computer`, `geld`, `recht`, `glueck`, `musik`, `bild`, `werk`, `ball`, `stoff`, `sprache`, `zeitung`, `rechnen`, plus generic fallback). `symb(fid)` maps all 22 subject IDs to distinct icons, and `renderHeute()` uses each subject's `farbe`.
+
+Animations use pure CSS keyframes with `.anim`; `body.bewegung-aus .anim` and `@media (prefers-reduced-motion)` disable them.
 
 ---
 
-## 8. Designentscheidungen (ehrlich dokumentiert)
+## 8. Design Decisions
 
-| Entscheidung | Warum |
+| Decision | Rationale |
 |---|---|
-| LearningView-artige Struktur (Sidebar, Themen, Lernziele, Status, Journal) | gewünschtes Vorbild; Übersicht statt Spielerei |
-| Duolingo-artige Bedienelemente bleiben teilweise (XP, Lernpfad, Farben) | früherer Wunsch, aber deutlich ruhiger als ein Spiel |
-| **Keine Herzen, kein Streak-Verlust, keine Noten** | Bei Motivationslücken und mehreren schwachen Fächern sind Bestrafungsmechaniken der häufigste Abbruchgrund |
-| Kein Schulbuch kopiert | Urheberrecht; außerdem kennt die App nicht die Formulierungen der Lehrkraft |
-| Keine OneNote-Inhalte eingebaut | Nutzer hat entschieden, nichts zu schicken; Stoff kommt aus öffentlichen Quellen |
-| Eine HTML-Datei | Funktioniert überall, auch ohne Installation – wichtiger als ein „professionelles" Build-Setup |
-| `.gitignore` sperrt Keys & Cache | Repo soll gefahrlos teilbar sein |
-
-**Ehrliche Einordnung:** Das Design ändert keine Note. Wirksam ist nur die tägliche Anwendung der Lern-Schleife. Alles andere ist Deko.
+| LearningView-inspired structure (sidebar, search, learning objectives, status, journal) | Requested layout emphasizing clarity over gimmickry |
+| Calm Duolingo-inspired cues (learning path nodes, XP, stars, colored feedback) | Motivational structure without stressful game loops |
+| **No lives, no streak loss, no grades** | Punitive mechanics are the primary churn driver for struggling students |
+| No textbook exercises copied | Copyright compliance; teacher-specific phrasing still lives in the student's notebook |
+| Single standalone HTML file | Runs anywhere without installation |
+| `.gitignore` + CI workflow | Safe sharing and automated regression verification |
 
 ---
 
 ## 9. Tests & CI
 
-`tests/smoke_test.js` startet die App in einem minimalen Node-DOM-Harness und prüft alle Views, die komplette Lern-Schleife, alle Aufgabentypen, Suche, Lücken, Journal, Probe-Arbeit, Import, Export/Reset.
+`tests/smoke_test.js` runs `index.html`'s inline JS inside a Node VM DOM harness and verifies embedded JSON parity with `data/karten.json`, syntax validity, all views, all 121 topic SVGs, the 3-phase loop, all 5 formats, coordinate/abbreviation edge cases in `Reihenfolge`, `vergleicheAntwort` (including sign and chemical formula checks), search with umlaut normalization and custom cards, practice exams, JSON validation/image sanitization, storage quota warnings, and curriculum consistency.
 
 ```bash
 python3 tools/build.py
-node --check <(python3 -c "…")     # Syntax des inline-JS
 node tests/smoke_test.js
 ```
 
-`.github/workflows/ci.yml` führt Build, Syntaxprüfung und Smoke-Test bei jedem Push aus.
+`.github/workflows/ci.yml` runs the build parity check (`git diff --exit-code`), inline JS `node --check`, and `node tests/smoke_test.js` on every push and pull request.

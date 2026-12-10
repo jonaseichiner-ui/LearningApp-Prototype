@@ -12,7 +12,7 @@
 - https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/8/deutsch
 
 **Rechtliches:** Es wurden keine Aufgaben aus Schulbüchern kopiert. Alle Fragen sind neu formuliert; Grundlage sind öffentlich zugängliche Lehrpläne und Materialien.
-**Wichtig:** Es zaehlt, was die Lehrkraft tatsaechlich im Unterricht / OneNote behandelt hat.
+**Wichtig:** Es zählt, was die Lehrkraft tatsächlich im Unterricht / OneNote behandelt hat.
 
 ---
 
@@ -236,7 +236,7 @@ In Diskussionen: ausreden lassen, auf das Vorargument Bezug nehmen, mit Argument
 
 **[d16 · methode]** Nenne drei Regeln fuer eine Diskussion oder Debatte.
 
-- **Antwort:** Ausreden lassen, auf das Vorargument Bezug nehmen, mit Argumenten statt mit Beleidigungen antworten, Redebeitrage verteilen, Regeln einhalten.
+- **Antwort:** Ausreden lassen, auf das Vorargument Bezug nehmen, mit Argumenten statt mit Beleidigungen antworten, Redebeitraege verteilen, Regeln einhalten.
 - **Erklärung:** Paraphrasieren hilft bei Missverstaendnissen: ‚Du meinst also, dass … – habe ich das richtig verstanden?'
 
 **[d27 · definition]** Was gehört in eine Mitschrift beim Zuhören?
@@ -331,7 +331,7 @@ Rechtschreib- und Grammatikregeln gezielt anwenden; die Rechtschreibprüfung erk
 
 **[d32 · methode]** Warum reicht die Rechtschreibprüfung nicht?
 
-- **Antwort:** Sie erkennt grammatikalische, stilistische und viele Regelverstöße nicht (z. B. das/that, Homophone, Zeitenfolge).
+- **Antwort:** Sie erkennt grammatikalische, stilistische und viele Regelverstöße nicht (z. B. das/dass, Homophone, Zeitenfolge).
 - **Erklärung:** Eigene Fehlerschwerpunkte in einer Fehlerliste sammeln und gezielt durchgehen.
 
 **[d33 · definition]** Wie bildest du indirekte Rede?

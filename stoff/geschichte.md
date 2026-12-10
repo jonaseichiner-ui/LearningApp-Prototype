@@ -13,7 +13,7 @@
 - https://www.lehrplanplus.bayern.de/serviceinformation/l296682
 
 **Rechtliches:** Es wurden keine Aufgaben aus Schulbüchern kopiert. Alle Fragen sind neu formuliert; Grundlage sind öffentlich zugängliche Lehrpläne und Materialien.
-**Wichtig:** Es zaehlt, was die Lehrkraft tatsaechlich im Unterricht / OneNote behandelt hat.
+**Wichtig:** Es zählt, was die Lehrkraft tatsächlich im Unterricht / OneNote behandelt hat.
 
 ---
 
@@ -150,14 +150,14 @@ Der Widerstand gegen die französische Herrschaft förderte das deutsche Nationa
 
 ### Abfrage-Fragen (4)
 
-**[g08 · definition]** Was bedeutet Saeukularisation?
+**[g08 · definition]** Was bedeutet Saekularisation?
 
 - **Antwort:** Ueberfuehrung kirchlicher Besitztuemer und Herrschaftsrechte in staatlichen Besitz; im Zuge der Neuordnung Deutschlands unter franzoesischem Einfluss.
 - **Erklärung:** Zusammen mit den Montgelas-Reformen ein Kern der Modernisierung Bayerns.
 
 **[g09 · merksatz]** Nenne die grundlegenden Daten und Begriffe zu Napoleon und Bayern.
 
-- **Antwort:** 1806 Ende des Heiligen Roemischen Reichs, 1806 Gruendung des Koenigreichs Bayern; Napoleon, Saeukularisation, Reformen unter Montgelas.
+- **Antwort:** 1806 Ende des Heiligen Roemischen Reichs, 1806 Gruendung des Koenigreichs Bayern; Napoleon, Saekularisation, Reformen unter Montgelas.
 - **Erklärung:** Bayern wurde durch das Buendnis mit Frankreich vergroessert und modernisiert (Verwaltung, Recht, Bildung).
 
 **[g10 · warum]** Warum foerderte der Widerstand gegen Napoleon das deutsche Nationalbewusstsein?
@@ -317,7 +317,7 @@ Eine gute Antwort ist eine Kette: Ursache → Ereignis → kurzfristige Folge �
 
 **[g20 · methode]** Wie analysierst du eine Karikatur?
 
-- **Antwort:** 1. Bildgegenstande und Personen beschreiben, 2. Symbole/Uebertreibungen benennen, 3. Beschriftung lesen, 4. Aussageabsicht und Zielgruppe deuten, 5. historischen Kontext einordnen.
+- **Antwort:** 1. Bildgegenstaende und Personen beschreiben, 2. Symbole/Uebertreibungen benennen, 3. Beschriftung lesen, 4. Aussageabsicht und Zielgruppe deuten, 5. historischen Kontext einordnen.
 - **Erklärung:** Aeussere Form beachten: Perspektive, Bildkomposition, Groessenverhaeltnisse.
 
 **[g21 · methode]** Was ist eine historische Narration und was gehoert dazu?

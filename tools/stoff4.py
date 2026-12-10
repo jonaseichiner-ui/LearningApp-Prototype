@@ -171,7 +171,7 @@ KARTEN_ZUSATZ = {
  K("d31","definition","de-grammatik","Nenne vier Sprachvarietäten.",
    "Umgangssprache, Fachsprache, Soziolekt, Regionaldialekt – ggf. noch Standardsprache.","Sie unterscheiden sich nach Situation, Wortschatz und Grammatik."),
  K("d32","methode","de-grammatik","Warum reicht die Rechtschreibprüfung nicht?",
-   "Sie erkennt grammatikalische, stilistische und viele Regelverstöße nicht (z. B. das/that, Homophone, Zeitenfolge).","Eigene Fehlerschwerpunkte in einer Fehlerliste sammeln und gezielt durchgehen."),
+   "Sie erkennt grammatikalische, stilistische und viele Regelverstöße nicht (z. B. das/dass, Homophone, Zeitenfolge).","Eigene Fehlerschwerpunkte in einer Fehlerliste sammeln und gezielt durchgehen."),
  K("d33","definition","de-grammatik","Wie bildest du indirekte Rede?",
    "Mit Konjunktiv (er sage, er habe, er sei) und sinngemäßer Wiedergabe statt wörtlichem Zitat.","Zitat = wörtlich mit Anführungszeichen und Quellenangabe."),
 ],

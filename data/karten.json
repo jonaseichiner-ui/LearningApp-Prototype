@@ -21,7 +21,7 @@
      "niveau": 1,
      "lernziel": "Ich kann mit dem Teilchenmodell erklären, was Temperatur bedeutet.",
      "text": "Alle Stoffe bestehen aus sehr kleinen Teilchen. Sie bewegen sich ständig und unregelmäßig, und zwischen ihnen wirken Kräfte.\nTemperatur ist ein Maß für die mittlere Bewegungsenergie dieser Teilchen: Je schneller sie sich im Mittel bewegen, desto wärmer ist der Körper.\nWichtig: Die Temperatur beschreibt einen Zustand. Wärme ist dagegen Energie, die unterwegs ist – vom wärmeren zum kälteren Körper.",
-     "beispiel": "Eine Tasse Tee und ein See können 40 °C haben. Der See hat viel mehr innere Energie, aber die gleiche Temperatur –weil die Teilchen im Mittel gleich schnell sind, es aber viel mehr davon sind."
+     "beispiel": "Eine Tasse Tee und ein See können 40 °C haben. Der See hat viel mehr innere Energie, aber die gleiche Temperatur – weil die Teilchen im Mittel gleich schnell sind, es aber viel mehr davon sind."
     },
     {
      "id": "ph-energie",
@@ -30,7 +30,7 @@
      "dauer": 8,
      "niveau": 2,
      "lernziel": "Ich kann innere Energie, Wärme und Arbeit unterscheiden.",
-     "text": "Die innere Energie ist die Summe aus Bewegungsenergie und Lageenergie aller Teilchen eines Körpers. Sie ist eine Zustandsgröße, Einheit Joule.\nSie ändert sich, wenn Wärme zugeführt oder abgeben wird – oder wenn Arbeit verrichtet wird (Reibung, Kompression): ΔEᵢ = W + Q.\nBeim Schmelzen steigt die Temperatur nicht, obwohl Wärme zugeführt wird: Die Energie vergrößert die Abstände der Teilchen, nicht ihre Geschwindigkeit.",
+     "text": "Die innere Energie ist die Summe aus Bewegungsenergie und Lageenergie aller Teilchen eines Körpers. Sie ist eine Zustandsgröße, Einheit Joule.\nSie ändert sich, wenn Wärme zugeführt oder abgegeben wird – oder wenn Arbeit verrichtet wird (Reibung, Kompression): ΔEᵢ = W + Q.\nBeim Schmelzen steigt die Temperatur nicht, obwohl Wärme zugeführt wird: Die Energie vergrößert die Abstände der Teilchen, nicht ihre Geschwindigkeit.",
      "beispiel": "Hände reiben wird warm, ohne dass jemand Wärme zuführt – die Reibungsarbeit erhöht die innere Energie."
     },
     {
@@ -267,7 +267,7 @@
      "thema": "Wärmeströmung (Konvektion)",
      "frage": "Was ist Konvektion (Waermestroemung) und wo kommt sie vor?",
      "antwort": "In Fluessigkeiten und Gasen: erwaermter Stoff dehnt sich aus, hat geringere Dichte, steigt auf; kaelterer sinkt ab. Der Stroemungskreislauf transportiert Waerme mit dem Stoff.",
-     "erklaerung": "Begruendung laut Lehrplan: Dichteunterschiede infolge von TemperaturAenderungen.",
+     "erklaerung": "Begruendung laut Lehrplan: Dichteunterschiede infolge von Temperaturaenderungen.",
      "unterthema": "4.1 Waermestroemung",
      "topic": "ph-stroemung"
     },
@@ -296,7 +296,7 @@
      "typ": "warum",
      "thema": "Wärmeströmung (Konvektion)",
      "frage": "Warum steigt warme Luft auf? Begruende mit der Dichte.",
-     "antwort": "Erwarmte Luft dehnt sich aus, ihre Dichte wird kleiner als die der kuehleren Umgebung, sie steigt auf; kaeltere Luft sinkt nach unten.",
+     "antwort": "Erwaermte Luft dehnt sich aus, ihre Dichte wird kleiner als die der kuehleren Umgebung, sie steigt auf; kaeltere Luft sinkt nach unten.",
      "erklaerung": "Typischer Fehler: Waerme steigt auf. Richtig: warme Luft bzw. warmer Stoff steigt auf.",
      "unterthema": "4.1 Waermestroemung",
      "topic": "ph-stroemung"
@@ -417,7 +417,7 @@
      "thema": "Versuche, Beobachtung & Skizzen",
      "frage": "Versuch V7 – schwarzer und weisser Kolben: Beobachtung und Auswertung.",
      "antwort": "Zwei gleiche Gefaesse, eines schwarz, eines weiss, werden gleich bestrahlt. Im schwarzen steigt die Temperatur schneller; es kuehlt auch schneller ab.",
-     "erklaerung": "Auswertung: Dunkle Flaechen absorbieren und emittieren Staerker, helle reflektieren.",
+     "erklaerung": "Auswertung: Dunkle Flaechen absorbieren und emittieren staerker, helle reflektieren.",
      "unterthema": "Versuche",
      "topic": "ph-versuche"
     },
@@ -1497,7 +1497,7 @@
      "typ": "methode",
      "thema": "Sprechen, Zuhören & Präsentieren",
      "frage": "Nenne drei Regeln fuer eine Diskussion oder Debatte.",
-     "antwort": "Ausreden lassen, auf das Vorargument Bezug nehmen, mit Argumenten statt mit Beleidigungen antworten, Redebeitrage verteilen, Regeln einhalten.",
+     "antwort": "Ausreden lassen, auf das Vorargument Bezug nehmen, mit Argumenten statt mit Beleidigungen antworten, Redebeitraege verteilen, Regeln einhalten.",
      "erklaerung": "Paraphrasieren hilft bei Missverstaendnissen: ‚Du meinst also, dass … – habe ich das richtig verstanden?'",
      "unterthema": "1 Sprechen und Zuhoeren",
      "topic": "de-sprechen"
@@ -1657,7 +1657,7 @@
      "typ": "methode",
      "thema": "Sprachgebrauch & Richtig schreiben",
      "frage": "Warum reicht die Rechtschreibprüfung nicht?",
-     "antwort": "Sie erkennt grammatikalische, stilistische und viele Regelverstöße nicht (z. B. das/that, Homophone, Zeitenfolge).",
+     "antwort": "Sie erkennt grammatikalische, stilistische und viele Regelverstöße nicht (z. B. das/dass, Homophone, Zeitenfolge).",
      "erklaerung": "Eigene Fehlerschwerpunkte in einer Fehlerliste sammeln und gezielt durchgehen.",
      "topic": "de-grammatik",
      "unterthema": "Vertiefung"
@@ -1861,7 +1861,7 @@
      "id": "g08",
      "typ": "definition",
      "thema": "Napoleon & Bayern 1806",
-     "frage": "Was bedeutet Saeukularisation?",
+     "frage": "Was bedeutet Saekularisation?",
      "antwort": "Ueberfuehrung kirchlicher Besitztuemer und Herrschaftsrechte in staatlichen Besitz; im Zuge der Neuordnung Deutschlands unter franzoesischem Einfluss.",
      "erklaerung": "Zusammen mit den Montgelas-Reformen ein Kern der Modernisierung Bayerns.",
      "unterthema": "3 Napoleon",
@@ -1872,7 +1872,7 @@
      "typ": "merksatz",
      "thema": "Napoleon & Bayern 1806",
      "frage": "Nenne die grundlegenden Daten und Begriffe zu Napoleon und Bayern.",
-     "antwort": "1806 Ende des Heiligen Roemischen Reichs, 1806 Gruendung des Koenigreichs Bayern; Napoleon, Saeukularisation, Reformen unter Montgelas.",
+     "antwort": "1806 Ende des Heiligen Roemischen Reichs, 1806 Gruendung des Koenigreichs Bayern; Napoleon, Saekularisation, Reformen unter Montgelas.",
      "erklaerung": "Bayern wurde durch das Buendnis mit Frankreich vergroessert und modernisiert (Verwaltung, Recht, Bildung).",
      "unterthema": "3 Napoleon",
      "topic": "ge-napoleon"
@@ -1982,7 +1982,7 @@
      "typ": "methode",
      "thema": "Quellen, Karikaturen & Zeitstrahl",
      "frage": "Wie analysierst du eine Karikatur?",
-     "antwort": "1. Bildgegenstande und Personen beschreiben, 2. Symbole/Uebertreibungen benennen, 3. Beschriftung lesen, 4. Aussageabsicht und Zielgruppe deuten, 5. historischen Kontext einordnen.",
+     "antwort": "1. Bildgegenstaende und Personen beschreiben, 2. Symbole/Uebertreibungen benennen, 3. Beschriftung lesen, 4. Aussageabsicht und Zielgruppe deuten, 5. historischen Kontext einordnen.",
      "erklaerung": "Aeussere Form beachten: Perspektive, Bildkomposition, Groessenverhaeltnisse.",
      "unterthema": "1 Methoden",
      "topic": "ge-methoden"
@@ -2639,7 +2639,7 @@
      "niveau": 2,
      "lernziel": "Ich beschreibe Bakterien, Pilze und ihre Lebensweise.",
      "text": "Bakterien sind Einzeller mit Zellwand, Zellmembran, Cytoplasma und Erbsubstanz, aber ohne echten Zellkern. Sie vermehren sich durch Zellteilung.\nHefe- und Schimmelpilze sind eigene Reiche neben Tieren und Pflanzen; Pilze und Bakterien sind heterotroph und als Destruenten unverzichtbar für Stoffkreisläufe.\nBiotechnologie nutzt das: Hefe vergärt Zucker zu Alkohol und CO₂.",
-     "beispiel": "Brot geht auf, weil Hefe Zucker abbaut und dabei Kohlenstoffdioxid entsteht.“"
+     "beispiel": "Brot geht auf, weil Hefe Zucker abbaut und dabei Kohlenstoffdioxid entsteht."
     },
     {
      "id": "bi-viren",
@@ -3854,7 +3854,7 @@
      "titel": "Grundzüge des Wirtschaftens",
      "lernziel": "Ich erklaere das oekonomische Prinzip, Angebot/Nachfrage und Marktformen.",
      "text": "Ausgangspunkt: unbegrenzte Beduerfnisse treffen auf knappe Gueter. Das oekonomische Prinzip heisst, mit begrenzten Mitteln moeglichst viel Nutzen zu erreichen.\nAngebot und Nachfrage bestimmen den Gleichgewichtspreis; im Modell des vollkommenen Marktes gibt es viele Anbieter, viele Nachfrager, vollstaendige Information und homogene Gueter.\nMarktformen: Monopol (ein Anbieter), Oligopol (wenige), Polypol (viele).",
-     "beispiel": "Wenn alle pltzlich Regenschirme wollen, steigt der Preis – bis mehr produziert wird.",
+     "beispiel": "Wenn alle plötzlich Regenschirme wollen, steigt der Preis – bis mehr produziert wird.",
      "grafik": "gerade",
      "dauer": 10,
      "niveau": 2
@@ -5108,7 +5108,7 @@
      "id": "so-praktikum",
      "titel": "Praktikum & Berufsbild Erzieher/in",
      "lernziel": "Ich bereite ein Praktikum vor und werte es aus.",
-     "text": "Vorbereitung: Einrichtung recherchieren, Erwartungen klaeren, Beobachtungsauftraege formulieren. Durchfuehrung: Protokoll/Tagebuch, Verschwiegenheit, Puengtlichkeit.\nNachbereitung: Reflexion, Ausstellung oder mediengestuetzte Praesentation, Berufsbild Erzieher/in (Voraussetzungen, Taetigkeitsfelder).\nKindertagesstaetten als familienergaenzende Einrichtungen (Bayerischer Bildungs- und Erziehungsplan).",
+     "text": "Vorbereitung: Einrichtung recherchieren, Erwartungen klaeren, Beobachtungsauftraege formulieren. Durchfuehrung: Protokoll/Tagebuch, Verschwiegenheit, Pünktlichkeit.\nNachbereitung: Reflexion, Ausstellung oder mediengestuetzte Praesentation, Berufsbild Erzieher/in (Voraussetzungen, Taetigkeitsfelder).\nKindertagesstaetten als familienergaenzende Einrichtungen (Bayerischer Bildungs- und Erziehungsplan).",
      "beispiel": "Beobachten und Deuten trennen: 'Das Kind weint' vs. 'Das Kind ist traurig, weil …'.",
      "grafik": "methode",
      "dauer": 9,
