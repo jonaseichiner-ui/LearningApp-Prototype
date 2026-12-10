@@ -86,14 +86,28 @@ Sie vermehren sich nur in Wirtszellen, deren Apparat sie umprogrammieren. Oberfl
 
 Deshalb wirken Antibiotika gegen Viren nicht.
 
+#### Bakterien vs. Pilze vs. Viren — der komplette Vergleich
+
+| Merkmal | Bakterien | Pilze (z. B. Hefe/Schimmel) | Viren |
+|---|---|---|---|
+| Lebewesen / Zelle? | Ja, Einzeller OHNE Zellkern (Prokaryoten) | Ja, Ein-/Mehrzeller MIT Zellkern (Eukaryoten) | NEIN! Keine Zellen, kein eigener Stoffwechsel |
+| Vermehrung | Zellteilung (ca. alle 20 Min.) | Sprossung (Hefe) / Sporen / Myzel | Brauchen Wirtszelle (Schlüssel-Schloss-Prinzip!) |
+| Nutzen / Beispiele | Darmflora, Joghurt, Destruenten / Karies, Angina | Brot/Bier (Hefe), Penicillin / Fußpilz | Grippe, Masern, Corona, HIV (Bakteriophagen in Forschung) |
+| Antibiotika wirksam? | JA (greifen Zellwand/Stoffwechsel an) | Nein (Antimykotika nötig) | NEIN! Antibiotika helfen NICHT gegen Viren! |
+
 **Beispiel:** Erkältungsviren befallen Zellen der Atemwege, nicht etwa Hautzellen – der „Schlüssel“ passt nur dort.
 
-### Abfrage-Fragen (1)
+### Abfrage-Fragen (2)
 
 **[b22 · definition]** Warum wirken Antibiotika nicht gegen Viren?
 
 - **Antwort:** Antibiotika greifen Strukturen/Prozesse von Bakterien an; Viren haben keinen eigenen Stoffwechsel und vermehren sich nur in Wirtszellen.
 - **Erklärung:** Häufige Prüfungsfrage.
+
+**[w8_bi10 · fehler]** Warum wirken Antibiotika gegen bakterielle Infektionen, aber NICHT gegen Viren (wie Grippe oder Corona)?
+
+- **Antwort:** Antibiotika greifen Zellwand oder Stoffwechsel von Bakterien an — Viren sind jedoch keine Zellen und besitzen keinen eigenen Stoffwechsel.
+- **Erklärung:** Antibiotika bei Virusinfektionen einzunehmen ist wirkungslos und fördert Resistenzen.
 
 ---
 
@@ -111,9 +125,19 @@ Kette der Immunreaktion: Erreger dringt ein → Makrophagen fressen ihn und prä
 
 Antikörper passen genau zu einem Antigen: spezifische Abwehr.
 
+#### Blutbestandteile & Spezifische Immunabwehr
+
+| Zelltyp / Bestandteil | Aufgabe im Körper | Besonderheit |
+|---|---|---|
+| Erythrozyten (rote BZ) | Sauerstofftransport (Hämoglobin) | Kernlos, scheibenförmig, häufigste Blutzellen |
+| Leukozyten (weiße BZ) | Immunabwehr (Fresszellen, T- & B-Lymphozyten) | Können Blutgefäße verlassen und ins Gewebe wandern |
+| Thrombozyten (Blutplättchen) | Blutgerinnung & Wundverschluss | Zellbruchstücke, bilden mit Fibrin einen Pfropf |
+| B-Zellen & Antikörper | Plasmazellen bilden spezifische Y-Antikörper gegen Antigene | Schlüssel-Schloss-Prinzip → Verklumpung der Erreger |
+| T-Killer- & Gedächtniszellen | Killerzellen zerstören befallene Körperzellen; Gedächtniszellen merken Antigen | Zweitinfektion verläuft blitzschnell ohne Symptome |
+
 **Beispiel:** Beim zweiten Kontakt mit demselben Erreger reagieren Gedächtniszellen viel schneller – deshalb wirst du seltener krank.
 
-### Abfrage-Fragen (11)
+### Abfrage-Fragen (12)
 
 **[b06 · definition]** Nenne die aeussere Abwehr des Koerpers mit Beispielen und Wirkung.
 
@@ -170,6 +194,11 @@ Antikörper passen genau zu einem Antigen: spezifische Abwehr.
 - **Antwort:** Erreger → Makrophage/frisst und präsentiert Antigen → Lymphozyten aktiviert → Antikörper binden passgenau → Gedächtniszellen bleiben.
 - **Erklärung:** Schlüssel-Schloss-Prinzip: Antikörper passt genau zu einem Antigen.
 
+**[w8_bi11 · definition]** Welche Aufgaben haben Erythrozyten, Leukozyten und Thrombozyten im Blut?
+
+- **Antwort:** Erythrozyten transportieren Sauerstoff, Leukozyten bekämpfen Krankheitserreger (Immunabwehr), Thrombozyten sorgen für die Blutgerinnung.
+- **Erklärung:** Das Blutplasma transportiert zusätzlich Nährstoffe, Hormone, Wärme und Antikörper.
+
 ---
 
 ## Impfen, Allergien, Antibiotika
@@ -186,9 +215,19 @@ Allergie = Abwehr gegen eigentlich harmlose Stoffe (Pollen, Nahrung).
 
 Bei zu kurzer oder falscher Antibiotika-Einnahme überleben unempfindliche Bakterien und vermehren sich: Resistenz.
 
+#### Aktive vs. Passive Immunisierung (Impfen) im Vergleich
+
+| Merkmal | Aktive Immunisierung (Schutzimpfung) | Passive Immunisierung (Heilimpfung) |
+|---|---|---|
+| Was wird gespritzt? | Abgeschwächte/abgetötete Erreger oder Antigen-Teile | Fertige Antikörper (z. B. aus Blutserum) |
+| Wer bildet Antikörper? | Der eigene Körper (B-Zellen + Gedächtniszellen) | Fremde Quelle (Körper bleibt passiv!) |
+| Wirkungseintritt | Langsam (Tage bis Wochen) | SOFORT! |
+| Schutzdauer | Langjährig / oft lebenslang (mit Auffrischung) | Nur wenige Wochen (Antikörper werden abgebaut) |
+| Wann eingesetzt? | Vorbeugend vor einer Ansteckung (z. B. Masern, Tetanus-Basis) | Notfall nach bereits erfolgter Infektion / Biss (z. B. Tollwut) |
+
 **Beispiel:** Antibiotika bei einer Virus-Grippe zu nehmen hilft nicht, fördert aber Resistenzen.
 
-### Abfrage-Fragen (2)
+### Abfrage-Fragen (3)
 
 **[b25 · definition]** Unterscheide aktive und passive Immunisierung.
 
@@ -199,6 +238,11 @@ Bei zu kurzer oder falscher Antibiotika-Einnahme überleben unempfindliche Bakte
 
 - **Antwort:** Bei zu kurzer/falscher Einnahme überleben zufällig unempfindliche Bakterien und vermehren sich weiter.
 - **Erklärung:** Folge: Das Medikament wirkt später nicht mehr.
+
+**[w8_bi12 · definition]** Wie unterscheiden sich aktive und passive Immunisierung bei Wirkungseintritt und Schutzdauer?
+
+- **Antwort:** Aktive Impfung (Antigene): Schutz baut sich langsam auf, hält aber durch Gedächtniszellen Jahre/lebenslang. Passive Impfung (fertige Antikörper): wirkt sofort, hält aber nur wenige Wochen.
+- **Erklärung:** Passiv nutzt man im Notfall nach bereits erfolgter Infektion.
 
 ---
 

@@ -31,6 +31,16 @@ Stoffebene = was man beobachtet (Farbe, Gas, Temperatur). Teilchenebene = Erklä
 
 Wortgleichung nennt Stoffe, Formelgleichung zusätzlich die Anzahl der Teilchen – ausgeglichen.
 
+#### Wichtige GHS-Gefahrstoffpiktogramme & Laborregeln
+
+| Piktogramm | Bedeutung | Schutzmaßnahme im Labor |
+|---|---|---|
+| Flamme (GHS02) | Entzündbar (brennt leicht) | Von offenen Flammen/Funken fernhalten |
+| Ätzwirkung (GHS05) | Ätzend (zerstört Haut/Augen/Metalle) | Schutzbrille, Schutzhandschuhe, Säure in Wasser gießen! |
+| Totenkopf (GHS06) | Akute Toxizität (giftig) | Unter dem Abzug arbeiten, nichts einatmen/verschlucken |
+| Ausrufezeichen (GHS07) | Reizend / gesundheitsschädlich | Haut- und Augenkontakt vermeiden |
+| Umwelt (GHS09) | Gewässergefährdend | Niemals in den Ausguss, in Sonderabfall sammeln! |
+
 **Beispiel:** „Es entsteht ein Gas“ ist Beobachtung; „Atome gruppieren sich um“ ist Deutung.
 
 ### Abfrage-Fragen (6)
@@ -81,9 +91,18 @@ Kenngrößen sind messbar und objektiv: Schmelz-/Siedetemperatur, Dichte, Lösli
 
 Reinstoffe teilt man in Elemente und Verbindungen ein.
 
+#### Die 4 wichtigsten Nachweisreaktionen (Chemie 8)
+
+| Gesuchter Stoff | Nachweismittel / Methode | Positives Ergebnis |
+|---|---|---|
+| Sauerstoff (O₂) | Glimmspanprobe | Glimmender Holzspan flammt hell auf |
+| Wasserstoff (H₂) | Knallgasprobe (brennender Span) | Helles Pfeifen / „Plopp“-Geräusch |
+| Kohlenstoffdioxid (CO₂) | Kalkwasserprobe (Ca(OH)₂-Lösung) | Klares Kalkwasser trübt sich milchig weiß |
+| Wasser (H₂O) | Wasserfreies Kupfersulfat (oder Watesmo-Papier) | Weißes Pulver färbt sich tiefblau |
+
 **Beispiel:** Salzwasser ist ein homogenes Gemisch; beim Destillieren bleibt das Salz zurück.
 
-### Abfrage-Fragen (3)
+### Abfrage-Fragen (4)
 
 **[c05 · definition]** Unterscheide Reinstoff und Gemisch – und homogen/heterogen.
 
@@ -100,6 +119,11 @@ Reinstoffe teilt man in Elemente und Verbindungen ein.
 - **Antwort:** Homogenes Gemisch: Salz und Wasser sind gleichmäßig verteilt, die Eigenschaften ändern sich mit dem Mischungsverhältnis.
 - **Erklärung:** Durch Destillation trennbar – ein Reinstoff wäre nicht so trennbar.
 
+**[w8_ch10 · merksatz]** Nenne die Nachweisreaktionen für Sauerstoff (O₂), Wasserstoff (H₂) und Kohlenstoffdioxid (CO₂).
+
+- **Antwort:** O₂: Glimmspan flammt auf · H₂: Knallgasprobe (Pfeifen/Plopp) · CO₂: klares Kalkwasser trübt sich milchig weiß.
+- **Erklärung:** Zusätzlich weist man Wasser mit weißem Kupfersulfat nach (färbt sich blau).
+
 ---
 
 ## Nachweise & Trennverfahren
@@ -115,6 +139,16 @@ Glimmspanprobe → Sauerstoff (Span flammt auf). Knallgasprobe → Wasserstoff (
 Trennverfahren nutzen Eigenschaften: Filtration (Teilchengröße), Destillation (Siedetemperatur), Magnetscheiden (Magnetismus), Extraktion (Löslichkeit).
 
 Immer Beobachtung UND Schlussfolgerung notieren.
+
+#### Alle wichtigen Trennverfahren nach Stoffeigenschaft
+
+| Verfahren | Welches Gemisch? | Genutzte Stoffeigenschaft |
+|---|---|---|
+| Filtration | Feststoff in Flüssigkeit (Suspension) | Unterschiedliche Teilchengröße (Porenweite Filter) |
+| Eindampfen / Kristallisieren | Gelöster Feststoff in Flüssigkeit | Unterschiedliche Siedetemperatur (Salz bleibt zurück) |
+| Destillation | Zwei mischbare Flüssigkeiten (z. B. Wasser/Alkohol) | Unterschiedliche Siedetemperaturen |
+| Chromatographie | Farbstoffgemische | Unterschiedliche Haftfähigkeit (Stationäre vs. mobile Phase) |
+| Magnetscheidung / Dekantieren | Eisen-Sand / unlösliche Dichteunterschiede | Magnetisierbarkeit / unterschiedliche Dichte |
 
 **Beispiel:** Luft wird im Linde-Verfahren verflüssigt und wegen unterschiedlicher Siedetemperaturen fraktioniert destilliert.
 
@@ -356,9 +390,19 @@ Energiestufenmodell: Elektronen besetzen bestimmte Schalen; Edelgaskonfiguration
 
 Im Periodensystem liefert die Ordnungszahl die Protonenzahl; Perioden = Zahl der Schalen, Hauptgruppen = Zahl der Außenelektronen.
 
+#### Atombau, Periodensystem (PSE) & Bindungsarten
+
+| Begriff / Bindung | Aufbau / Regel | Eigenschaften & Beispiele |
+|---|---|---|
+| Ordnungszahl Z | Anzahl der Protonen im Kern (= Elektronenzahl im Atom) | Legt das Element eindeutig fest |
+| Periode / Hauptgruppe | Periode = Elektronenschalen · Hauptgruppe = Valenzelektronen | Edelgase (VIII.): volle Schale, sehr reaktionsträge |
+| Ionenbindung (Salze) | Metall (gibt e⁻ ab → Kation+) + Nichtmetall (nimmt e⁻ auf → Anion−) | Hoher Schmelzpunkt, spröde, leiten in Schmelze/Lösung (NaCl) |
+| Elektronenpaarbindung | Nichtmetall + Nichtmetall teilen Elektronenpaare → Moleküle | Niedrige Schmelzpunkte, meist Nichtleiter (H₂O, CO₂, CH₄) |
+| Metallbindung | Metall-Atomrümpfe im Gitter + frei bewegliches Elektronengas | Leiten Strom & Wärme gut, verformbar, metallischer Glanz |
+
 **Beispiel:** Natrium gibt ein Elektron ab (Na⁺), Chlor nimmt eins auf (Cl⁻) – beide erreichen Edelgaskonfiguration.
 
-### Abfrage-Fragen (3)
+### Abfrage-Fragen (4)
 
 **[c38 · definition]** Was zeigte der Rutherfordsche Streuversuch?
 
@@ -374,6 +418,11 @@ Im Periodensystem liefert die Ordnungszahl die Protonenzahl; Perioden = Zahl der
 
 - **Antwort:** Atome streben eine volle Außenschale an; Metalle geben Elektronen ab (Kationen), Nichtmetalle nehmen auf (Anionen).
 - **Erklärung:** Erklärt die Ionenladung und das Zahlenverhältnis in Salzen.
+
+**[w8_ch11 · definition]** Worin unterscheiden sich Ionengitter (Salze) und Metallgitter in ihrer elektrischen Leitfähigkeit?
+
+- **Antwort:** Metalle leiten schon als Feststoff durch frei bewegliche Elektronen; Salze leiten als Feststoff NICHT, sondern erst geschmolzen oder gelöst durch frei bewegliche Ionen.
+- **Erklärung:** Im festen Ionenkristall sitzen die Ionen starr auf Gitterplätzen.
 
 ---
 
@@ -391,9 +440,18 @@ Massenerhaltung: Atome werden nur umgruppiert. Alkan-Reihe: CH₄, C₂H₆, C�
 
 Vollständige Verbrennung → CO₂ + H₂O; unvollständige → CO/Ruß. Explosion = sehr schnelle Verbrennung eines Gas-Luft-Gemischs.
 
+#### Stoffumsatz (Mol) & Homologe Reihe der Alkane (CₙH₂ₙ₊₂)
+
+| Alkan / Größe | Summenformel / Formel | Aggregatzustand (20 °C) / Einheit |
+|---|---|---|
+| 1–4: Methan, Ethan, Propan, Butan | CH₄ · C₂H₆ · C₃H₈ · C₄H₁₀ | gasförmig (Erdgas, Campinggas) |
+| 5–8: Pentan, Hexan, Heptan, Octan | C₅H₁₂ · C₆H₁₄ · C₇H₁₆ · C₈H₁₈ | flüssig (Benzin-Bestandteile) |
+| Stoffmenge n | n = m / M | Einheit: mol (1 mol ≈ 6,022 · 10²³ Teilchen) |
+| Molare Masse M & Volumen V_m | M in g/mol (aus PSE) · V_m ≈ 24 L/mol (20 °C) bzw. 22,4 L/mol (0 °C) | V = n · V_m (für ideale Gase) |
+
 **Beispiel:** CH₄ + 2 O₂ → CO₂ + 2 H₂O; Kohlenstoff-Kreislauf schließt sich über Photosynthese.
 
-### Abfrage-Fragen (3)
+### Abfrage-Fragen (5)
 
 **[c41 · rechnen]** Wie berechnest du die Stoffmenge?
 
@@ -409,6 +467,16 @@ Vollständige Verbrennung → CO₂ + H₂O; unvollständige → CO/Ruß. Explos
 
 - **Antwort:** Eine extrem schnelle Verbrennung eines zündfähigen Gas-Luft-Gemischs mit schlagartiger Volumenausdehnung.
 - **Erklärung:** Abhängig von Mischungsverhältnis (Explosionsbereich) und Oberfläche; deshalb vor dem Zünden Luft verdrängen.
+
+**[w8_ch13 · rechnen]** Wie lautet die allgemeine Summenformel der Alkane, und wie heißt das Alkan mit 6 C-Atomen?
+
+- **Antwort:** CₙH₂ₙ₊₂; mit 6 C-Atomen heißt es Hexan (C₆H₁₄).
+- **Erklärung:** Reihe 1–8: Methan, Ethan, Propan, Butan, Pentan, Hexan, Heptan, Octan.
+
+**[w8_ch14 · rechnen]** Wie berechnet man die Stoffmenge n aus Masse m und molarer Masse M?
+
+- **Antwort:** n = m / M (Einheit: mol).
+- **Erklärung:** Beispiel: 36 g Wasser (M = 18 g/mol) entsprechen n = 36 / 18 = 2 mol.
 
 ---
 
@@ -428,9 +496,17 @@ Für Reaktionsgleichungen unterscheidet man konsequent zwischen Stoffebene (Wort
 
 Binäre Verbindungen aus Metall + Nichtmetall erhalten die Endung „-id“ (z. B. Natriumchlorid, Magnesiumoxid).
 
+#### Binäre Nomenklatur & Griechische Zahlwörter
+
+| Zahl / Regel | Vorsilbe / Endung | Beispiele |
+|---|---|---|
+| 1 · 2 · 3 · 4 · 5 · 6 | mono- · di- · tri- · tetra- · penta- · hexa- | CO₂ = Kohlenstoffdioxid · SO₃ = Schwefeltrioxid |
+| Metall + Nichtmetall | Metallname + Nichtmetallstamm + „-id“ | NaCl = Natriumchlorid · MgO = Magnesiumoxid |
+| Verhältnis- vs. Molekülformel | Ionengitter: kleinstes Verhältnis · Molekül: exakte Atomzahl | NaCl (Gitter 1:1) vs. H₂O₂ (genau 2 H + 2 O pro Molekül) |
+
 **Beispiel:** Im Auto-Katalysator setzen Edelmetalle wie Platin schädliche Abgase schon bei niedrigeren Temperaturen in ungiftigere Stoffe um.
 
-### Abfrage-Fragen (3)
+### Abfrage-Fragen (4)
 
 **[w8_ch01 · definition]** Wie wirkt ein Katalysator und warum wird er in einer Reaktionsgleichung nicht als Ausgangsstoff verbraucht?
 
@@ -446,5 +522,10 @@ Binäre Verbindungen aus Metall + Nichtmetall erhalten die Endung „-id“ (z. 
 
 - **Antwort:** Die Molekülformel gibt die genaue Atomzahl in einem einzelnen Molekül an; die Verhältnisformel gibt das kleinste Zahlenverhältnis der Ionen im Ionengitter an.
 - **Erklärung:** Bei Salzen wie NaCl gibt es keine einzelnen Moleküle, sondern riesige Ionengitter.
+
+**[w8_ch12 · anwendung]** Wie heißt P₂O₅ systematisch mit griechischen Zahlwörtern, und wie heißt die Verbindung MgCl₂?
+
+- **Antwort:** P₂O₅ = Diphosphorpentaoxid · MgCl₂ = Magnesiumchlorid.
+- **Erklärung:** Bei Nichtmetall-Nichtmetall nutzt man griechische Zahlwörter (di-, penta-); bei Salzen die Endung -id.
 
 ---

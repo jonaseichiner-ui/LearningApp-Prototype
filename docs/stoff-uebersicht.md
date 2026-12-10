@@ -4,21 +4,21 @@ Bavarian Realschule, Grade 8 (`LehrplanPLUS`). All topics with short explanation
 
 | Subject | Topics | Questions |
 |---|---|---|
-| Physik | 16 | 69 |
-| Mathematik | 12 | 47 |
-| Deutsch | 9 | 35 |
-| Geschichte | 10 | 39 |
-| Geographie | 9 | 37 |
-| Biologie | 7 | 33 |
-| Chemie | 10 | 46 |
+| Physik | 16 | 73 |
+| Mathematik | 12 | 53 |
+| Deutsch | 9 | 39 |
+| Geschichte | 10 | 42 |
+| Geographie | 9 | 39 |
+| Biologie | 7 | 36 |
+| Chemie | 10 | 51 |
 | Englisch | 17 | 43 |
 | Französisch | 3 | 6 |
 | Wirtschaft & Recht | 5 | 10 |
 | BwR / Rechnungswesen | 4 | 7 |
-| Ethik | 4 | 7 |
-| Religion (kath.) | 5 | 6 |
+| Ethik | 4 | 8 |
+| Religion (kath.) | 5 | 7 |
 | Religion (ev.) | 4 | 5 |
-| Informationstechnologie | 7 | 14 |
+| Informationstechnologie | 7 | 17 |
 | Musik | 4 | 5 |
 | Kunst | 3 | 4 |
 | Werken | 3 | 5 |
@@ -27,15 +27,15 @@ Bavarian Realschule, Grade 8 (`LehrplanPLUS`). All topics with short explanation
 | Sozialwesen | 4 | 6 |
 | Sport | 4 | 6 |
 
-**Total:** 145 topics, 438 questions across 22 subjects
+**Total:** 145 topics, 470 questions across 22 subjects
 
 ---
 
 ## Physik
 
-- **Teilchenmodell & Temperatur** — Ich kann mit dem Teilchenmodell erklären, was Temperatur bedeutet. _(8 questions, 8 min, level 1)_
+- **Teilchenmodell & Temperatur** — Ich kann mit dem Teilchenmodell erklären, was Temperatur bedeutet. _(9 questions, 8 min, level 1)_
 - **Innere Energie & Wärme** — Ich kann innere Energie, Wärme und Arbeit unterscheiden. _(10 questions, 8 min, level 2)_
-- **Temperaturmessung & Geräte** — Ich kann Messprinzipien nennen und Messfehler vermeiden. _(5 questions, 7 min, level 1)_
+- **Temperaturmessung & Geräte** — Ich kann Messprinzipien nennen und Messfehler vermeiden. _(6 questions, 7 min, level 1)_
 - **Wärmeleitung** — Ich erkläre Wärmeleitung mit dem Teilchenmodell. _(4 questions, 7 min, level 2)_
 - **Wärmeströmung (Konvektion)** — Ich begründe Konvektion mit Dichteunterschieden. _(2 questions, 8 min, level 2)_
 - **Wärmestrahlung** — Ich erkläre, warum Strahlung keinen Stoff braucht. _(4 questions, 7 min, level 2)_
@@ -46,20 +46,20 @@ Bavarian Realschule, Grade 8 (`LehrplanPLUS`). All topics with short explanation
 - **Wahlbereich: Akustik** — Ich erkläre Schall mit Sender-Empfänger-Modell, Frequenz und Amplitude. _(3 questions, 8 min, level 2)_
 - **Ausdehnung & Anomalie des Wassers** — Längen-/Volumenänderung von Körpern und die Besonderheit von Wasser bei 4 °C erklären. _(2 questions, 9 min, level 2)_
 - **Kraftwandler: Hebel, Flaschenzug & schiefe Ebene** — Wirkungsweise von Kraftwandlern beschreiben und die Goldene Regel der Mechanik anwenden. _(3 questions, 10 min, level 2)_
-- **Arbeit, Leistung & Wirkungsgrad** — Die physikalischen Größen Arbeit W, Leistung P und Wirkungsgrad η sauber unterscheiden und berechnen. _(2 questions, 10 min, level 2)_
+- **Arbeit, Leistung & Wirkungsgrad** — Die physikalischen Größen Arbeit W, Leistung P und Wirkungsgrad η sauber unterscheiden und berechnen. _(3 questions, 10 min, level 2)_
 - **Elektrostatik, elektrisches Feld & Influenz** — Ladungstrennung, elektrisches Feld und Ladungsverschiebung (Influenz) mit dem Kern-Hülle-Modell erklären. _(2 questions, 9 min, level 2)_
-- **Elektrischer Stromkreis, Stromstärke & Sicherheit** — Elektrischen Strom als gerichtete Teilchenbewegung beschreiben, Stromstärke I messen und Schutzmaßnahmen nennen. _(2 questions, 9 min, level 2)_
+- **Elektrischer Stromkreis, Stromstärke & Sicherheit** — Elektrischen Strom als gerichtete Teilchenbewegung beschreiben, Stromstärke I messen und Schutzmaßnahmen nennen. _(3 questions, 9 min, level 2)_
 
 ## Mathematik
 
-- **Vierecke** — Ich kenne die Eigenschaften von Trapez, Drachen, Parallelogramm, Raute, Rechteck, Quadrat. _(4 questions, 10 min, level 2)_
+- **Vierecke** — Ich kenne die Eigenschaften von Trapez, Drachen, Parallelogramm, Raute, Rechteck, Quadrat. _(5 questions, 10 min, level 2)_
 - **Drehung & Punktspiegelung** — Ich kann Drehungen beschreiben und Koordinaten um 90°/180° drehen. _(3 questions, 8 min, level 2)_
 - **Raumgeometrie** — Ich kann Symmetrien, Axialschnitte und 3D-Koordinaten beschreiben. _(4 questions, 8 min, level 2)_
 - **Terme & binomische Formeln** — Ich kann Terme umformen, ausklammern und die binomischen Formeln anwenden. _(8 questions, 10 min, level 2)_
-- **Gleichungen & Ungleichungen** — Ich löse Gleichungen Schritt für Schritt und beachte Vorzeichenregeln. _(2 questions, 10 min, level 2)_
-- **Bruchterme & Bruchgleichungen** — Ich bestimme die Definitionsmenge und löse Verhältnisgleichungen. _(3 questions, 9 min, level 3)_
-- **Lineare Funktionen** — Ich deute m und t, zeichne Geraden und berechne Nullstellen. _(8 questions, 12 min, level 3)_
-- **Daten & Zufall** — Ich unterscheide Ergebnis und Ereignis und berechne relative Häufigkeiten. _(4 questions, 8 min, level 1)_
+- **Gleichungen & Ungleichungen** — Ich löse Gleichungen Schritt für Schritt und beachte Vorzeichenregeln. _(4 questions, 10 min, level 2)_
+- **Bruchterme & Bruchgleichungen** — Ich bestimme die Definitionsmenge und löse Verhältnisgleichungen. _(4 questions, 9 min, level 3)_
+- **Lineare Funktionen** — Ich deute m und t, zeichne Geraden und berechne Nullstellen. _(9 questions, 12 min, level 3)_
+- **Daten & Zufall** — Ich unterscheide Ergebnis und Ereignis und berechne relative Häufigkeiten. _(5 questions, 8 min, level 1)_
 - **Dreiecke & Kongruenzsätze (Zweig II/III)** — Ich kenne die Dreiecksungleichung und die vier Kongruenzsätze. _(3 questions, 10 min, level 3)_
 - **Konstruktion & Schrägbilder** — Ich plane eine Konstruktion mit fünf Bestimmungsstücken und zeichne Schrägbilder. _(3 questions, 10 min, level 3)_
 - **Quadratische Terme & Extremwerte (Mathe I)** — Extremwerte quadratischer Terme der Form ax² + bx + c durch quadratische Ergänzung bestimmen. _(3 questions, 10 min, level 3)_
@@ -69,33 +69,33 @@ Bavarian Realschule, Grade 8 (`LehrplanPLUS`). All topics with short explanation
 
 - **Texte verstehen** — Ich formuliere Kernaussagen und erkenne literarische Texte. _(5 questions, 9 min, level 2)_
 - **Pragmatische Texte & Medien** — Ich unterscheide subjektiv und objektiv und erkenne Rezeptionssteuerung. _(5 questions, 9 min, level 2)_
-- **Schreiben & Argumentieren** — Ich baue Argumente auf und schreibe strukturierte Texte. _(8 questions, 12 min, level 3)_
-- **Sprachliche Mittel & Wirkung** — Ich benenne sprachliche Mittel und beschreibe ihre Wirkung. _(4 questions, 8 min, level 2)_
+- **Schreiben & Argumentieren** — Ich baue Argumente auf und schreibe strukturierte Texte. _(9 questions, 12 min, level 3)_
+- **Sprachliche Mittel & Wirkung** — Ich benenne sprachliche Mittel und beschreibe ihre Wirkung. _(5 questions, 8 min, level 2)_
 - **Sprechen, Zuhören & Präsentieren** — Ich fertige Mitschriften an und halte strukturierte Vorträge. _(4 questions, 8 min, level 1)_
-- **Überarbeiten & Grammatik** — Ich überarbeite Texte gezielt und nutze indirekte Rede, Paraphrase und Zitat. _(2 questions, 8 min, level 2)_
+- **Überarbeiten & Grammatik** — Ich überarbeite Texte gezielt und nutze indirekte Rede, Paraphrase und Zitat. _(4 questions, 8 min, level 2)_
 - **Szenisch spielen & Vortragen** — Ich gestalte szenische Texte und trage sie wirkungsvoll vor. _(2 questions, 8 min, level 2)_
 - **Sprachgebrauch & Richtig schreiben** — Ich untersuche Sprachvarietäten und korrigiere gezielt. _(3 questions, 9 min, level 2)_
 - **Aufklärung, Klassik & Zitieren in Textuntersuchungen** — Ideale der Aufklärung (Lessing) und Klassik (Goethe) einordnen und Textbelege sauber zitieren. _(2 questions, 8 min, level 2)_
 
 ## Geschichte
 
-- **Aufklärung** — Ich erkläre die Kerngedanken der Aufklärung und Gewaltenteilung. _(8 questions, 10 min, level 2)_
+- **Aufklärung** — Ich erkläre die Kerngedanken der Aufklärung und Gewaltenteilung. _(9 questions, 10 min, level 2)_
 - **Amerikanische Unabhängigkeit 1776** — Ich nenne Ursachen und Bedeutung der Unabhängigkeitserklärung. _(1 questions, 8 min, level 2)_
 - **Französische Revolution 1789** — Ich erkläre Multikausalität, Verlauf und Folgen der Revolution. _(2 questions, 11 min, level 3)_
-- **Napoleon & Bayern 1806** — Ich erkläre Säkularisation und die Modernisierung Bayerns. _(4 questions, 9 min, level 2)_
+- **Napoleon & Bayern 1806** — Ich erkläre Säkularisation und die Modernisierung Bayerns. _(5 questions, 9 min, level 2)_
 - **Restauration, 1832 & 1848** — Ich erkläre Wiener Kongress, Hambacher Fest und das Scheitern der Revolution. _(6 questions, 10 min, level 3)_
 - **Industrialisierung & Soziale Frage** — Ich beschreibe Ursachen, Verlauf und Folgen der Industrialisierung. _(3 questions, 10 min, level 2)_
-- **Deutsches Kaiserreich 1871** — Ich beurteile das Kaiserreich als widersprüchlich. _(3 questions, 8 min, level 2)_
+- **Deutsches Kaiserreich 1871** — Ich beurteile das Kaiserreich als widersprüchlich. _(4 questions, 8 min, level 2)_
 - **Quellen, Karikaturen & Zeitstrahl** — Ich analysiere Quellen und baue historische Narrationen. _(8 questions, 9 min, level 3)_
 - **Kriege und ihre Folgen (Längsschnitt)** — Ich vergleiche Kriegsgründe, Kriegsführung und Folgen über Epochen hinweg. _(3 questions, 9 min, level 3)_
 - **Bilingualer Sachfachunterricht (optional)** — Ich benenne zentrale Themen auf Englisch und nehme einen Perspektivwechsel vor. _(1 questions, 7 min, level 2)_
 
 ## Geographie
 
-- **Amerika: Naturraum & Risiken** — Ich beschreibe die Grobgliederung Amerikas und erkläre Naturrisiken. _(13 questions, 10 min, level 2)_
+- **Amerika: Naturraum & Risiken** — Ich beschreibe die Grobgliederung Amerikas und erkläre Naturrisiken. _(14 questions, 10 min, level 2)_
 - **Besiedlung & Stadtentwicklung** — Ich erkläre Verstädterung, Suburbanisierung und kulturelle Folgen. _(1 questions, 9 min, level 2)_
 - **Landwirtschaft, Rohstoffe & Handel** — Ich bewerte Plantagenwirtschaft und Konsumfolgen. _(1 questions, 9 min, level 2)_
-- **China & Indien** — Ich erkläre Monsun, Standortfaktoren und Land-Stadt-Gegensätze. _(7 questions, 10 min, level 3)_
+- **China & Indien** — Ich erkläre Monsun, Standortfaktoren und Land-Stadt-Gegensätze. _(8 questions, 10 min, level 3)_
 - **Russland** — Ich beschreibe Naturräume und ökologische Folgen von Eingriffen. _(4 questions, 8 min, level 2)_
 - **Globale Verflechtungen** — Ich stelle eine Produktkette dar und bewerte Nachhaltigkeit. _(6 questions, 9 min, level 2)_
 - **Aktuelle geographische Fragestellung** — Ich lokalisiere, erläutere und bewerte ein aktuelles Ereignis geographisch. _(2 questions, 8 min, level 2)_
@@ -105,9 +105,9 @@ Bavarian Realschule, Grade 8 (`LehrplanPLUS`). All topics with short explanation
 ## Biologie
 
 - **Mikroorganismen** — Ich beschreibe Bakterien, Pilze und ihre Lebensweise. _(7 questions, 9 min, level 2)_
-- **Viren** — Ich erkläre Bau, Vermehrung und das Schlüssel-Schloss-Prinzip. _(1 questions, 8 min, level 2)_
-- **Blut & Immunsystem** — Ich stelle eine Immunreaktion als Kette dar. _(11 questions, 11 min, level 3)_
-- **Impfen, Allergien, Antibiotika** — Ich unterscheide aktive/passive Immunisierung und erkläre Resistenzen. _(2 questions, 9 min, level 2)_
+- **Viren** — Ich erkläre Bau, Vermehrung und das Schlüssel-Schloss-Prinzip. _(2 questions, 8 min, level 2)_
+- **Blut & Immunsystem** — Ich stelle eine Immunreaktion als Kette dar. _(12 questions, 11 min, level 3)_
+- **Impfen, Allergien, Antibiotika** — Ich unterscheide aktive/passive Immunisierung und erkläre Resistenzen. _(3 questions, 9 min, level 2)_
 - **Naturwissenschaftliches Arbeiten** — Ich plane Versuche mit Variable, Konstanten und Kontrolle. _(6 questions, 8 min, level 2)_
 - **Entwicklung & Identität** — Ich benenne biologische und soziale Einflüsse auf Geschlechterrollen. _(1 questions, 7 min, level 1)_
 - **Evolution** — Ich erkläre Mutation, Selektion, Homologie/Analogie und die Stellung des Menschen. _(5 questions, 12 min, level 3)_
@@ -115,15 +115,15 @@ Bavarian Realschule, Grade 8 (`LehrplanPLUS`). All topics with short explanation
 ## Chemie
 
 - **Labor, Sicherheit & Fachsprache** — Ich kenne Laborregeln und trenne Stoffebene von Teilchenebene. _(6 questions, 8 min, level 1)_
-- **Stoffe & ihre Eigenschaften** — Ich unterscheide Reinstoffe und Gemische und nenne Kenngrößen. _(3 questions, 9 min, level 2)_
+- **Stoffe & ihre Eigenschaften** — Ich unterscheide Reinstoffe und Gemische und nenne Kenngrößen. _(4 questions, 9 min, level 2)_
 - **Nachweise & Trennverfahren** — Ich ordne Nachweisreaktionen und Trennverfahren zu. _(7 questions, 9 min, level 2)_
 - **Atome & Teilchenverbände** — Ich erkläre das Daltonsche Atommodell und vier Teilchenverbände. _(7 questions, 10 min, level 3)_
 - **Bindungen & Formeln** — Ich leite Verhältnisformeln ab und erkläre Stoffeigenschaften. _(1 questions, 9 min, level 3)_
 - **Chemische Reaktion & Energie** — Ich erkläre Reaktionen auf Teilchenebene und deute Energieumsetzungen. _(8 questions, 11 min, level 3)_
 - **Verbrennung & Umwelt** — Ich erkläre Verbrennungsvoraussetzungen und CO₂-Bilanz. _(5 questions, 9 min, level 2)_
-- **Atombau & Periodensystem** — Ich nutze Kern-Hülle-Modell, Energiestufenmodell und Periodensystem. _(3 questions, 12 min, level 3)_
-- **Stoffumsatz, Mol & Alkane** — Ich rechne mit Stoffmenge, molarer Masse und deute Alkane/Verbrennung. _(3 questions, 12 min, level 3)_
-- **Katalyse & chemische Fachsprache vertieft** — Wirkungsweise von Katalysatoren erklären sowie Summenformeln und binäre Verbindungen benennen. _(3 questions, 8 min, level 2)_
+- **Atombau & Periodensystem** — Ich nutze Kern-Hülle-Modell, Energiestufenmodell und Periodensystem. _(4 questions, 12 min, level 3)_
+- **Stoffumsatz, Mol & Alkane** — Ich rechne mit Stoffmenge, molarer Masse und deute Alkane/Verbrennung. _(5 questions, 12 min, level 3)_
+- **Katalyse & chemische Fachsprache vertieft** — Wirkungsweise von Katalysatoren erklären sowie Summenformeln und binäre Verbindungen benennen. _(4 questions, 8 min, level 2)_
 
 ## Englisch
 
@@ -168,7 +168,7 @@ Bavarian Realschule, Grade 8 (`LehrplanPLUS`). All topics with short explanation
 
 ## Ethik
 
-- **Sinn & Lebensgestaltung** — Ich kenne Sinnangebote und kann sie kriteriengeleitet pruefen. _(2 questions, 10 min, level 2)_
+- **Sinn & Lebensgestaltung** — Ich kenne Sinnangebote und kann sie kriteriengeleitet pruefen. _(3 questions, 10 min, level 2)_
 - **Grenzen im Leben verstehen** — Ich kann ueber Sterben, Trauer und Grenzsituationen sachlich sprechen. _(1 questions, 8 min, level 1)_
 - **Glück** — Ich vergleiche Glücksauffassungen und hinterfrage Glücksversprechen. _(2 questions, 10 min, level 2)_
 - **Ethik in digitalen Medien & Konsum** — Ich beurteile Medienverhalten, Datenweitergabe und Konsumfolgen. _(2 questions, 10 min, level 2)_
@@ -179,7 +179,7 @@ Bavarian Realschule, Grade 8 (`LehrplanPLUS`). All topics with short explanation
 - **Von Gott in Bildern sprechen** — Ich erklaere, warum Gottesrede analog ist, und kenne das Bilderverbot. _(1 questions, 9 min, level 2)_
 - **Prophetinnen & Propheten** — Ich beschreibe Merkmale alttestamentlicher Prophetie. _(1 questions, 10 min, level 2)_
 - **Zeichen, Symbole & Sakramente** — Ich unterscheide Zeichen, Symbol und Sakrament. _(1 questions, 9 min, level 2)_
-- **Hinduismus & Buddhismus** — Ich vergleiche hinduistische und buddhistische Vorstellungen mit dem Christentum. _(2 questions, 10 min, level 2)_
+- **Hinduismus & Buddhismus** — Ich vergleiche hinduistische und buddhistische Vorstellungen mit dem Christentum. _(3 questions, 10 min, level 2)_
 
 ## Religion (ev.)
 
@@ -192,8 +192,8 @@ Bavarian Realschule, Grade 8 (`LehrplanPLUS`). All topics with short explanation
 
 - **Programmierung & Algorithmen** — Ich kenne Sequenz, Auswahl, Wiederholung, Variablen und Operatoren. _(3 questions, 12 min, level 2)_
 - **Textverarbeitung & Ergonomie** — Ich kenne Normen, Objekte, Formatierung und gesundes Arbeiten. _(1 questions, 10 min, level 1)_
-- **Tabellenkalkulation** — Ich arbeite mit Zellen, Formeln, relativen Bezuegen und Diagrammen. _(2 questions, 10 min, level 2)_
-- **Datennetze, Sicherheit & Datenschutz** — Ich erklaere Client/Server, Netze, Verschlüsselung und personenbezogene Daten. _(1 questions, 10 min, level 2)_
+- **Tabellenkalkulation** — Ich arbeite mit Zellen, Formeln, relativen Bezuegen und Diagrammen. _(4 questions, 10 min, level 2)_
+- **Datennetze, Sicherheit & Datenschutz** — Ich erklaere Client/Server, Netze, Verschlüsselung und personenbezogene Daten. _(2 questions, 10 min, level 2)_
 - **Präsentation, Grafik & CAD** — Ich erstelle sinnvolle Praesentationen und kenne Grundlagen technischer Zeichnungen. _(2 questions, 10 min, level 2)_
 - **Datenbanksysteme: Tabellen, Schlüssel & Abfragen** — Relationale Datenbanken aus Tabellen, Datensätzen, Feldern und Primärschlüsseln aufbauen und abfragen. _(3 questions, 9 min, level 2)_
 - **Technisches Zeichnen & CAD (WPFG I)** — Dreitafelprojektion, Bemaßung und Grundkörper im CAD-System korrekt anwenden. _(2 questions, 9 min, level 2)_

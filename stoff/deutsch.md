@@ -30,6 +30,15 @@ Kurzgeschichten steigen mitten ins Geschehen ein, haben wenige Figuren und oft e
 
 Bei Dramenauszügen achtest du auf Sprecherangaben, Regieanweisungen und Monolog/Dialog.
 
+#### Textsorten & Erzähltechnik (Deutsch 8)
+
+| Textsorte / Begriff | Merkmale | Worauf in der Analyse achten? |
+|---|---|---|
+| Bericht vs. Reportage | Bericht: sachlich, W-Fragen, Präteritum · Reportage: subjektiv, szenisch, Eindrücke | Trennung von Information (Fakt) und Wertung/Atmosphäre |
+| Kurzgeschichte | Unvermittelter Einstieg, Alltagssituation, offener Schluss, Wendepunkt | Innerer Konflikt und Symbolik entschlüsseln |
+| Erzählperspektiven | Auktorial (allwissend) · Personal (durch Figur) · Ich-Erzähler | Einfluss auf Nähe zum Leser und Wissensvorsprung |
+| Erzählzeit vs. erzählte Zeit | Zeitdeckung (1:1, Dialog) · Zeitraffung (Sprung) · Zeitdehnung (Detail) | Spannungsaufbau an Höhepunkten |
+
 **Beispiel:** Statt „Der Junge geht in den Wald und …“ → „Der Text zeigt, dass Mut oft erst im Scheitern entsteht.“
 
 ### Abfrage-Fragen (5)
@@ -122,7 +131,7 @@ Leserbrief: Absender/Datum, Anrede, Bezug auf den Artikel, eigener Standpunkt, 2
 
 **Beispiel:** Beispielthese Handyverbot an Schulen: These, Begründung (Ablenkung), Beleg, Gegenargument entkräften, Fazit.
 
-### Abfrage-Fragen (8)
+### Abfrage-Fragen (9)
 
 **[d01 · definition]** Nenne die drei Grundformen schriftlicher Darstellung mit je einem Beispiel.
 
@@ -164,6 +173,11 @@ Leserbrief: Absender/Datum, Anrede, Bezug auf den Artikel, eigener Standpunkt, 2
 - **Antwort:** Wörtlich mit Anführungszeichen, eingeleitet, mit genauer Quellenangabe – und anschließend gedeutet.
 - **Erklärung:** Zitat ohne Deutung ist ein halbes Argument.
 
+**[w8_de13 · merksatz]** In welchem Tempus und welchem Modus schreibt man eine Inhaltsangabe, und was gehört nicht hinein?
+
+- **Antwort:** Im Präsens (Vorzeitiges im Perfekt/Präteritum) und mit indirekter Rede (Konjunktiv I); keine wörtliche Rede, keine Spannungserhaltung, keine eigene Meinung.
+- **Erklärung:** Sie fasst nur die wichtigsten Handlungsschritte sachlich zusammen.
+
 ---
 
 ## Sprachliche Mittel & Wirkung
@@ -180,9 +194,20 @@ In der Analyse immer: Mittel nennen → Textstelle zitieren → Wirkung benennen
 
 Nur das Mittel zu nennen bringt kaum Punkte.
 
+#### Wichtigste Stilmittel, Metrum & Reimschemata
+
+| Begriff | Erklärung | Beispiel |
+|---|---|---|
+| Metapher / Vergleich | Vergleich: mit „wie“ · Metapher: übertragenes Bild ohne „wie“ | stark wie ein Löwe (Vergleich) vs. ein Meer aus Licht (Metapher) |
+| Personifikation | Unbelebtem oder Abstraktem menschliche Eigenschaften geben | Die Sonne lacht · Der Wind flüstert |
+| Anapher / Parallelismus | Anapher: gleiches Wort am Satz-/Versanfang · Parallelismus: gleicher Satzbau | Er sah… Er hörte… Er schwieg. |
+| Hyperbel / Ironie | Hyperbel: starke Übertreibung · Ironie: das Gegenteil meinen | todmüde, ein Meer von Tränen · „Na toll gemacht!“ |
+| Metrum (Versmaß) | Jambus (x X́) · Trochäus (X́ x) · Daktylus (X́ x x) · Anapäst (x x X́) | Betonte (X́) und unbetonte (x) Silben markieren |
+| Reimschemata | Paarreim (aabb) · Kreuzreim (abab) · Umarmender Reim (abba) | Endsilben der Verse mit Buchstaben markieren |
+
 **Beispiel:** „Das Meer aus Menschen“ (Metapher) macht die Enge und Anonymität spürbar.
 
-### Abfrage-Fragen (4)
+### Abfrage-Fragen (5)
 
 **[d06 · definition]** Erklaere die sprachlichen Mittel Metapher, Vergleich und Personifikation – mit je einem Beispiel.
 
@@ -203,6 +228,11 @@ Nur das Mittel zu nennen bringt kaum Punkte.
 
 - **Antwort:** Alliteration = gleicher Anlaut („Milch macht müde Muntere munter“). Metapher = bildhafte Übertragung ohne wie. Personifikation = menschliche Eigenschaften für Dinge.
 - **Erklärung:** Immer Wirkung mitformulieren.
+
+**[w8_de10 · definition]** Worin liegt der Unterschied zwischen einem Vergleich und einer Metapher?
+
+- **Antwort:** Der Vergleich verbindet zwei Bereiche mit einem Vergleichswort wie „wie“ („mutig wie ein Löwe“); die Metapher überträgt das Bild direkt ohne „wie“ („ein Meer aus Licht“).
+- **Erklärung:** Beide erzeugen anschauliche Bilder im Text.
 
 ---
 
@@ -260,9 +290,19 @@ Indirekte Rede und Paraphrase geben Aussagen sinngemäß wieder; Zitate sind wö
 
 Die Rechtschreibprüfung erwischt nicht alles – eigene Fehlerschwerpunkte kennen.
 
+#### Kommasetzung & Rechtschreib-Checks (Deutsch 8)
+
+| Regelbereich | Wann steht ein Komma / wie testen? | Beispiel |
+|---|---|---|
+| Nebensatz & Konjunktion | Vor/nach Nebensätzen mit weil, obwohl, dass, wenn, während, ob… | Ich lerne heute, weil morgen ein Test ist. |
+| Relativsatz | Eingeleitet durch der/die/das, welcher/welche/welches (Bezugswort!) | Das Buch, das ich lese, ist spannend. |
+| Infinitivgruppe | Pflicht bei um/ohne/statt/als/außer + zu ODER Verweiswort (es, daran) | Er übt, um besser zu werden. / Ich hoffe darauf, dich zu sehen. |
+| das vs. dass | Ersatzprobe: dieses/jenes/welches passt → „das“; sonst → „dass“ | Das Haus, das (welches) alt ist. / Ich weiß, dass es klappt. |
+| Nominalisierung | Signalwörter (Artikel, Präposition + Artikel: beim, zum, am) → Groß! | beim Lesen, etwas Gutes, nichts Neues |
+
 **Beispiel:** Zitat einleiten, belegen, deuten: „Wie die Zeile … zeigt, …“.
 
-### Abfrage-Fragen (2)
+### Abfrage-Fragen (4)
 
 **[d17 · methode]** Nenne vier Schritte zum Ueberarbeiten eines eigenen Textes.
 
@@ -273,6 +313,16 @@ Die Rechtschreibprüfung erwischt nicht alles – eigene Fehlerschwerpunkte kenn
 
 - **Antwort:** 1. Aufbau/roter Faden, 2. eigene Fehlerschwerpunkte, 3. Wortwahl und Satzanfänge, 4. Rechtschreibung/Grammatik.
 - **Erklärung:** Wer zuerst Kommas korrigiert, übersieht fehlende Struktur.
+
+**[w8_de11 · anwendung]** Wie entscheidet man sicher zwischen „das“ und „dass“?
+
+- **Antwort:** Lässt sich das Wort durch „dieses“, „jenes“ oder „welches“ ersetzen, schreibt man „das“; sonst die Konjunktion „dass“.
+- **Erklärung:** Beispiel: Das Buch, das (welches) ich lese, zeigt, dass Übung hilft.
+
+**[w8_de12 · fehler]** Wann MUSS bei einer Infinitivgruppe (mit „zu“) zwingend ein Komma stehen?
+
+- **Antwort:** Wenn sie mit „um“, „ohne“, „statt“, „anstatt“, „außer“ oder „als“ eingeleitet wird, oder wenn ein Verweiswort (es, daran, darauf) im Hauptsatz steht.
+- **Erklärung:** Beispiel: Ich lerne jeden Tag, um sicher zu bestehen.
 
 ---
 
@@ -319,6 +369,15 @@ Sprachvarietäten: Umgangssprache, Fachsprache, Soziolekt, Regionaldialekt – s
 Themen: Fremdwörter (u. a. aus dem Französischen), Einflüsse anderer Sprachen, Bedeutungswandel, Konjunktiv in der indirekten Rede.
 
 Rechtschreib- und Grammatikregeln gezielt anwenden; die Rechtschreibprüfung erkennt längst nicht alles – eigene Fehlerschwerpunkte kennen.
+
+#### Konjunktiv I (indirekte Rede) & Konjunktiv II (Irrealis)
+
+| Form | Bildung | Beispiel & Ersatzregel |
+|---|---|---|
+| Konjunktiv I (Präsens) | Präsensstamm + -e / -est / -e / -en / -et / -en | Sie sagt, er komme heute. (Ersatz mit K II, falls gleich Indikativ!) |
+| Konjunktiv I (Verg.) | sei / habe + Partizip II | Er behauptet, er habe nichts gewusst. |
+| Konjunktiv II (Gegenw.) | Präteritumstamm + Umlaut + -e (oder würde + Inf.) | Wenn ich Zeit hätte, ginge ich mit / würde ich mitgehen. |
+| Konjunktiv II (Verg.) | wäre / hätte + Partizip II | Wenn du gelernt hättest, wäre es leicht gewesen. |
 
 **Beispiel:** ‚Der Bericht behauptet …' (objektiv) vs. ‚Leider behauptet der Bericht …' (subjektiv).
 

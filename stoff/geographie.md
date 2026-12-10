@@ -31,9 +31,17 @@ Gebirge, Erdbeben und Vulkane entstehen durch Plattenbewegungen. Hurrikan, Torna
 
 Verwundbarkeit heißt: Wie stark ein Ereignis trifft, hängt von Infrastruktur und Wohlstand ab.
 
+#### Doppelkontinent Amerika — Naturrisiken, Migration & Grenzen
+
+| Thema | Ursache / Faktoren | Beispiel |
+|---|---|---|
+| Tornados & Hurrikane | Tornados: kalte Polarluft trifft feuchtwarme Golfluft · Hurrikane: warmes Meerwasser > 26 °C | Tornado Alley (Mittlerer Westen) · Karibik / US-Golfküste |
+| Push- vs. Pull-Faktoren | Push: Armut, Gewalt, Perspektivlosigkeit · Pull: Jobs, Sicherheit, Bildung | Migration von Lateinamerika Richtung USA |
+| Äußere vs. innere Grenzen | Äußere: Staatsgrenze USA–Mexiko · Innere: soziale Segregation in Städten | Grenzanlagen vs. Gated Communities neben Favelas in Brasilien |
+
 **Beispiel:** Gleiche Stärke, andere Folgen: Ein Hurrikan richtet in einer armen Region viel mehr Schaden an als in einer mit stabilen Häusern und Frühwarnung.
 
-### Abfrage-Fragen (13)
+### Abfrage-Fragen (14)
 
 **[e01 · definition]** Nenne die wichtigsten Elemente der naturraeumlichen Grobgliederung Amerikas.
 
@@ -99,6 +107,11 @@ Verwundbarkeit heißt: Wie stark ein Ereignis trifft, hängt von Infrastruktur u
 
 - **Antwort:** Dort grenzen Platten aneinander: Reibung und Aufstieg von Magma führen zu Erdbeben und Vulkanismus (Anden als Faltengebirge).
 - **Erklärung:** Ursache → Prozess → Risiko für Menschen.
+
+**[w8_ge11 · definition]** Nenne je zwei Push- und Pull-Faktoren bei Migration (z. B. Mittelamerika → USA).
+
+- **Antwort:** Push-Faktoren (wegdrückend): Armut, Arbeitslosigkeit, Gewalt/Unsicherheit. Pull-Faktoren (anziehend): höhere Löhne, Sicherheit, bessere Bildungschancen.
+- **Erklärung:** Migration entsteht meist aus dem Zusammenspiel beider Faktoren.
 
 ---
 
@@ -166,9 +179,17 @@ Standortfaktoren erklären, warum Wirtschaftszentren dort liegen, wo sie liegen:
 
 Der HDI misst Lebenserwartung, Bildung und Einkommen – aber keine Umweltbelastung oder Ungleichheit.
 
+#### Sommermonsun vs. Wintermonsun & Wirtschaftsmächte China/Indien
+
+| Jahreszeit / Land | Luftdruck & Windrichtung | Folgen für Klima / Wirtschaft |
+|---|---|---|
+| Sommermonsun (Juni–Sept.) | Tief über erhitztem Asien, Hoch über Indischem Ozean → feuchter SW-Wind | Starke Steigungsregen am Himalaya, Überschwemmungen, Reisanbau! |
+| Wintermonsun (Nov.–März) | Hoch über kaltem Festland, Tief über Ozean → trockener NO-Wind | Trockenzeit in Südasien, kaum Niederschlag |
+| China vs. Indien | China: „Werkbank der Welt“, Küsten-Sonderwirtschaftszonen, alternde Bev. · Indien: IT-Dienstleistungen (Bengaluru), sehr junge Bev. | Starke Stadt-Land-Disparitäten und Umweltbelastung in beiden Ländern |
+
 **Beispiel:** Bengaluru in Indien: gut ausgebildete Arbeitskräfte + internationale Anbindung → IT-Standort.
 
-### Abfrage-Fragen (7)
+### Abfrage-Fragen (8)
 
 **[e10 · definition]** Nenne markante naturraeumliche Elemente Festlandasiens und ihre Lage.
 
@@ -205,6 +226,11 @@ Der HDI misst Lebenserwartung, Bildung und Einkommen – aber keine Umweltbelast
 - **Antwort:** Lebenserwartung, Bildung, Einkommen pro Kopf. Nicht: Umweltbelastung, Ungleichheit, Zufriedenheit.
 - **Erklärung:** Aussagekraft ist deshalb begrenzt.
 
+**[w8_ge10 · warum]** Wie entsteht der regenreiche Sommermonsun in Südasien (Indien)?
+
+- **Antwort:** Im Sommer erhitzt sich das asiatische Festland stark (Tiefdruck), während über dem Indischen Ozean höherer Druck herrscht — feuchte Meeresluft strömt zum Festland und regnet am Himalaya stark ab.
+- **Erklärung:** Im Winter dreht sich das System um (trockener Nordost-Wintermonsun).
+
 ---
 
 ## Russland
@@ -220,6 +246,14 @@ Russland ist ein Vielvölkerstaat mit gewaltiger Ost-West-Ausdehnung: Tundra mit
 Bodenschätze und Tourismus nutzen den Raum, erzeugen aber auch Schäden.
 
 Der Aralsee schrumpfte, weil Zuflüsse für die Baumwollbewässerung abgeleitet wurden – Salz, Staub und Gesundheitsprobleme waren die Folge.
+
+#### Vegetations- und Klimazonen Russlands (Nord → Süd)
+
+| Zone | Klima & Boden | Nutzung & Herausforderung |
+|---|---|---|
+| Tundra (Norden) | Polar/subpolar, Dauerfrostboden (Permafrost), moos-/flechtenreich | Kaum Ackerbau; Rentiernomadismus, Erdöl/Erdgas |
+| Taiga (Mitte) | Kaltgemäßigt, borealer Nadelwald (größtes Waldgebiet der Erde) | Forstwirtschaft, Rohstoffe; Auftauen des Permafrosts gefährdet Bauten |
+| Steppe (Süden) | Gemäßigt-kontinental, fruchtbare Schwarzerdeböden | Intensiver Getreideanbau („Kornkammer“) |
 
 **Beispiel:** Ursache (Flussumleitung) → Prozess (weniger Wasser, mehr Salz) → Folgen (Fischerei, Gesundheit, Staubstürme).
 

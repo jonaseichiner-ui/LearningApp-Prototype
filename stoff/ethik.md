@@ -30,9 +30,18 @@ Kriterien fuer tragfaehige Sinnangebote: Autonomie, keine Fremd- oder Selbstscha
 
 Kritisch zu pruefen: Sekten, neureligioese Bewegungen, Okkultismus.
 
+#### Ethik Klasse 8: Grundbegriffe, Werte & Digitale Verantwortung
+
+| Begriff | Definition | Alltagsbeispiel |
+|---|---|---|
+| Goldene Regel | Behandle andere so, wie du selbst behandelt werden möchtest | Kein Cybermobbing, respektvoller Umgang im Klassenchat |
+| Menschenwürde (Art. 1 GG) | Jeder Mensch hat unantastbaren Wert — unabhängig von Leistung/Herkunft | Schutz vor Diskriminierung und Ausgrenzung |
+| Gewissen vs. Norm | Gewissen = innere moralische Instanz · Norm = gesellschaftliche Verhaltensregel | Zivilcourage zeigen, auch wenn die Gruppe schweigt |
+| Konsum & Nachhaltigkeit | Folgen eigener Kaufentscheidungen für Umwelt und Arbeiter abwägen | Reparieren, Fair-Trade-Siegel prüfen, bewusster Medienkonsum |
+
 **Beispiel:** Ein Sinnangebot, das totale Unterordnung verlangt, scheitert am Kriterium Autonomie.
 
-### Abfrage-Fragen (2)
+### Abfrage-Fragen (3)
 
 **[et01 · definition]** Nenne zwei Kriterien für tragfähige Sinnangebote.
 
@@ -43,6 +52,11 @@ Kritisch zu pruefen: Sekten, neureligioese Bewegungen, Okkultismus.
 
 - **Antwort:** Bedürfnisse sind hierarchisch geordnet: physiologische Grundbedürfnisse, Sicherheit, soziale Bindung, Anerkennung, Selbstverwirklichung.
 - **Erklärung:** Höhere Bedürfnisse werden erst relevant, wenn untere weitgehend erfüllt sind.
+
+**[w8_et11 · merksatz]** Was besagt die Goldene Regel, und wie hängt sie mit der Menschenwürde zusammen?
+
+- **Antwort:** „Behandle andere so, wie du selbst behandelt werden möchtest“ — sie fordert gegenseitige Achtung und Perspektivwechsel im Sinne der unantastbaren Menschenwürde.
+- **Erklärung:** Grundprinzip vieler Kulturen und Religionen.
 
 ---
 

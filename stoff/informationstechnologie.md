@@ -30,6 +30,16 @@ Variablen haben einen Bezeichner und einen Wert; Operatoren sind Rechen- und Ver
 
 Eingabeereignisse (Benutzereingabe, Sensorwert) und Ausgabeereignisse (Bild, Ton) steuern den Ablauf.
 
+#### Algorithmen: Kontrollstrukturen, Datentypen & Logik (IT 8)
+
+| Konstrukt | Bedeutung | Beispiel / Code-Muster |
+|---|---|---|
+| Sequenz | Anweisungen werden exakt nacheinander ausgeführt | Eingabe → Berechnung → Ausgabe (EVA) |
+| Verzweigung (if / else) | Entscheidung anhand einer Bedingung (wahr/falsch) | wenn punkt >= 50 dann „bestanden“ sonst „üben“ |
+| Zählschleife (for) | Wiederholt eine bekannte Anzahl an Durchläufen | für i von 1 bis 10 wiederhole … |
+| Bedingte Schleife (while) | Läuft, solange Bedingung wahr ist (kopfgesteuert) | solange rest > 0 wiederhole … |
+| Logische Operatoren | AND (beides wahr) · OR (mind. eins wahr) · NOT (kehrt um) | alter >= 14 AND einwilligung == true |
+
 **Beispiel:** Wenn Temperatur > 30, dann Luefter an, sonst aus – eine zweiseitige Auswahl.
 
 ### Abfrage-Fragen (3)
@@ -90,9 +100,19 @@ Funktionen: SUMME, MITTELWERT, MIN, MAX, WENN. Aus Daten werden passende Diagram
 
 Typischer Fehler: Zahlen als Text, falscher Bezug beim Kopieren.
 
+#### Tabellenkalkulation: Zellbezüge & Kernfunktionen
+
+| Formel / Bezug | Wirkung beim Kopieren / Berechnung | Beispiel |
+|---|---|---|
+| Relativer Bezug (A1) | Passt Zeile und Spalte beim Herunter-/Seitwärtsziehen an | =B2*C2 in Zeile 3 wird =B3*C3 |
+| Absoluter Bezug ($A$1) | Bleibt beim Kopieren exakt fest (Spalte & Zeile fixiert) | =B2*$E$1 (z. B. fester MwSt-Satz 19 %) |
+| SUMME / MITTELWERT | Addiert Bereich / berechnet Durchschnitt | =SUMME(B2:B10) · =MITTELWERT(B2:B10) |
+| WENN-Funktion | =WENN(Bedingung; DannWert; SonstWert) | =WENN(C2>=50; "Bestanden"; "Noch üben") |
+| ZÄHLENWENN / ANZAHL | Zählt Zellen mit Bedingung / zählt Zahlen im Bereich | =ZÄHLENWENN(D2:D20; "Lücke") |
+
 **Beispiel:** =SUMME(B2:B10) in B11; kopiert nach C11 wird daraus =SUMME(C2:C10).
 
-### Abfrage-Fragen (2)
+### Abfrage-Fragen (4)
 
 **[it03 · rechnen]** Was passiert beim Kopieren von =SUMME(B2:B10) von B11 nach C11?
 
@@ -103,6 +123,16 @@ Typischer Fehler: Zahlen als Text, falscher Bezug beim Kopieren.
 
 - **Antwort:** Weil sie als Text gespeichert sind (z. B. mit Apostroph, Leerzeichen oder falschem Zahlenformat).
 - **Erklärung:** Zellformat prüfen und ggf. in Zahl umwandeln.
+
+**[w8_it10 · anwendung]** Wann verwendet man in Excel/Calc einen absoluten Zellbezug wie $B$1 statt B1?
+
+- **Antwort:** Wenn sich eine Zelle (z. B. fester Steuersatz oder Wechselkurs) beim Kopieren der Formel in andere Zeilen oder Spalten NICHT mitverschieben darf.
+- **Erklärung:** Das $-Zeichen fixiert Spalte und/oder Zeile.
+
+**[w8_it11 · anwendung]** Was berechnet die Formel =WENN(B2>=50; "OK"; "Üben")?
+
+- **Antwort:** Sie prüft, ob der Wert in B2 mindestens 50 beträgt; falls ja, gibt sie „OK“ aus, sonst „Üben“.
+- **Erklärung:** Aufbau: =WENN(Prüfung; Dann_Wert; Sonst_Wert).
 
 ---
 
@@ -120,14 +150,28 @@ Personenbezogene Daten (z. B. Fotos) duerfen nicht ohne Rechtsgrundlage weiterge
 
 Quellen kritisch pruefen: Urheber, Aktualitaet, Absicht, Belege.
 
+#### Datennetze & IT-Sicherheit (IT 8)
+
+| Begriff | Aufgabe / Bedeutung | Schutz / Praxis |
+|---|---|---|
+| IP-Adresse & DNS | IP = eindeutige Netzadresse · DNS übersetzt Domain (z. B. schule.de) in IP | Ohne DNS müsste man Zahlenkolonnen tippen |
+| Switch vs. Router | Switch verbindet Geräte im lokalen LAN · Router verbindet verschiedene Netze (LAN ↔ Internet) | Heimrouter enthält oft Switch + WLAN-Access-Point |
+| HTTPS & Verschlüsselung | Verschlüsselt Übertragung zwischen Browser und Server (TLS) | Schützt Passwörter in öffentlichen WLANs |
+| Phishing & 2FA | Gefälschte Mails/Seiten zum Datendiebstahl · 2FA = zweiter Faktor zusätzlich zum Passwort | Absender & URL prüfen, niemals Passwort weitergeben |
+
 **Beispiel:** Ein Foto enthaelt oft Standortdaten – das ist mehr als nur ein Bild.
 
-### Abfrage-Fragen (1)
+### Abfrage-Fragen (2)
 
 **[it05 · definition]** Was sind personenbezogene Daten?
 
 - **Antwort:** Alle Informationen, die sich auf eine identifizierbare Person beziehen – Name, Foto, Standort, IP-Adresse.
 - **Erklärung:** Für Fotos anderer brauchst du deren Einwilligung.
+
+**[w8_it12 · definition]** Welche Aufgabe hat DNS (Domain Name System) im Internet?
+
+- **Antwort:** DNS übersetzt für Menschen lesbare Domainnamen (z. B. wikipedia.org) in numerische IP-Adressen.
+- **Erklärung:** So finden Router den richtigen Zielserver.
 
 ---
 

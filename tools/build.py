@@ -28,6 +28,7 @@ import stoff3            # noqa: E402
 import stoff4            # noqa: E402
 import stoff5            # noqa: E402
 import stoff6_englisch   # noqa: E402
+import stoff7_vorrueckung  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -69,8 +70,13 @@ def alle_themen(fid, themen_basis):
         if t["id"] not in gesehen:
             gesehen.add(t["id"])
             tc = dict(t)
+            tbls = list(t.get("tabellen", []))
             if t["id"] in stoff6_englisch.TABELLEN_EXTRA:
-                tc["tabellen"] = list(t.get("tabellen", [])) + stoff6_englisch.TABELLEN_EXTRA[t["id"]]
+                tbls += stoff6_englisch.TABELLEN_EXTRA[t["id"]]
+            if t["id"] in stoff7_vorrueckung.TABELLEN_VORRUECKUNG:
+                tbls += stoff7_vorrueckung.TABELLEN_VORRUECKUNG[t["id"]]
+            if tbls:
+                tc["tabellen"] = tbls
             out.append(tc)
     return out
 
@@ -118,9 +124,14 @@ def fach_daten(f):
         kk["thema"] = themen_titel.get(kk["topic"], kk["unterthema"])
         karten_liste.append(kk)
 
-    # 2) Additional cards from stoff2, stoff3, stoff4, stoff5, stoff6_englisch (thema field holds the topic ID)
+    # 2) Additional cards from stoff2, stoff3, stoff4, stoff5, stoff6_englisch, stoff7_vorrueckung
     en_extra = {"englisch": stoff6_englisch.KARTEN_ENGLISCH}
-    for quelle in (stoff2.EXTRA, stoff3.KARTEN_EXTRA, stoff4.KARTEN_ZUSATZ, stoff5.KARTEN_AUSBAU, en_extra):
+    vorr_extra = {}
+    for k in stoff7_vorrueckung.KARTEN_VORRUECKUNG:
+        tid = k["thema"]
+        if tid in themen_ids:
+            vorr_extra.setdefault(f["id"], []).append(k)
+    for quelle in (stoff2.EXTRA, stoff3.KARTEN_EXTRA, stoff4.KARTEN_ZUSATZ, stoff5.KARTEN_AUSBAU, en_extra, vorr_extra):
         for k in quelle.get(f["id"], []):
             kk = dict(k)
             kk["topic"] = kk.get("thema", "")
@@ -186,6 +197,13 @@ def stoff_modul(f):
         ]
         for absatz in t["text"].split("\n"):
             zeilen += [absatz, ""]
+        for tbl in t.get("tabellen", []):
+            zeilen += ["#### %s" % tbl["titel"], ""]
+            zeilen.append("| " + " | ".join(tbl["spalten"]) + " |")
+            zeilen.append("|" + "|".join("---" for _ in tbl["spalten"]) + "|")
+            for r in tbl["zeilen"]:
+                zeilen.append("| " + " | ".join(r) + " |")
+            zeilen.append("")
         zeilen += ["**Beispiel:** %s" % t["beispiel"], "", "### Abfrage-Fragen (%d)" % len(ks), ""]
         for k in ks:
             zeilen += [
@@ -241,7 +259,6 @@ def main():
 
     for f in daten["faecher"]:
         schreibe("stoff/%s.md" % f["id"], stoff_modul(f))
-    # stoff/physik-thermodynamik.md is preserved separately as an extended exam-prep guide
     schreibe("docs/stoff-uebersicht.md", uebersicht(daten) + "\n")
 
     with open(os.path.join(ROOT, "app.template.html"), encoding="utf-8") as fh:
