@@ -27,6 +27,7 @@ import stoff2            # noqa: E402
 import stoff3            # noqa: E402
 import stoff4            # noqa: E402
 import stoff5            # noqa: E402
+import stoff6_englisch   # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -54,18 +55,23 @@ def alle_quellen(fid):
 
 
 def alle_themen(fid, themen_basis):
-    """Merge topics from stoff2 + stoff4 + stoff5 (core subjects) or stoff3 (additional subjects)."""
+    """Merge topics from stoff2 + stoff4 + stoff5 + stoff6_englisch (or stoff3)."""
     out = []
     gesehen = set()
+    extra_en = stoff6_englisch.THEMEN_ENGLISCH if fid == "englisch" else []
     for t in (
         themen_basis
         + stoff4.THEMEN_ZUSATZ.get(fid, [])
         + stoff3.THEMEN_EXTRA.get(fid, [])
         + stoff5.THEMEN_AUSBAU.get(fid, [])
+        + extra_en
     ):
         if t["id"] not in gesehen:
             gesehen.add(t["id"])
-            out.append(t)
+            tc = dict(t)
+            if t["id"] in stoff6_englisch.TABELLEN_EXTRA:
+                tc["tabellen"] = list(t.get("tabellen", [])) + stoff6_englisch.TABELLEN_EXTRA[t["id"]]
+            out.append(tc)
     return out
 
 
@@ -112,8 +118,9 @@ def fach_daten(f):
         kk["thema"] = themen_titel.get(kk["topic"], kk["unterthema"])
         karten_liste.append(kk)
 
-    # 2) Additional cards from stoff2, stoff3, stoff4, stoff5 (thema field holds the topic ID)
-    for quelle in (stoff2.EXTRA, stoff3.KARTEN_EXTRA, stoff4.KARTEN_ZUSATZ, stoff5.KARTEN_AUSBAU):
+    # 2) Additional cards from stoff2, stoff3, stoff4, stoff5, stoff6_englisch (thema field holds the topic ID)
+    en_extra = {"englisch": stoff6_englisch.KARTEN_ENGLISCH}
+    for quelle in (stoff2.EXTRA, stoff3.KARTEN_EXTRA, stoff4.KARTEN_ZUSATZ, stoff5.KARTEN_AUSBAU, en_extra):
         for k in quelle.get(f["id"], []):
             kk = dict(k)
             kk["topic"] = kk.get("thema", "")

@@ -211,22 +211,54 @@
   .journal-eintrag:last-child{border-bottom:0}
   .journal-eintrag .zeit{color:var(--dim);font-size:11px;font-weight:700;white-space:nowrap;width:110px;flex:none}
   .kbd{display:inline-block;font-size:10px;font-weight:700;padding:1px 5px;border-radius:4px;border:1px solid var(--rand2);background:var(--karte);color:var(--muted);margin-left:4px;vertical-align:middle}
+  .tbl-wrap{overflow-x:auto;margin-top:14px;border:1px solid var(--rand);border-radius:10px;background:var(--karte)}
+  .ref-tbl{width:100%;border-collapse:collapse;font-size:13px;min-width:440px}
+  .ref-tbl caption{text-align:left;font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:.7px;color:var(--tuerk);
+    padding:10px 14px;background:var(--sanft);border-bottom:1px solid var(--rand)}
+  .ref-tbl th,.ref-tbl td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--rand);vertical-align:top}
+  .ref-tbl th{font-size:11px;font-weight:700;color:var(--muted);background:var(--sanft);text-transform:uppercase;letter-spacing:.4px}
+  .ref-tbl tr:last-child td{border-bottom:0}
+  .mob-menu-btn{display:none;align-items:center;gap:6px;background:var(--sanft);color:var(--text);border:1px solid var(--rand2);
+    border-radius:8px;padding:7px 11px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;min-height:38px}
+  .backdrop{display:none}
+  .mob-bar{display:none}
   footer{max-width:1100px;margin:0 auto;padding:0 28px 36px;color:var(--dim);font-size:11px}
   @media(max-width:900px){
-    .shell{display:block}.side{width:100%;height:auto;position:static;border-right:0;border-bottom:1px solid var(--rand)}
-    .side-scroll{max-height:260px}.topbar{padding:11px 16px}main{padding:18px 14px 60px}
-    .grid,.grid2{grid-template-columns:1fr}.stats{font-size:11px;gap:9px}.kbd{display:none}
+    .shell{display:block}
+    .side{position:fixed;top:0;left:0;bottom:0;width:min(86vw,310px);z-index:40;transform:translateX(-105%);
+      transition:transform .22s ease;border-right:1px solid var(--rand);box-shadow:0 16px 40px rgba(0,0,0,.5)}
+    .side.offen{transform:translateX(0)}
+    .backdrop.offen{display:block;position:fixed;inset:0;background:rgba(0,0,0,.58);z-index:35;backdrop-filter:blur(2px)}
+    .mob-menu-btn{display:inline-flex}
+    .topbar{padding:10px 14px;gap:10px}
+    .crumb{font-size:12px;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+    .stats{font-size:11px;gap:8px}
+    main{padding:16px 14px 96px}
+    h1{font-size:22px}
+    .grid,.grid2,.bereich-grid{grid-template-columns:1fr}
+    .pfad{grid-template-columns:repeat(auto-fill,minmax(92px,1fr))}
+    .btn,.option,.navitem,.chip,.step-pill{min-height:42px}
+    textarea,input[type=text],select,.side input{font-size:16px}
+    .kbd{display:none}
+    .mob-bar{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:30;
+      background:var(--side);border-top:1px solid var(--rand);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+    .mob-bar button{background:none;border:0;color:var(--muted);font:inherit;font-size:10.5px;font-weight:700;
+      display:flex;flex-direction:column;align-items:center;gap:2px;padding:4px 2px;cursor:pointer}
+    .mob-bar button span{font-size:16px;line-height:1.1}
+    .mob-bar button.aktiv{color:var(--blau)}
+    footer{padding:0 14px 92px}
   }
   @media print{
-    .side,.topbar,footer,.btn,.formate,.coach,.video-ctrl{display:none!important}
+    .side,.topbar,footer,.btn,.formate,.coach,.video-ctrl,.mob-bar,.backdrop{display:none!important}
     .shell{display:block}main{padding:0;max-width:none}.box{box-shadow:none;break-inside:avoid}
     [data-theme="dark"]{--bg:#fff;--karte:#fff;--sanft:#f8fafc;--text:#111;--muted:#444;--rand:#ccc}
   }
 </style>
 </head>
 <body>
+<div class="backdrop" id="backdrop" data-act="menu-close"></div>
 <div class="shell">
-  <aside class="side">
+  <aside class="side" id="sidebar">
     <div class="brand">
       <svg width="32" height="32" viewBox="0 0 40 40" aria-hidden="true">
         <rect x="3" y="8" width="34" height="27" rx="9" fill="#3d7ef0"/>
@@ -261,6 +293,7 @@
 
   <div class="content">
     <div class="topbar">
+      <button class="mob-menu-btn" id="menu-btn" data-act="menu-toggle" aria-label="Menü und Fächer öffnen">☰ Fächer</button>
       <div class="crumb" id="crumb"></div>
       <div class="stats">
         <span>🔥 <b id="kopf-tage">0</b> Tage</span>
@@ -271,6 +304,13 @@
     <main id="app"></main>
   </div>
 </div>
+<nav class="mob-bar" id="mob-bar" aria-label="Schnellnavigation">
+  <button data-act="nav" data-view="heute"><span>▦</span>Heute</button>
+  <button data-act="nav" data-view="lernen"><span>▤</span>Fächer</button>
+  <button data-act="nav" data-view="luecken"><span>◎</span>Lücken</button>
+  <button data-act="nav" data-view="probe"><span>✎</span>Probe</button>
+  <button data-act="nav" data-view="daten"><span>⚙</span>Daten</button>
+</nav>
 <footer>Alle Lerndaten bleiben lokal in diesem Browser (localStorage). Unter „Daten" kannst du jederzeit ein JSON-Backup sichern oder übertragen.</footer>
 
 <script id="stoff-data" type="application/json">{{STOFF_JSON}}</script>
@@ -375,7 +415,7 @@ function bauQueue(n,fid,tid){
 }
 
 /* ===================== Zustand ===================== */
-let view='heute', fachId=null, bereichId=null, themaId=null, suchbegriff='', fachSuch='', resetSicher=false, bildDaten='';
+let view='heute', fachId=null, bereichId=null, themaId=null, suchbegriff='', fachSuch='', resetSicher=false, bildDaten='', menuOpen=false;
 let sess=null, probe=null;
 const BEREICHE=[
  {id:'heute',name:'Heute',ico:'▦'},{id:'lernen',name:'Fächer & Themen',ico:'▤'},
@@ -387,7 +427,7 @@ function stopVideo(){
   vidPlaying=false;
   if(vidTimer&&typeof clearTimeout==='function'){ clearTimeout(vidTimer); vidTimer=null; }
 }
-function setView(v){ stopVideo(); vidStep=0; view=v; meldung=''; resetSicher=false; render(); window.scrollTo(0,0); }
+function setView(v){ stopVideo(); vidStep=0; menuOpen=false; view=v; meldung=''; resetSicher=false; render(); window.scrollTo(0,0); }
 function sage(t){ meldung=t; render(); }
 
 /* ===================== Maskottchen, Mini-Erklärvideo & Hochwertige SVGs ===================== */
@@ -732,6 +772,17 @@ function renderNav(){
   document.getElementById('theme-toggle').textContent='Design: '+(S.theme==='dark'?'Dunkel':'Hell');
   document.body.classList.toggle('bewegung-aus',!S.bewegung);
   if(document.documentElement&&document.documentElement.setAttribute) document.documentElement.setAttribute('data-theme',S.theme||'dark');
+  const sb=document.getElementById('sidebar'), bd=document.getElementById('backdrop');
+  if(sb&&sb.classList) sb.classList.toggle('offen',menuOpen);
+  if(bd&&bd.classList) bd.classList.toggle('offen',menuOpen);
+  const mb=document.getElementById('mob-bar');
+  if(mb&&mb.querySelectorAll){
+    mb.querySelectorAll('button[data-view]').forEach(function(btn){
+      const bv=btn.dataset.view;
+      const akt=(view===bv)||(bv==='lernen'&&(view==='bereich'||view==='thema'||view==='suche'))||(bv==='probe'&&view.indexOf('probe')===0);
+      if(btn.classList) btn.classList.toggle('aktiv',akt);
+    });
+  }
 
   const crumb=document.getElementById('crumb');
   let c='<b>Übersicht</b>';
@@ -854,6 +905,15 @@ function themenListe(fid,q){
       '<span class="status '+zustand+'">'+label+'</span></div>';
   }).join('');
 }
+function renderTabellen(t){
+  if(!t||!Array.isArray(t.tabellen)||!t.tabellen.length) return '';
+  return t.tabellen.map(function(tbl){
+    return '<div class="tbl-wrap"><table class="ref-tbl"><caption>'+esc(tbl.titel)+'</caption>'+
+      '<thead><tr>'+tbl.spalten.map(function(sp){return '<th>'+esc(sp)+'</th>';}).join('')+'</tr></thead>'+
+      '<tbody>'+tbl.zeilen.map(function(z){return '<tr>'+z.map(function(c){return '<td>'+esc(c)+'</td>';}).join('')+'</tr>';}).join('')+'</tbody>'+
+      '</table></div>';
+  }).join('');
+}
 function renderThema(){
   const f=fach(fachId), t=thema(fachId,themaId);
   if(!f||!t) return '<p>Thema nicht gefunden.</p>';
@@ -872,6 +932,7 @@ function renderThema(){
     '<p class="muted"><b>Lernziel:</b> '+esc(t.lernziel)+' · ca. '+t.dauer+' Min · Niveau '+t.niveau+'/3 · '+ks.length+' Fragen</p>';
   html+='<div class="box" style="margin-top:16px"><h2>Kurz erklärt · Video &amp; Lesetext</h2>'+renderErklaerVideo(t);
   html+='<div class="lerntext"><h3>Ausführlicher Lesetext</h3>'+formatLerntext(t.text)+'</div>';
+  html+=renderTabellen(t);
   html+='<div class="beispiel" style="margin-top:14px"><b>Beispiel:</b> '+esc(t.beispiel)+'</div>';
   html+='<p class="klein muted" style="margin-top:12px">Einmal aufmerksam lesen &amp; Video durchklicken reicht. Danach wird ohne Blick abgefragt.</p></div>';
   html+='<div class="box"><div class="reihe" style="justify-content:space-between"><h2 style="margin:0">Fragen zu diesem Thema</h2>'+
@@ -1354,6 +1415,8 @@ document.addEventListener('click',function(ev){
     case 'bereich': fachId=el.dataset.fach; bereichId=el.dataset.bid; setView('bereich'); break;
     case 'thema': fachId=el.dataset.fach; themaId=el.dataset.tid; setView('thema'); break;
     case 'suche': setView('suche'); break;
+    case 'menu-toggle': menuOpen=!menuOpen; renderNav(); break;
+    case 'menu-close': menuOpen=false; renderNav(); break;
     case 'bewegung': S.bewegung=!S.bewegung; speichern(S); render(); break;
     case 'theme': S.theme=(S.theme==='dark'?'light':'dark'); speichern(S); render(); break;
     case 'wpfg-toggle': S.nurWpfg1=!S.nurWpfg1; speichern(S); render(); break;

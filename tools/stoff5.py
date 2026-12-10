@@ -392,16 +392,22 @@ BEREICHE_MAP = {
     ],
     "englisch": [
         {
+            "id": "en-tenses",
+            "titel": "Alle Zeitformen (+ / − / ? / Signalwörter)",
+            "beschreibung": "Simple Present & Progressive, Simple Past & Progressive (+ unregelmäßige Verben), Present/Past Perfect (since/for) & Future Tenses.",
+            "topics": ["en-tenses-present", "en-tenses-past", "en-tenses-perfect", "en-tenses-future"],
+        },
+        {
             "id": "en-gr",
-            "titel": "Grammar: Passiv, If-Clauses, Pronomen & Fragen",
-            "beschreibung": "Passive & Personal Passive, If-Clauses Typ 3, Reflexive/Each Other, Verbs with two objects & Subject/Object Questions.",
-            "topics": ["en-grammatik", "en-if3", "en-pronomen", "en-fragen"],
+            "titel": "Grammatik: Passiv, Modals, If-Clauses, Pronomen & Fragen",
+            "beschreibung": "Passive Voice (alle Zeiten) & Personal Passive, Modals & Ersatzformen, If-Clauses Typ 0–3, Reflexive/Each Other & Questions.",
+            "topics": ["en-passive", "en-modals", "en-if3", "en-pronomen", "en-fragen", "en-grammatik"],
         },
         {
             "id": "en-voc",
-            "titel": "Wortschatz & AE vs. BE",
-            "beschreibung": "Unterschiede zwischen American & British English, Wortbildung, Phrasal Verbs und Verbkonstruktionen.",
-            "topics": ["en-aebe"],
+            "titel": "Wortschatz: Phrasal Verbs, Linking Words & AE vs. BE",
+            "beschreibung": "Phrasal Verbs, Verb + to-infinitive/-ing, Linking Words, Wortbildung und American vs. British English.",
+            "topics": ["en-vokabel-bausteine", "en-aebe"],
         },
         {
             "id": "en-land",
