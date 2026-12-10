@@ -516,9 +516,17 @@ Himmelsphänomene: Tag/Nacht, Jahreszeiten, Mondphasen, Finsternisse; Orientieru
 
 Sterntypen und Entwicklung der Milchstraße; Raumfahrt lieferte neue empirische Belege.
 
+#### Weltbilder & Aufbau unseres Sonnensystems (Wahlbereich 4.1)
+
+| Thema | Merkmale | Vertreter / Fakten |
+|---|---|---|
+| Geozentrisch vs. Heliozentrisch | Geozentrisch: Erde im Mittelpunkt · Heliozentrisch: Sonne im Mittelpunkt | Ptolemäus vs. Kopernikus, Galilei, Kepler (Ellipsenbahnen) |
+| Sonnensystem | 4 innere Gesteinsplaneten + 4 äußere Gas-/Eisriesen + Monde/Kometen | Merkur, Venus, Erde, Mars | Jupiter, Saturn, Uranus, Neptun |
+| Milchstraße & Weltall | Spiralgalaxie mit > 100 Mrd. Sternen | Sterne entstehen aus Gaswolken (Kernfusion H → He) |
+
 **Beispiel:** Mondphasen entstehen durch die wechselnde Beleuchtung, nicht durch den Erdschatten (das wäre eine Finsternis).
 
-### Abfrage-Fragen (2)
+### Abfrage-Fragen (3)
 
 **[p54 · definition]** Unterscheide geozentrisches und heliozentrisches Weltbild.
 
@@ -529,6 +537,11 @@ Sterntypen und Entwicklung der Milchstraße; Raumfahrt lieferte neue empirische 
 
 - **Antwort:** Mondphasen entstehen durch die wechselnd sichtbare beleuchtete Hälfte des Mondes; der Erdschatten erzeugt eine Mondfinsternis.
 - **Erklärung:** Zwei verschiedene Phänomene, die oft verwechselt werden.
+
+**[k8_ph02 · definition]** Worin unterscheiden sich geozentrisches und heliozentrisches Weltbild?
+
+- **Antwort:** Im geozentrischen Weltbild (Ptolemäus) steht die Erde im Zentrum; im heliozentrischen Weltbild (Kopernikus, Galilei, Kepler) kreisen die Planeten um die Sonne.
+- **Erklärung:** Unser Sonnensystem hat 4 innere Gesteins- und 4 äußere Gas-/Eisriesen.
 
 ---
 
@@ -546,9 +559,18 @@ Frequenz (in Hertz) bestimmt die Tonhöhe, Amplitude die Lautstärke; Schallpege
 
 Sender-Empfänger-Modell: Quelle → Medium → Ohr/Mikrofon. Anwendungen: Ultraschall, Sonar, Doppler-Effekt; Lärmschutz und Hörbereich des Menschen.
 
+#### Akustik: Schallausbreitung, Frequenz, Amplitude & Schutz (Wahlbereich 4.2)
+
+| Größe / Begriff | Bedeutung & Werte | Alltag & Phänomen |
+|---|---|---|
+| Frequenz f & Tonhöhe | Schwingungen pro Sekunde in Hertz (Hz) · Je höher f, desto höher der Ton | Hörbereich Mensch: ~20 Hz bis 20 000 Hz (> 20 kHz = Ultraschall) |
+| Amplitude & Lautstärke | Schwingungsweite bestimmt Schalldruckpegel in Dezibel (dB) | Ab ~85 dB dauerhaft Gehörschäden (Gehörschutz, Ruhezeiten!) |
+| Schallgeschwindigkeit | Braucht Medium (im Vakuum KEIN Schall!): Luft ~343 m/s · Wasser ~1500 m/s · Stahl ~5000 m/s | Blitz & Donner (3 s Abstand ≈ 1 km); Sonar / Fledermaus-Echo |
+| Doppler-Effekt | Bewegte Schallquelle staucht Wellen vorn (höher) und dehnt hinten (tiefer) | Vorbeifahrendes Martinshorn: erst höher, dann tiefer |
+
 **Beispiel:** Je schneller die Schwingung, desto höher der Ton; je größer der Ausschlag, desto lauter.
 
-### Abfrage-Fragen (3)
+### Abfrage-Fragen (4)
 
 **[p56 · definition]** Wodurch unterscheiden sich Tonhöhe und Lautstärke physikalisch?
 
@@ -564,6 +586,11 @@ Sender-Empfänger-Modell: Quelle → Medium → Ohr/Mikrofon. Anwendungen: Ultra
 
 - **Antwort:** Schallquelle (Sender) → schwingendes Medium → Ohr/Mikrofon (Empfänger).
 - **Erklärung:** Anwendungen: Ultraschallbildgebung, Sonar, Doppler-Effekt.
+
+**[k8_ph01 · definition]** Welche Größe bestimmt bei Schall die Tonhöhe und welche die Lautstärke?
+
+- **Antwort:** Die Frequenz f (in Hertz, Hz) bestimmt die Tonhöhe; die Amplitude (Schwingungsweite, gemessen als Pegel in dB) bestimmt die Lautstärke.
+- **Erklärung:** Menschlicher Hörbereich ca. 20 Hz bis 20 000 Hz; im Vakuum breitet sich kein Schall aus.
 
 ---
 

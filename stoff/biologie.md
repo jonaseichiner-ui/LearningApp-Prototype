@@ -31,6 +31,14 @@ Hefe- und Schimmelpilze sind eigene Reiche neben Tieren und Pflanzen; Pilze und 
 
 Biotechnologie nutzt das: Hefe vergärt Zucker zu Alkohol und CO₂.
 
+#### Mikroorganismen in Ökosystem & Biotechnologie + Virenvermehrung
+
+| Thema | Ablauf / Rolle | Beispiel |
+|---|---|---|
+| Destruenten (Stoffkreislauf) | Bakterien & Pilze zersetzen totes organisches Material heterotroph zu Mineralstoffen | Kompost, Waldboden (Schließen des Kreislaufs für Pflanzen) |
+| Biotechnologie | Gezielte Nutzung von Enzymen/Stoffwechsel von Hefen & Bakterien | Hefegärung (Brot/Alkohol), Milchsäurebakterien (Joghurt/Sauerkraut), Penicillin |
+| Virenzyklus (lytisch) | 1. Andocken (Schlüssel-Schloss) → 2. Erbgut einschleusen → 3. Wirtszelle baut Viren → 4. Zelle platzt | Erklärt Wirtsspezifität (warum manche Viren nur bestimmte Zellen befallen) |
+
 **Beispiel:** Brot geht auf, weil Hefe Zucker abbaut und dabei Kohlenstoffdioxid entsteht.
 
 ### Abfrage-Fragen (7)
@@ -308,14 +316,28 @@ In der Pubertät verändern sich Körper, Selbstbild und Beziehungen. Geschlecht
 
 Wissen verändert sich: Die Zuordnung der Pilze zu den Reichen der Lebewesen wurde mehrfach korrigiert – ein Beispiel für die Vorläufigkeit naturwissenschaftlicher Erkenntnisse.
 
+#### Eireifezyklus (ca. 28 Tage) & Verhütungsmethoden im Überblick
+
+| Phase / Methode | Hormonelle Steuerung / Wirkprinzip | Wichtiger Hinweis |
+|---|---|---|
+| Menstruation (Tag 1–5) | Abstoßung der alten Gebärmutterschleimhaut | Neuer Zyklus beginnt am 1. Blutungstag |
+| Follikelphase & Eisprung (~14) | FSH/Östrogen bauen auf; LH-Peak löst Eisprung aus | Befruchtung ~24 h nach Eisprung möglich (Spermien leben 3–5 Tage!) |
+| Gelbkörperphase (Tag 15–28) | Progesteron bereitet Einnistung vor | Ohne Befruchtung sinken Hormone → neue Blutung |
+| Kondom / Pille / Spirale | Barriere / hemmt Eisprung / verhindert Einnistung | Nur das Kondom schützt auch vor HIV & STIs! |
+
 **Beispiel:** Genauen Umfang dieses Themas immer mit dem eigenen Schulbuch und dem Unterricht abgleichen.
 
-### Abfrage-Fragen (1)
+### Abfrage-Fragen (2)
 
 **[b18 · definition]** Was beeinflusst Geschlechterrollen und die eigene Identitaet?
 
 - **Antwort:** Biologische Gegebenheiten, aber auch Erziehung, Kultur, Medien und soziale Erwartungen; in der Pubertaet veraendern sich Koerper und Selbstbild.
 - **Erklärung:** Thema aus Lernbereich 4 – genauen Umfang immer mit dem eigenen Schulbuch bzw. Unterricht abgleichen.
+
+**[k8_bi01 · merksatz]** Welches Verhütungsmittel schützt als einziges Alltagsmittel sowohl vor Schwangerschaft als auch vor HIV/STIs, und wann findet im 28-Tage-Zyklus meist der Eisprung statt?
+
+- **Antwort:** Das Kondom (Barrieremethode); der Eisprung findet etwa um den 14. Zyklustag statt (gesteuert durch LH/FSH).
+- **Erklärung:** Die Pille verhindert durch Hormone den Eisprung, schützt aber nicht vor Infektionen.
 
 ---
 
@@ -333,9 +355,18 @@ Belege: Fossilien, Mosaikformen, rudimentäre Organe, homologe Organe (gleicher 
 
 Stammbaum der Lebewesen zeigt Verwandtschaft; der Mensch gehört zu den Primaten. Wissen ist vorläufig – Modelle werden korrigiert.
 
+#### Evolution: Mechanismen, Belege & Menschwerdung
+
+| Begriff / Beleg | Erklärung | Beispiel |
+|---|---|---|
+| Darwin: Mutation & Selektion | Zufällige Mutation → Vielfalt → Umwelt wählt besser Angepasste (höherer Fortpflanzungserfolg) | Birkenspanner auf dunklen vs. hellen Baumstämmen |
+| Mosaikformen & Fossilien | Zeigen Merkmale zweier Tierklassen zugleich (Übergangsform) | Archaeopteryx (Reptil: Zähne/Schwanzwirbel + Vogel: Federn) |
+| Homologie vs. Analogie | Homolog: gleicher Grundbauplan (gemeinsamer Vorfahre) · Analog: gleiche Funktion, versch. Bauplan | Homolog: Menschenarm / Walflosse · Analog: Maulwurf- vs. Maulwurfsgrillen-Grabbein |
+| Rudimentäre Organe & Mensch | Zurückgebildete Merkmale ohne alte Hauptfunktion · Mensch & Menschenaffen verwandt | Steißbein, Blinddarmfortsatz · Aufrechter Gang, Gehirnwachstum, Werkzeug, Sprache |
+
 **Beispiel:** Vorderflosse des Wals und Arm des Menschen: homolog – gleicher Grundbau, andere Funktion.
 
-### Abfrage-Fragen (5)
+### Abfrage-Fragen (7)
 
 **[b29 · definition]** Was sind Mutation und Selektion?
 
@@ -361,5 +392,15 @@ Stammbaum der Lebewesen zeigt Verwandtschaft; der Mensch gehört zu den Primaten
 
 - **Antwort:** Er gehört zu den Primaten und ist mit den Menschenaffen verwandt; Fossilien und genetische Belege zeigen die Entwicklung (Gehirn, Sprache, Werkzeug).
 - **Erklärung:** Der heutige Mensch ist eine Momentaufnahme, kein 'Ziel' der Evolution.
+
+**[k8_bi02 · definition]** Erkläre den Unterschied zwischen Homologie und Analogie an je einem Beispiel.
+
+- **Antwort:** Homologe Organe haben denselben Grundbauplan durch gemeinsame Abstammung (z. B. Menschenarm und Walflosse); analoge Organe haben ähnliche Funktion bei verschiedenem Grundbauplan (z. B. Grabbein Maulwurf vs. Maulwurfsgrille).
+- **Erklärung:** Mosaikformen wie der Archaeopteryx belegen Übergänge zwischen Tierklassen.
+
+**[k8_bi03 · definition]** Wie erklärt Darwins Evolutionstheorie die Entwicklung neuer Arten?
+
+- **Antwort:** Durch zufällige Mutationen und Rekombination entstehen vielfältige Nachkommen; durch Selektion setzen sich Individuen mit Vorteilen in ihrer Umwelt häufiger durch und geben ihre Merkmale weiter.
+- **Erklärung:** Keine zielgerichtete Anpassung aus „Wollen“, sondern ungerichtete Variation + Selektion.
 
 ---

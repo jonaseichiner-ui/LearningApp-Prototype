@@ -342,6 +342,14 @@ Bei Karikaturen: Gegenstände beschreiben → Symbole/Übertreibungen benennen �
 
 Eine gute Antwort ist eine Kette: Ursache → Ereignis → kurzfristige Folge → langfristige Folge → Bewertung.
 
+#### Methoden Geschichte 8: Quellenkritik, Karikaturen & Denkmäler
+
+| Quellenart | Analyseschritte | Beispiel aus Klasse 8 |
+|---|---|---|
+| Textquelle | 1. W-Fragen (Urheber, Auftraggeber, Adressat, Zeit) · 2. Inhalt/Absicht · 3. Historischer Kontext & Bewertung | Menschenrechtserklärung 1789, Bismarck-Reden |
+| Karikatur / Historiengemälde | 1. Beschreiben (Figuren, Symbole, Übertreibung) · 2. Deuten (Kritik/Inszenierung) · 3. Urteilen | Proklamation des Kaiserreichs 1871 (Anton von Werner: bewusste Inszenierung!) |
+| Historische Denkmäler | Entstehungszeit & Absicht vs. heutige Sichtweise unterscheiden | Walhalla bei Regensburg, Völkerschlachtdenkmal Leipzig |
+
 **Beispiel:** Datenkette aus dem Kopf zeichnen: 1776 · 1789 · 1806 · 1815 · 1832 · 1848/49 · 1871.
 
 ### Abfrage-Fragen (8)
@@ -401,6 +409,13 @@ Unterschiede: Auslöser eines Krieges und öffentliche Rechtfertigung sind nicht
 Von Kriegszügen der Antike über militärische Auseinandersetzungen des Mittelalters und den Dreißigjährigen Krieg bis zur Technisierung des Kriegs in der Neuzeit: Die Folgen für Soldaten, Zivilbevölkerung und Umwelt werden immer größer.
 
 Begriffe sicher verwenden: Antike, Caesar, Limes, Kreuzzüge, Reformation, Westfälischer Friede, Hegemonie, Nation, Nationalismus.
+
+#### Längsschnitte Geschichte 8: Freiheit & Kriege
+
+| Längsschnitt | Kernfragen & Einsichten | Historische Beispiele |
+|---|---|---|
+| Protest, Aufstand & Revolution | Motivationen für Widerstand gegen rechtliche/soziale Ungleichheit | 1776 USA · 1789 Frankreich · Vormärz & 1848/49 |
+| Kriege & ihre Folgen | Unterschied zwischen wahren Auslösern und öffentlicher Rechtfertigung; irreparable Folgen für Zivilisten & Umwelt | Kreuzzüge, Dreißigjähriger Krieg → Einsatz für friedliche Konfliktlösung |
 
 **Beispiel:** Der Dreißigjährige Krieg traf vor allem die Zivilbevölkerung – durch Hunger, Seuchen und Plünderungen.
 

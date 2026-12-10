@@ -99,9 +99,17 @@ Strategien: Selbstvertrauen staerken (kein staendiger Vergleich), Flow nach Csik
 
 Philosophie (Aristoteles, Fromm) und Weltreligionen deuten Glueck anders als Werbung: Schoenheit, Wohlstand, Erfolg.
 
+#### Glück, Bedürfnispyramide (Maslow) & Jugendschutz (Ethik 8)
+
+| Konzept / Denker | Kernaussage | Alltagsbezug |
+|---|---|---|
+| Maslowsche Bedürfnispyramide | Stufen: 1. Physiologisch → 2. Sicherheit → 3. Sozial → 4. Wertschätzung → 5. Selbstverwirklichung | Untere Stufen sichern zuerst Überleben; Sinn entsteht oben |
+| Flow (Csikszentmihalyi) | Völliges Aufgehen in einer Tätigkeit bei optimaler Herausforderung (weder Langeweile noch Überforderung) | Sport, Musik, Programmieren, kreatives Gestalten |
+| Jugendschutz & Strafmündigkeit | Rechte/Pflichten steigen mit Alter · Strafmündigkeit in Deutschland ab 14 Jahren (§ 19 StGB) | Jugendschutzgesetz regelt Ausgehzeiten, Medien (FSK/USK), Alkohol/Tabak |
+
 **Beispiel:** Flow: Du vergisst die Zeit, weil die Aufgabe genau richtig fordert.
 
-### Abfrage-Fragen (2)
+### Abfrage-Fragen (3)
 
 **[et04 · definition]** Was bedeutet 'Flow' nach Csikszentmihalyi?
 
@@ -112,6 +120,11 @@ Philosophie (Aristoteles, Fromm) und Weltreligionen deuten Glueck anders als Wer
 
 - **Antwort:** Sie verknüpfen Glück mit Konsum, Schönheit oder Status und erzeugen damit neue Unzufriedenheit.
 - **Erklärung:** Philosophische und religiöse Glücksauffassungen setzen dagegen auf Haltung und Beziehungen.
+
+**[k8_et03 · definition]** Was beschreibt Mihaly Csikszentmihalyi mit dem Glückskonzept „Flow“, und ab welchem Alter ist man in Deutschland strafmündig?
+
+- **Antwort:** „Flow“ ist das völlige, glückliche Aufgehen in einer genau passend herausfordernden Tätigkeit; die Strafmündigkeit beginnt in Deutschland mit 14 Jahren (§ 19 StGB).
+- **Erklärung:** Ethik verknüpft Glücksvorstellungen, Werte und Verantwortung im Jugendalter.
 
 ---
 

@@ -30,9 +30,17 @@ Zentrale Einsichten: Rechtfertigung allein aus Gnade, Bedeutung der Bibel (sola 
 
 Folgen: Spaltung in evangelische und katholische Kirche, Bibeluebersetzung und Entwicklung des Hochdeutschen, deutschsprachiger Gottesdienst, Katechismus, Landeskirchen.
 
+#### Reformation (Martin Luther), Ökumene & Diakonie (Ev. Rel. 8)
+
+| Thema | Kernaussagen | Begriffe & Beispiele |
+|---|---|---|
+| 4× „sola“ der Reformation | solus Christus · sola scriptura (Bibel) · sola gratia (Gnade) · sola fide (Glaube) | Kritik an Ablasshandel; Priestertum aller Getauften; Bibelübersetzung |
+| Ökumene („Einheit in Vielfalt“) | Zusammenarbeit der Konfessionen (ev.-luth., kath., orthodox, Freikirchen) | Taizé, YMCA/CVJM, lokale ökumenische Gottesdienste |
+| Diakonie (Nächstenliebe) | Doppelgebot der Liebe (Lk 10,27) & Barmherziger Samariter praktisch gelebt | Wichern, Wilhelm Löhe, Florence Nightingale, Pflege/Beratung heute |
+
 **Beispiel:** Kritisch zu sehen: Luthers Haltung im Bauernkrieg und seine Aeusserungen ueber Juden.
 
-### Abfrage-Fragen (2)
+### Abfrage-Fragen (3)
 
 **[re01 · merksatz]** Nenne drei zentrale reformatorische Einsichten.
 
@@ -43,6 +51,11 @@ Folgen: Spaltung in evangelische und katholische Kirche, Bibeluebersetzung und E
 
 - **Antwort:** Sie machte die Bibel deutschsprachig zugänglich und prägte die Entwicklung des Hochdeutschen.
 - **Erklärung:** Dazu: deutschsprachiger Gottesdienst, Katechismus, Landeskirchen.
+
+**[k8_et01 · definition]** Wofür stehen die vier reformatorischen Prinzipien („solus Christus, sola scriptura, sola gratia, sola fide“) nach Martin Luther?
+
+- **Antwort:** Allein durch Christus, allein durch die Heilige Schrift (Bibel), allein aus Gottes Gnade und allein durch den Glauben wird der Mensch vor Gott gerecht — nicht durch gekaufte Ablassbriefe.
+- **Erklärung:** Dazu gehört das Priestertum aller Getauften.
 
 ---
 

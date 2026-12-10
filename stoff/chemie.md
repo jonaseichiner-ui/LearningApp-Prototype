@@ -150,9 +150,17 @@ Immer Beobachtung UND Schlussfolgerung notieren.
 | Chromatographie | Farbstoffgemische | Unterschiedliche Haftfähigkeit (Stationäre vs. mobile Phase) |
 | Magnetscheidung / Dekantieren | Eisen-Sand / unlösliche Dichteunterschiede | Magnetisierbarkeit / unterschiedliche Dichte |
 
+#### Zusammensetzung der Luft & Linde-Verfahren
+
+| Gas in trockener Luft | Volumenanteil / Siedepunkt | Trennung (Linde-Verfahren) |
+|---|---|---|
+| Stickstoff (N₂) | ca. 78 % · −196 °C | Luft stark abkühlen & verflüssigen, dann fraktionierte Destillation |
+| Sauerstoff (O₂) | ca. 21 % · −183 °C | N₂ siedet zuerst bei −196 °C und entweicht; flüssiges O₂ bleibt zurück |
+| Argon/Edelgase & CO₂ | ca. 0,9 % Ar · ca. 0,04 % CO₂ | CO₂ vorher abtrennen, sonst gefriert es als Trockeneis in den Rohren |
+
 **Beispiel:** Luft wird im Linde-Verfahren verflüssigt und wegen unterschiedlicher Siedetemperaturen fraktioniert destilliert.
 
-### Abfrage-Fragen (7)
+### Abfrage-Fragen (8)
 
 **[c07 · definition]** Wie funktioniert die Glimmspanprobe?
 
@@ -188,6 +196,11 @@ Immer Beobachtung UND Schlussfolgerung notieren.
 
 - **Antwort:** Filtration = Teilchengröße; Destillation = Siedetemperatur; Magnetscheiden = Magnetismus; Extraktion = Löslichkeit.
 - **Erklärung:** Immer die Eigenschaft mitnennen, nicht nur das Verfahren.
+
+**[k8_ch01 · definition]** Aus welchen Hauptbestandteilen besteht trockene Luft, und wie trennt man sie im Linde-Verfahren?
+
+- **Antwort:** Rund 78 % Stickstoff, 21 % Sauerstoff, ~0,9 % Argon/Edelgase und ~0,04 % CO₂; durch Verflüssigung der Luft und anschließende Destillation bei −196 °C (N₂) bzw. −183 °C (O₂).
+- **Erklärung:** Vor der Abkühlung müssen Wasserdampf und CO₂ entfernt werden.
 
 ---
 
@@ -285,9 +298,18 @@ Aktivierungsenergie ist die Energie zum Starten. Exotherm = Energie wird frei, e
 
 Ein Katalysator senkt die Aktivierungsenergie, wird nicht verbraucht und ändert nicht die Reaktionswärme.
 
+#### Synthese, Analyse, Verbrennung, Abgaskat & Explosionen
+
+| Konzept | Erklärung & Formelbeispiel | Besonderheit / Anwendung |
+|---|---|---|
+| Synthese vs. Analyse | Synthese: Elemente → Verbindung (2 H₂ + O₂ → 2 H₂O) · Analyse: Zerlegung (2 H₂O → 2 H₂ + O₂) | Volumenverhältnis H₂ : O₂ bei Wasseranalyse = 2 : 1! |
+| Exotherm vs. Endotherm | Exotherm: Energie wird frei (ΔE < 0) · Endotherm: Energie nötig (ΔE > 0) | Aktivierungsenergie E_A nötig; Katalysator senkt E_A |
+| Vollständige vs. unvollst. Verbr. | Genug O₂ → CO₂ + H₂O · O₂-Mangel → giftiges CO + Ruß (C) | Abgaskatalysator + Partikelfilter senken Schadstoffe |
+| Explosion & Brandschutz | Sehr große Oberfläche (z. B. Mehlstaub) + richtiges Gas-Luft-Gemisch | Gegenmaßnahmen: Brennstoff / O₂ / Zündtemperatur entziehen |
+
 **Beispiel:** Synthese: 2 H₂ + O₂ → 2 H₂O. Analyse ist die Umkehrung.
 
-### Abfrage-Fragen (8)
+### Abfrage-Fragen (10)
 
 **[c17 · definition]** Was ist eine chemische Reaktion auf Teilchenebene?
 
@@ -328,6 +350,16 @@ Ein Katalysator senkt die Aktivierungsenergie, wird nicht verbraucht und ändert
 
 - **Antwort:** n = m / M; M = molare Masse in g/mol (Summe der Atommassen).
 - **Erklärung:** Beispiel: M(H₂O) = 18 g/mol → 36 g = 2 mol.
+
+**[k8_ch04 · rechnen]** Welches Volumenverhältnis von Wasserstoff zu Sauerstoff entsteht bei der Analyse von Wasser (2 H₂O → 2 H₂ + O₂)?
+
+- **Antwort:** 2 : 1 (doppelt so viel Wasserstoffvolumen wie Sauerstoffvolumen).
+- **Erklärung:** Nachweis: Knallgasprobe für H₂, Glimmspanprobe für O₂.
+
+**[k8_ch05 · warum]** Warum sind eine große Oberfläche (z. B. Mehlstaub) und ein Zündfunke im richtigen Mischungsverhältnis explosionsgefährlich?
+
+- **Antwort:** Durch die extrem große Oberfläche können sehr viele Teilchen gleichzeitig schlagartig mit Sauerstoff reagieren — es entsteht schlagartig große Hitze und Gasdruck.
+- **Erklärung:** Vorbeugung: Staub absaugen, Zündquellen vermeiden, lüften.
 
 ---
 
@@ -400,9 +432,17 @@ Im Periodensystem liefert die Ordnungszahl die Protonenzahl; Perioden = Zahl der
 | Elektronenpaarbindung | Nichtmetall + Nichtmetall teilen Elektronenpaare → Moleküle | Niedrige Schmelzpunkte, meist Nichtleiter (H₂O, CO₂, CH₄) |
 | Metallbindung | Metall-Atomrümpfe im Gitter + frei bewegliches Elektronengas | Leiten Strom & Wärme gut, verformbar, metallischer Glanz |
 
+#### Atommodelle (Dalton, Rutherford, Energiestufen, Kugelwolken) & Isotope
+
+| Modell / Begriff | Kernaussage / Aufbau | Was erklärt es? |
+|---|---|---|
+| Rutherford (Kern-Hülle) | Streuversuch an Goldfolie → winziger + Kern (p⁺, n⁰), fast leere − Hülle (e⁻) | Erklärt, warum fast alle Alpha-Teilchen gerade durchfliegen |
+| Energiestufen / Kugelwolken | e⁻ auf Energiestufen (2, 8, …); 1. Stufe 1 KW, 2. Stufe 4 KW (je max. 2 e⁻) | Ionisierungsenergie, Flammenfärbung, PSE-Perioden & Edelgasregel |
+| Isotope | Gleiche Protonenzahl (Ordnungszahl), verschiedene Neutronenzahl | Erklärt nicht-ganzzahlige molare Massen im PSE (z. B. Cl 35,45 g/mol) |
+
 **Beispiel:** Natrium gibt ein Elektron ab (Na⁺), Chlor nimmt eins auf (Cl⁻) – beide erreichen Edelgaskonfiguration.
 
-### Abfrage-Fragen (4)
+### Abfrage-Fragen (6)
 
 **[c38 · definition]** Was zeigte der Rutherfordsche Streuversuch?
 
@@ -423,6 +463,16 @@ Im Periodensystem liefert die Ordnungszahl die Protonenzahl; Perioden = Zahl der
 
 - **Antwort:** Metalle leiten schon als Feststoff durch frei bewegliche Elektronen; Salze leiten als Feststoff NICHT, sondern erst geschmolzen oder gelöst durch frei bewegliche Ionen.
 - **Erklärung:** Im festen Ionenkristall sitzen die Ionen starr auf Gitterplätzen.
+
+**[k8_ch02 · merksatz]** Welche Schlussfolgerung zog Rutherford aus seinem Goldfolien-Streuversuch?
+
+- **Antwort:** Da fast alle Alpha-Teilchen die Folie ungehindert durchquerten und nur wenige stark abgelenkt wurden, besitzt das Atom einen winzigen, massereichen, positiv geladenen Kern und eine fast leere Elektronenhülle.
+- **Erklärung:** Kern-Hülle-Modell statt massiver Kugel nach Dalton.
+
+**[k8_ch03 · definition]** Was sind Isotope, und was erklären sie im Periodensystem?
+
+- **Antwort:** Atome desselben Elements mit gleicher Protonenzahl (Ordnungszahl), aber unterschiedlicher Neutronenzahl; sie erklären nicht-ganzzahlige molare Massen im PSE (z. B. Chlor 35,45 g/mol).
+- **Erklärung:** Z. B. ¹²C und ¹⁴C haben beide 6 Protonen.
 
 ---
 

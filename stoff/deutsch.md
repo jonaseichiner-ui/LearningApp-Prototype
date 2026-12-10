@@ -129,9 +129,18 @@ Ein Argument = Behauptung → Begründung → Beleg/Beispiel → Fazit. Eine Beh
 
 Leserbrief: Absender/Datum, Anrede, Bezug auf den Artikel, eigener Standpunkt, 2–3 Argumente, Schluss, Gruß, Unterschrift.
 
+#### Schreibformen Deutsch 8: Protokoll, Inhaltsangabe, Stellungnahme & Kurzbewerbung
+
+| Textsorte | Pflichtaufbau & Sprache | Typische Fehler vermeiden |
+|---|---|---|
+| Protokoll (Verlaufs-/Ergebnis-) | Kopf (Datum, Ort, Teilnehmer, Leitung, Protokollant) · Tagesordnungspunkte · sachlich | Keine eigene Meinung, Ergebnisse klar trennen |
+| Inhaltsangabe | Basissatz (Autor, Titel, Textsorte, Thema, Jahr) · Hauptteil im Präsens · indirekte Rede | Keine wörtliche Rede, keine Spannung aufbauen |
+| Stellungnahme / Leserbrief | Anlass/These → geordnete Argumente (Behauptung + Begründung + Beispiel/Beleg) → Fazit/Appell | Gegenargumente fair einbeziehen (Sanduhr-/Steigerungsprinzip) |
+| Kurzbewerbung (Praktikum) | DIN-Briefkopf · Bezug/Motivation · eigene Stärken/Erfahrungen · höflicher Schluss + Lebenslauf | Keine Rechtschreibfehler, konkreten Betrieb ansprechen |
+
 **Beispiel:** Beispielthese Handyverbot an Schulen: These, Begründung (Ablenkung), Beleg, Gegenargument entkräften, Fazit.
 
-### Abfrage-Fragen (9)
+### Abfrage-Fragen (10)
 
 **[d01 · definition]** Nenne die drei Grundformen schriftlicher Darstellung mit je einem Beispiel.
 
@@ -177,6 +186,11 @@ Leserbrief: Absender/Datum, Anrede, Bezug auf den Artikel, eigener Standpunkt, 2
 
 - **Antwort:** Im Präsens (Vorzeitiges im Perfekt/Präteritum) und mit indirekter Rede (Konjunktiv I); keine wörtliche Rede, keine Spannungserhaltung, keine eigene Meinung.
 - **Erklärung:** Sie fasst nur die wichtigsten Handlungsschritte sachlich zusammen.
+
+**[k8_de01 · definition]** Welche Pflichtangaben gehören in den Kopf eines Protokolls, und wie unterscheidet man Verlaufs- und Ergebnisprotokoll?
+
+- **Antwort:** Kopf: Art des Protokolls, Datum, Ort, Beginn/Ende, Teilnehmer, Leitung, Protokollant. Ein Verlaufsprotokoll hält Diskussionsschritte chronologisch fest; ein Ergebnisprotokoll nur die Beschlüsse.
+- **Erklärung:** Immer sachlich und ohne eigene Wertung formulieren.
 
 ---
 
@@ -250,6 +264,14 @@ Ein Vortrag braucht einen interessanten Einstieg, klare Gliederung, Blickkontakt
 
 In Diskussionen: ausreden lassen, auf das Vorargument Bezug nehmen, mit Argumenten antworten.
 
+#### Kommunikation, Debatte & Medienkritik (Deutsch 8)
+
+| Bereich | Kernregeln | Beispiel / Fachbegriff |
+|---|---|---|
+| Gestörte Kommunikation | Störquellen: Lärm, Sprachbarrieren, fehlende Wertschätzung, Sender-Empfänger-Missverständnis | Lösung: aktiv zuhören, Ich-Botschaften, Paraphrasieren |
+| Rezeptionssteuerung Medien | Schlagzeilen, Layout, Bildauswahl, Ressorts steuern Aufmerksamkeit und Meinung | Urheberrecht achten; Fakt vs. Meinung in Print & Online trennen |
+| Fremdwörter & Varietäten | Franz. Fremdwörter (Engagement, Niveau), Anglizismen, Fach-/Umgangssprache, Soziolekt | Adressaten- und situationsangemessen einsetzen |
+
 **Beispiel:** Signalwörter wie „erstens“, „folglich“, „im Gegensatz dazu“ verraten die Struktur – genau die notierst du.
 
 ### Abfrage-Fragen (4)
@@ -300,9 +322,17 @@ Die Rechtschreibprüfung erwischt nicht alles – eigene Fehlerschwerpunkte kenn
 | das vs. dass | Ersatzprobe: dieses/jenes/welches passt → „das“; sonst → „dass“ | Das Haus, das (welches) alt ist. / Ich weiß, dass es klappt. |
 | Nominalisierung | Signalwörter (Artikel, Präposition + Artikel: beim, zum, am) → Groß! | beim Lesen, etwas Gutes, nichts Neues |
 
+#### Rechtschreibung & Zeichensetzung: Ausnahmeregeln Klasse 8
+
+| Regelbereich | Rechtschreib-/Kommaregel | Beispiel |
+|---|---|---|
+| Superlative mit „am“ | Wird nach „am“ im Superlativ kleingeschrieben | am besten, am schnellsten (Ausnahme: Am Besten fehlt es oft → Substantiv!) |
+| Adjektive bei Eigennamen | Adjektive als fester Titel-/Namensbestandteil werden großgeschrieben | Karl der Große, der Zweite Weltkrieg, Nürnberger Straße |
+| Apposition & Infinitivgruppen | Nachgestellte Erläuterungen (Apposition) & Infinitivgruppen mit um/ohne/statt/als/außer durch Komma trennen | München, die Hauptstadt Bayerns, liegt an der Isar. |
+
 **Beispiel:** Zitat einleiten, belegen, deuten: „Wie die Zeile … zeigt, …“.
 
-### Abfrage-Fragen (4)
+### Abfrage-Fragen (5)
 
 **[d17 · methode]** Nenne vier Schritte zum Ueberarbeiten eines eigenen Textes.
 
@@ -323,6 +353,11 @@ Die Rechtschreibprüfung erwischt nicht alles – eigene Fehlerschwerpunkte kenn
 
 - **Antwort:** Wenn sie mit „um“, „ohne“, „statt“, „anstatt“, „außer“ oder „als“ eingeleitet wird, oder wenn ein Verweiswort (es, daran, darauf) im Hauptsatz steht.
 - **Erklärung:** Beispiel: Ich lerne jeden Tag, um sicher zu bestehen.
+
+**[k8_de02 · anwendung]** Wie schreibt man in „am besten“ und „Karl der Große“ die Adjektive, und warum?
+
+- **Antwort:** „am besten“ kleingeschrieben (Superlativ mit „am“); „Karl der Große“ großgeschrieben (Adjektiv als fester Bestandteil eines Eigennamens/Titels).
+- **Erklärung:** Weitere Ausnahmen: Straßen-/Ortsnamen mit -er („Nürnberger Straße“) schreibt man groß.
 
 ---
 

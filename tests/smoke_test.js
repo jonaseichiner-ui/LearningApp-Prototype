@@ -161,6 +161,18 @@ click({ act: 'thema', fach: 'biologie', tid: 'bi-medizin' });
 check('Biologie Impfen table', 'ref-tbl', 'Aktive Immunisierung', 'Passive Immunisierung');
 click({ act: 'thema', fach: 'informationstechnologie', tid: 'it-tabellen' });
 check('IT Tabellenkalkulation table', 'ref-tbl', '$A$1', 'WENN-Funktion');
+click({ act: 'thema', fach: 'geographie', tid: 'geo-stuerme' });
+check('Geographie Hurrikan/Tornado/Blizzard', 'ref-tbl', 'Hurrikan', 'Tornado', 'Blizzard');
+click({ act: 'thema', fach: 'geographie', tid: 'eo-russland' });
+check('Geographie Aralsee table', 'ref-tbl', 'Aralsee');
+click({ act: 'thema', fach: 'chemie', tid: 'ch-trennen' });
+check('Chemie Linde-Verfahren table', 'ref-tbl', 'Linde-Verfahren', '−196 °C');
+click({ act: 'thema', fach: 'chemie', tid: 'ch-atom' });
+check('Chemie Rutherford & Isotope table', 'ref-tbl', 'Rutherford', 'Isotope');
+click({ act: 'thema', fach: 'biologie', tid: 'bi-entwicklung' });
+check('Biologie Eireifezyklus & Verhütung table', 'ref-tbl', 'Eireifezyklus', 'Kondom');
+click({ act: 'thema', fach: 'physik', tid: 'ph-akustik' });
+check('Physik Akustik Doppler table', 'ref-tbl', 'Doppler-Effekt', 'Dezibel');
 click({ act: 'menu-toggle' });
 click({ act: 'menu-close' });
 console.log('OK  3-level hierarchy, Mini-Erklärvideo, WPFG I filter, theme, all Vorrückungsfach tables & mobile drawer');
@@ -398,8 +410,8 @@ for (const f of db.faecher) {
   }
 }
 assert(db.faecher.length === 22, 'Expected 22 subjects, found ' + db.faecher.length);
-assert(themen >= 145, 'Topic count too low: ' + themen);
-assert(fragen >= 470, 'Question count too low: ' + fragen);
+assert(themen >= 146, 'Topic count too low: ' + themen);
+assert(fragen >= 493, 'Question count too low: ' + fragen);
 console.log('OK  Database: ' + db.faecher.length + ' subjects · ' + themen + ' topics · ' + fragen + ' questions');
 
 if (fehler) { console.error('\n' + fehler + ' FAILURES'); process.exitCode = 1; }

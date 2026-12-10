@@ -39,6 +39,13 @@ Verwundbarkeit heißt: Wie stark ein Ereignis trifft, hängt von Infrastruktur u
 | Push- vs. Pull-Faktoren | Push: Armut, Gewalt, Perspektivlosigkeit · Pull: Jobs, Sicherheit, Bildung | Migration von Lateinamerika Richtung USA |
 | Äußere vs. innere Grenzen | Äußere: Staatsgrenze USA–Mexiko · Innere: soziale Segregation in Städten | Grenzanlagen vs. Gated Communities neben Favelas in Brasilien |
 
+#### Doppelkontinent Amerika: Großlandschaften, Flüsse & Plattentektonik
+
+| Teilkontinent | Wichtige Gebirge & Großlandschaften | Gewässer & Naturrisiken |
+|---|---|---|
+| Nordamerika | Rocky Mountains, Appalachen, Innere Ebenen (Great Plains) | Mississippi-Missouri, St.-Lorenz-Strom, Große Seen · San-Andreas-Verwerfung, Hawaii-Vulkanismus |
+| Mittel- & Südamerika | Anden (Faltengebirge), Amazonasbecken, Brasilianisches Bergland | Amazonas, Paraná, Panama-Kanal · Erdbeben/Vulkane am Pazifischen Feuerring |
+
 **Beispiel:** Gleiche Stärke, andere Folgen: Ein Hurrikan richtet in einer armen Region viel mehr Schaden an als in einer mit stabilen Häusern und Frühwarnung.
 
 ### Abfrage-Fragen (14)
@@ -129,6 +136,13 @@ Verstädterung = Zuzug vom Land in die Stadt. Suburbanisierung = Abwanderung ins
 
 Luft- und Satellitenbilder zeigen diese Raumwirksamkeit besonders gut.
 
+#### Amerika: Besiedlung, Sprachen & Stadtentwicklung (Denver, São Paulo, Kanada)
+
+| Bereich | Nordamerika (USA / Kanada) | Mittel- & Südamerika (z. B. Brasilien) |
+|---|---|---|
+| Besiedlung & Sprachen | Urbevölkerung + europ. Einwanderer → Englisch, Französisch (Québec) | Urbevölkerung + europ. Kolonisation → Spanisch, Portugiesisch |
+| Stadtstrukturen & Wachstum | Schachbrettgrundriss, CBD (Wolkenkratzer), starke Suburbanisierung (z. B. Denver) | Kolonialer Kern, rasante Verstädterung (z. B. São Paulo), Favelas neben Gated Communities |
+
 **Beispiel:** Denver und São Paulo: gewachsene Kernstadt, dichtes Zentrum, ausgedehnte Wohngebiete am Rand.
 
 ### Abfrage-Fragen (1)
@@ -153,6 +167,13 @@ Plantagen bauen meist nur eine Exportfrucht an (Kakao, Bananen, Kaffee): Monokul
 Bodenschätze wie Kupfer, Silber, Öl und Holz bringen Einnahmen, aber auch Entwaldung und Konflikte um Land.
 
 Fair Trade, FSC und MSC sind konkrete Ansätze für nachhaltigeren Konsum.
+
+#### Landwirtschaft, Plantagen & Rohstoffe in Amerika
+
+| Wirtschaftsform | Region & Produkte | Chancen & ökologische Folgen |
+|---|---|---|
+| Agrobusiness (Great Plains) | Innere Ebenen USA/Kanada: Mais, Weizen, Rinderzucht | Hohe Erträge durch Mechanisierung; Gefahr von Bodenerosion & Grundwasserrückgang |
+| Plantagen & Rohstoffe | Mittel-/Südamerika: Kakao, Bananen, Soja · Kupfer, Silber, Erdöl, Holz | Regenwaldabholzung in Amazonien; Fair Trade & FSC als nachhaltige Alternative |
 
 **Beispiel:** Deine Schokolade: Kakao aus Westafrika/Lateinamerika → Verarbeitung → Handel → dein Einkauf. Jeder Schritt hat ökonomische, ökologische und soziale Folgen.
 
@@ -186,6 +207,14 @@ Der HDI misst Lebenserwartung, Bildung und Einkommen – aber keine Umweltbelast
 | Sommermonsun (Juni–Sept.) | Tief über erhitztem Asien, Hoch über Indischem Ozean → feuchter SW-Wind | Starke Steigungsregen am Himalaya, Überschwemmungen, Reisanbau! |
 | Wintermonsun (Nov.–März) | Hoch über kaltem Festland, Tief über Ozean → trockener NO-Wind | Trockenzeit in Südasien, kaum Niederschlag |
 | China vs. Indien | China: „Werkbank der Welt“, Küsten-Sonderwirtschaftszonen, alternde Bev. · Indien: IT-Dienstleistungen (Bengaluru), sehr junge Bev. | Starke Stadt-Land-Disparitäten und Umweltbelastung in beiden Ländern |
+
+#### China & Indien: Länderkennzahlen, Standortfaktoren & Lebensbedingungen
+
+| Kriterium | China | Indien |
+|---|---|---|
+| Großlandschaften & Städte | Himalaya, Tibet, Lössplateau, Jangtsekiang · Peking, Shanghai, Shenzhen | Himalaya, Dekkan-Hochland, Ganges · Neu-Delhi, Mumbai, Bengaluru |
+| Wirtschaft & Standortfaktoren | Sonderwirtschaftszonen an der Küste, Joint Ventures, Elektronik/Industrie | IT- & Softwarezentrum (Bengaluru), englische Sprache, niedrige Löhne |
+| Bevölkerung & Probleme | Folgen früherer Ein-Kind-Politik (Überalterung), Luft-/Wasserverschmutzung | Sehr junge, wachsende Bevölkerung; Stadt-Land-Gegensätze, Kinderarbeit/UN-Kinderrechte |
 
 **Beispiel:** Bengaluru in Indien: gut ausgebildete Arbeitskräfte + internationale Anbindung → IT-Standort.
 
@@ -255,9 +284,16 @@ Der Aralsee schrumpfte, weil Zuflüsse für die Baumwollbewässerung abgeleitet 
 | Taiga (Mitte) | Kaltgemäßigt, borealer Nadelwald (größtes Waldgebiet der Erde) | Forstwirtschaft, Rohstoffe; Auftauen des Permafrosts gefährdet Bauten |
 | Steppe (Süden) | Gemäßigt-kontinental, fruchtbare Schwarzerdeböden | Intensiver Getreideanbau („Kornkammer“) |
 
+#### Russland & GUS: Ökologische Eingriffe (Aralsee) & Verflechtung
+
+| Aspekt | Fakten | Folgen |
+|---|---|---|
+| Aralsee (Zentralasien/GUS) | Zuflüsse (Amudarja/Syrdarja) für Baumwollbewässerung umgeleitet | See um > 80 % geschrumpft, Versalzung, Fischerei zerstört |
+| Wirtschaftliche Verflechtung | Rohstoffexport (Gas, Öl, Metalle) nach Europa/EU und zunehmend China | Hohe Abhängigkeit von Rohstoffpreisen und Politik |
+
 **Beispiel:** Ursache (Flussumleitung) → Prozess (weniger Wasser, mehr Salz) → Folgen (Fischerei, Gesundheit, Staubstürme).
 
-### Abfrage-Fragen (4)
+### Abfrage-Fragen (5)
 
 **[e15 · definition]** Nenne die Naturraeume Russlands und je ein Merkmal.
 
@@ -279,6 +315,11 @@ Der Aralsee schrumpfte, weil Zuflüsse für die Baumwollbewässerung abgeleitet 
 - **Antwort:** Zuflüsse wurden für Baumwollbewässerung abgeleitet → See schrumpfte, Salzgehalt stieg, Fischerei und Gesundheit litten, Salz-/Staubstürme.
 - **Erklärung:** Klassisches Beispiel für ökologische Folgen von Eingriffen.
 
+**[k8_ge07 · warum]** Welche Ursache hat das Schrumpfen des Aralsees in der GUS?
+
+- **Antwort:** Die Zuflüsse (Amudarja und Syrdarja) wurden massiv für die künstliche Bewässerung großer Baumwollfelder umgeleitet, sodass der See zu über 80 % austrocknete und versalzte.
+- **Erklärung:** Klassisches Beispiel für folgenschwere Eingriffe des Menschen in den Naturraum.
+
 ---
 
 ## Globale Verflechtungen
@@ -295,9 +336,18 @@ Eine Produktkette: Rohstoff → Vorprodukte → Fertigung → Transport → Hand
 
 Der ökologische Fußabdruck zeigt, wie viel biologisch produktive Fläche ein Lebensstil braucht.
 
+#### Globale Produktketten, Entwicklungsindikatoren & Nachhaltigkeit
+
+| Begriff / Indikator | Bedeutung | Beispiel / Maßnahme |
+|---|---|---|
+| Produktkette (z. B. Jeans/Handy) | Rohstoffgewinnung → Verarbeitung/Nähen → Transport → Handel → Entsorgung | Seltene Erden (Kongo) → Montage (China) → Verkauf (EU) |
+| HDI (Human Development Index) | Misst Lebenserwartung, Bildung und Pro-Kopf-Einkommen (0 bis 1) | Aussagekräftiger als reines BIP; zeigt Bildung als Entwicklungsschlüssel |
+| Ökologischer Fußabdruck | Fläche an Erde/Wasser, die ein Lebensstil für Ressourcen & CO₂ braucht | Länger nutzen, reparieren, regional/saisonal kaufen |
+| Nachhaltigkeits-Siegel | Fair Trade (faire Preise/Löhne) · FSC (Holz) · MSC (Fischfang) | Siegelkriterien kritisch prüfen (Kontrolle, Mindeststandards) |
+
 **Beispiel:** Smartphone: Seltene Erden → Bauteile in mehreren Ländern → Endmontage → Container → Laden → Reparatur/Recycling.
 
-### Abfrage-Fragen (6)
+### Abfrage-Fragen (8)
 
 **[e17 · definition]** Beschreibe die Produktkette eines Smartphones oder einer Jeans.
 
@@ -328,6 +378,16 @@ Der ökologische Fußabdruck zeigt, wie viel biologisch produktive Fläche ein L
 
 - **Antwort:** Fair Trade = fairere Preise/Arbeitsbedingungen; FSC = Holz/Papier aus verantwortungsvoller Forstwirtschaft; MSC = nachhaltige Fischerei.
 - **Erklärung:** Konkrete Handlungsansätze für Konsum.
+
+**[k8_ge05 · definition]** Welche fünf Stationen durchläuft die globale Produktkette einer Jeans oder eines Smartphones?
+
+- **Antwort:** Rohstoffgewinnung → Verarbeitung/Produktion → Transport → Vertrieb/Verkauf → Nutzung & Entsorgung/Recycling.
+- **Erklärung:** Dabei entstehen oft ökologische Schäden und ungleiche Löhne entlang der Lieferkette.
+
+**[k8_ge06 · definition]** Was messen der HDI (Human Development Index) und der Ökologische Fußabdruck?
+
+- **Antwort:** Der HDI bewertet den Entwicklungsstand eines Landes anhand von Lebenserwartung, Bildung und Einkommen; der Ökologische Fußabdruck misst den Ressourcen- und Flächenverbrauch eines Lebensstils.
+- **Erklärung:** Siegel wie Fair Trade, FSC (Holz) und MSC (Fisch) unterstützen Nachhaltigkeit.
 
 ---
 
@@ -413,5 +473,60 @@ Man unterscheidet äußere politische Grenzen (z. B. USA–Mexiko mit Grenzsiche
 
 - **Antwort:** Trotz starker Rohstoff- und Agrarexporte gibt es große regionale und soziale Gegensätze (Armut, informelle Siedlungen, geringeres Pro-Kopf-Einkommen).
 - **Erklärung:** Die USA hingegen sind geprägt von Hochtechnologie, Dienstleistungen und hohem Wohlstandsniveau – bei dennoch spürbarer sozialer Spannbreite.
+
+---
+
+## Naturgefahren Amerikas: Hurrikan, Tornado, Blizzard & Erdbeben
+
+**Lernziel:** Entstehung, Aufbau und Auswirkungen von Hurrikans, Tornados, Blizzards, Erdbeben und Vulkanismus in Amerika erklären.
+
+**Dauer:** ca. 11 Min · **Niveau:** 2/3 · **Grafik:** `globus`
+
+### Kurz erklärt
+
+Der Doppelkontinent Amerika ist durch vielfältige Naturrisiken geprägt — vom Pazifischen Feuerring im Westen bis zu schweren Stürmen in der Mitte und an den Küsten:
+
+• Hurrikan (tropischer Wirbelsturm): Entsteht über mindestens 26,5 °C warmem tropischem Meerwasser (Atlantik/Karibik/Golf von Mexiko). Feuchte Luft steigt auf, kondensiert (setzt Wärme frei) und gerät durch die Corioliskraft in Rotation. Im Zentrum liegt das ruhige „Auge“, darum die zerstörerische Eyewall mit Orkanböen, Starkregen und Sturmfluten. An Land schwächt er sich ab, weil der Nachschub an warmem Wasser fehlt.
+
+• Tornado (Großräumige Windhose): Entsteht besonders in den Inneren Ebenen („Tornado Alley“), da die Rocky Mountains Nord-Süd verlaufen und keine Gebirgsbarriere im Weg steht: Kalte, trockene Polarluft aus Norden prallt auf feuchtwarme Luft vom Golf von Mexiko; starke Höhenwinde kippen die Luftwalze senkrecht. Sehr kleinräumig (wenige 100 m), aber extrem hohe Windgeschwindigkeiten (> 300 km/h).
+
+• Blizzard: Schwerer nordamerikanischer Winter- und Schneesturm mit eisigen Polarwinden, starkem Schneefall und Sichtweiten nahe null.
+
+• Erdbeben & Vulkanismus: Entlang von Plattengrenzen (z. B. San-Andreas-Verwerfung in Kalifornien, Anden als Faltengebirge) und über Hotspots (Hawaii).
+
+• Verwundbarkeit: Ärmere Länder (z. B. Haiti in der Karibik) sind bei gleich starkem Sturm oder Beben deutlich verwundbarer als die USA (schlechtere Bauweise, fehlende Frühwarnung und Katastrophenhilfe).
+
+#### Hurrikan vs. Tornado vs. Blizzard im kompletten Vergleich
+
+| Merkmal | Hurrikan | Tornado | Blizzard |
+|---|---|---|---|
+| Entstehungsort | Tropisches Meer (> 26,5 °C), Atlantik/Karibik | Land (Tornado Alley / Innere Ebenen) | Kontinentales Nordamerika (Winter) |
+| Ursache | Verdunstung + Kondensationswärme + Corioliskraft | Kalte Polarluft trifft feuchtwarme Golfluft + Windscherung | Polarer Kaltlufteinbruch + Tiefdruck + starker Schneefall |
+| Ausdehnung & Dauer | Hunderte Kilometer · Tage bis Wochen | 50 m – 1 km · meist Minuten | Sehr großräumig · Stunden bis Tage |
+| Hauptgefahren | Sturmflut, Starkregen, Überschwemmung, Orkan | Extreme Sog-/Windkräfte (> 300 km/h) | Kälte, Schneeverwehungen, Stromausfälle |
+
+**Beispiel:** Hurrikan Katrina (2005, New Orleans) überflutete weite Stadtteile; 2010 traf ein schweres Beben das kaum geschützte Haiti besonders verheerend.
+
+### Abfrage-Fragen (4)
+
+**[k8_ge01 · warum]** Wie entsteht ein Hurrikan, und warum schwächt er sich über dem Festland ab?
+
+- **Antwort:** Er entsteht über mindestens 26,5 °C warmem tropischem Meerwasser durch aufsteigende feuchte Luft, Kondensationswärme und Corioliskraft; über Land fehlt der Nachschub an warmem Wasser.
+- **Erklärung:** Im ruhigen Zentrum liegt das „Auge“, umgeben von der gefährlichen Eyewall.
+
+**[k8_ge02 · definition]** Warum entstehen in den Inneren Ebenen der USA („Tornado Alley“) besonders häufig Tornados?
+
+- **Antwort:** Weil die Rocky Mountains Nord-Süd verlaufen: Kalte trockene Polarluft aus Norden prallt dort ungehindert auf feuchtwarme Luft vom Golf von Mexiko, was mit Höhenwinden zu extremen Wirbeln führt.
+- **Erklärung:** Tornados sind kleinräumiger als Hurrikans, erreichen aber über 300 km/h.
+
+**[k8_ge03 · definition]** Was ist ein Blizzard, und worin liegt der Unterschied zu einem Hurrikan?
+
+- **Antwort:** Ein Blizzard ist ein großräumiger nordamerikanischer Winter-/Schneesturm mit eisiger Polarluft und starkem Schneefall (Sicht nahe null) — im Gegensatz zum warmen tropischen Hurrikan.
+- **Erklärung:** Blizzards verursachen oft tagelange Stromausfälle und Verkehrschaos.
+
+**[k8_ge04 · warum]** Warum ist eine ärmere Region (z. B. Haiti) bei einem Hurrikan oder Erdbeben stärker verwundbar als die USA?
+
+- **Antwort:** Wegen schlechterer Bauqualität, fehlender Frühwarnsysteme, unzureichender Schutzräume und schwächerer Katastrophenhilfe.
+- **Erklärung:** Verwundbarkeit hängt nicht nur von der Naturgewalt, sondern auch vom Entwicklungsstand ab.
 
 ---
