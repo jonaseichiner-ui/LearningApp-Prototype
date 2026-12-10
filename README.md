@@ -30,7 +30,7 @@ All data is stored in browser `localStorage`. If blocked (e.g., inside a preview
 |---|---|
 | **Heute** | 3 daily tasks, due cards first, 2-minute emergency mode, "what's coming back" preview |
 | **Fächer & Themen** | 3-level WPFG I hierarchy: Subject (filtered to WPFG I by default, toggleable to all 22) → Full-Year Chapter (*Themenbereich*) → Subtopic & Mode Selection |
-| **Reading Texts, Tables & Mini-Videos** | 145 structured explanations in plain German, 47 comprehensive reference tables across all Grade 8 promotion subjects, upgraded dark/light SVGs, and interactive 4-step offline "Mini-Erklärvideo" players |
+| **Reading Texts, Tables & Mini-Videos** | 146 structured explanations in plain German, 73 comprehensive reference tables across all Grade 8 promotion subjects, upgraded dark/light SVGs, and interactive 4-step offline "Mini-Erklärvideo" players |
 | **Exercise Formats** | Multiple Choice (*Auswahl*), Word Bank (*Wortbank*), Ordering (*Reihenfolge*), Canvas Sketch (*Skizze*), Free Text (*Freitext*) — freely selectable per card when supported |
 | **Tolerant Answer Check** | Compares free-text answers against the solution (numeric equivalence, sign & chemical subscript awareness, normalized text, Levenshtein distance): suggests "Passt" or "Fast richtig" with hints. Small mistakes count as **„Fast“** — no gap created, repeated in 2 days |
 | **Learning Coach** | Rule-based coach: responds to mistakes, links back to the explanation, announces the next review interval. **No AI, no API key** |
@@ -41,7 +41,7 @@ All data is stored in browser `localStorage`. If blocked (e.g., inside a preview
 | **Notes Import (*Mitschrieb*)** | Line-by-line text → 2 cards per line (recall + why-question), photo → sketch drill, plus custom cards with direct "Üben" practice |
 | **Data (*Daten*)** | Validated JSON export/import, two-step reset confirmation, live storage/quota status |
 
-**Scope:** 22 subjects (15 WPFG I focus subjects highlighted by default) · 145 topics · **470 study cards** · **47 reference tables**.
+**Scope:** 22 subjects (15 WPFG I focus subjects highlighted by default) · 146 topics · **493 study cards** · **73 reference tables**.
 
 | Group | Subjects |
 |---|---|
@@ -86,6 +86,7 @@ tools/
   stoff5.py                WPFG I Grade 8 full-year chapters (BEREICHE_MAP) + expansion (17 topics, 43 cards)
   stoff6_englisch.py       Complete English tenses, all forms (+/-/ ?), irregular verbs, modals, passive & reference tables (+7 topics, +19 cards)
   stoff7_vorrueckung.py    Complete reference tables & drills across all Grade 8 promotion subjects (+32 cards, +37 tables)
+  stoff8_komplett.py       LehrplanPLUS completeness audit across all promotion subjects (+1 topic, +23 cards, +26 tables)
   build.py                 Generates index.html, data/karten.json, stoff/*.md, docs/
 data/karten.json           Machine-readable curriculum database (22 subjects)
 stoff/*.md                 Human-readable Markdown study modules (generated per subject)

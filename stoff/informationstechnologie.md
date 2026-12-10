@@ -75,14 +75,27 @@ Objekte im Dokument: Zeichen, Absatz, Abschnitt, Dokument; dazu Grafik, Tabelle,
 
 Ergonomie: Haltung, Bildschirmhoehe, Pausen, Bewegung.
 
+#### Textverarbeitung I & DIN-5008-Briefgestaltung (IT 8 WPFG I)
+
+| Werkzeug / Regel | Zweck & Anwendung | Praxis-Tipp |
+|---|---|---|
+| Formatvorlagen | Einheitliche Überschriften/Absätze & automatisches Inhaltsverzeichnis | Nie alles manuell fett + größer machen — Vorlagen nutzen! |
+| Tabulatoren & Einzüge | Exaktes Ausrichten von Spalten und Beträgen | Nie mit Leerzeichen einrücken! |
+| DIN 5008 Geschäftsbrief | Normierte Positionen für Absender, Empfängerfeld, Datum, Betreff, Anrede & Gruß | Bezugszeichenzeile und Seitenränder (links 2,5 cm) beachten |
+
 **Beispiel:** Absatzformat statt 5× Leertaste – sonst zerfaellt das Layout bei jeder Aenderung.
 
-### Abfrage-Fragen (1)
+### Abfrage-Fragen (2)
 
 **[it06 · methode]** Nenne vier Regeln für ergonomisches Arbeiten am Computer.
 
 - **Antwort:** Aufrechte Haltung, Bildschirm auf Augenhöhe, Handgelenke gerade, regelmäßige Pausen und Bewegung.
 - **Erklärung:** Der Lehrplan nennt außerdem gymnastische Übungen und Arbeitsplatzgestaltung.
+
+**[k8_it01 · merksatz]** Warum setzt man in der Textverarbeitung Formatvorlagen und Tabulatoren statt vieler Leerzeichen ein?
+
+- **Antwort:** Formatvorlagen garantieren einheitliches Aussehen und automatische Inhaltsverzeichnisse; Tabulatoren richten Spalten exakt aus, während Leerzeichen bei Schriftänderungen verrutschen.
+- **Erklärung:** Für Geschäftsbriefe gilt zudem die Norm DIN 5008.
 
 ---
 

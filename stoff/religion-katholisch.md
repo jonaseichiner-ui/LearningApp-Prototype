@@ -105,14 +105,27 @@ Die sieben Sakramente wurzeln in Jesus Christus als dem 'Ur-Sakrament'; in ihnen
 
 Dazu: Sakramentalien, Segen, Rituale und Gesten (Kreuzzeichen, Aschekreuz, Reisesegen).
 
+#### Die 7 Sakramente, Gottesbilder & Propheten (Kath. Rel. 8)
+
+| Bereich | Inhalte | Bedeutung |
+|---|---|---|
+| Zeichen · Symbol · Sakrament | Sakramente sind wirksame Heilszeichen der Begegnung mit Gott (Jesus = Ursakrament) | 7 Sakramente: Taufe, Firmung, Eucharistie, Buße, Krankensalbung, Ehe, Weihe |
+| Gottesbilder & Bilderverbot | Jede Rede von Gott ist nur analog; Bilderverbot in Judentum & Islam schützt vor Festlegung | Biblische Bilder: Hirte, Vater/Mutter, Fels, Quelle des Lebens |
+| Propheten & Gerechtigkeit | Struktur: Botenformel → Klagewort → Droh-/Heilswort (Amos, Jesaja, Jeremia) | Moderne Zeugen: Oscar Romero, Martin Luther King, Malala Yousafzai |
+
 **Beispiel:** Brot ist mehr als Nahrung, wenn es im Abendmahl geteilt wird.
 
-### Abfrage-Fragen (1)
+### Abfrage-Fragen (2)
 
 **[rk04 · definition]** Unterscheide Zeichen, Symbol und Sakrament.
 
 - **Antwort:** Zeichen verweist eindeutig, Symbol vieldeutig, Sakrament ist ein wirksames Heilszeichen.
 - **Erklärung:** Die sieben Sakramente wurzeln in Christus als dem Ur-Sakrament.
+
+**[k8_et02 · definition]** Nenne die sieben Sakramente der katholischen Kirche.
+
+- **Antwort:** Taufe, Firmung, Eucharistie, Buße (Beichte), Krankensalbung, Ehe und Weihe.
+- **Erklärung:** Sakramente sind sichtbare Heilszeichen der Begegnung von Gott und Mensch.
 
 ---
 

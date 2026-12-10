@@ -29,6 +29,7 @@ import stoff4            # noqa: E402
 import stoff5            # noqa: E402
 import stoff6_englisch   # noqa: E402
 import stoff7_vorrueckung  # noqa: E402
+import stoff8_komplett  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -66,6 +67,7 @@ def alle_themen(fid, themen_basis):
         + stoff3.THEMEN_EXTRA.get(fid, [])
         + stoff5.THEMEN_AUSBAU.get(fid, [])
         + extra_en
+        + stoff8_komplett.THEMEN_KOMPLETT.get(fid, [])
     ):
         if t["id"] not in gesehen:
             gesehen.add(t["id"])
@@ -75,6 +77,8 @@ def alle_themen(fid, themen_basis):
                 tbls += stoff6_englisch.TABELLEN_EXTRA[t["id"]]
             if t["id"] in stoff7_vorrueckung.TABELLEN_VORRUECKUNG:
                 tbls += stoff7_vorrueckung.TABELLEN_VORRUECKUNG[t["id"]]
+            if t["id"] in stoff8_komplett.TABELLEN_KOMPLETT:
+                tbls += stoff8_komplett.TABELLEN_KOMPLETT[t["id"]]
             if tbls:
                 tc["tabellen"] = tbls
             out.append(tc)
@@ -131,7 +135,12 @@ def fach_daten(f):
         tid = k["thema"]
         if tid in themen_ids:
             vorr_extra.setdefault(f["id"], []).append(k)
-    for quelle in (stoff2.EXTRA, stoff3.KARTEN_EXTRA, stoff4.KARTEN_ZUSATZ, stoff5.KARTEN_AUSBAU, en_extra, vorr_extra):
+    komp_extra = {}
+    for k in stoff8_komplett.KARTEN_KOMPLETT:
+        tid = k["thema"]
+        if tid in themen_ids:
+            komp_extra.setdefault(f["id"], []).append(k)
+    for quelle in (stoff2.EXTRA, stoff3.KARTEN_EXTRA, stoff4.KARTEN_ZUSATZ, stoff5.KARTEN_AUSBAU, en_extra, vorr_extra, komp_extra):
         for k in quelle.get(f["id"], []):
             kk = dict(k)
             kk["topic"] = kk.get("thema", "")

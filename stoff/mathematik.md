@@ -44,6 +44,16 @@ Merke: Je mehr Eigenschaften, desto spezieller das Viereck.
 | Gleichschenkl. Trapez | ein Paar parallel, Schenkel gleich lang | gleich lang, Basiswinkel gleich · 1 Symmetrieachse | A = ½ · (a + c) · h |
 | Drachenviereck | je zwei anliegende Seiten gleich lang | stehen senkrecht, eine halbiert die andere · 1 Sym.-Achse | A = ½ · e · f |
 
+#### Haus der Vierecke: Symmetrie, Seiten & Winkel im Vergleich
+
+| Viereck | Seiten & Parallelität | Symmetrie & Winkel |
+|---|---|---|
+| Quadrat | 4 gleich lange Seiten, Gegenseiten parallel | 4 Symmetrieachsen, punktsymmetrisch, vier 90°-Winkel |
+| Rechteck | Gegenseiten gleich lang & parallel | 2 Mittelachsen, punktsymmetrisch, vier 90°-Winkel |
+| Raute (Rhombus) | 4 gleich lange Seiten, Gegenseiten parallel | 2 Diagonalen als Achsen, punktsymmetrisch, Diagonalen ⊥ |
+| Parallelogramm | Gegenseiten gleich lang & parallel | Punktsymmetrisch, Gegenwinkel gleich groß |
+| Drachenviereck / Trapez | Drachen: je 2 Nachbarseiten gleich · Trapez: ein Paar Seiten ∥ | Drachen: 1 Diagonale als Achse · Gleichsch. Trapez: 1 Mittelachse |
+
 **Beispiel:** Parallelogramm: gegenüberliegende Seiten parallel und gleich lang, Diagonalen halbieren einander.
 
 ### Abfrage-Fragen (5)
@@ -432,6 +442,14 @@ Relative Häufigkeit = absolute Häufigkeit / Gesamtzahl.
 | 1. Pfadregel (Produkt) | P(Pfad) = p₁ · p₂ · … | Wahrscheinlichkeit entlang EINES Pfades im Baum |
 | 2. Pfadregel (Summe) | P(Ereignis) = P(Pfad 1) + P(Pfad 2) + … | Mehrere Pfade führen zum günstigen Ereignis |
 | Gegenereignis | P(Ē) = 1 − P(E) | Schneller bei „mindestens einmal“ (1 − P(keinmal)) |
+
+#### Daten & Zufall: Grundbegriffe, Baumdiagramm & Vierfeldertafel
+
+| Begriff / Darstellung | Definition / Regel | Beispiel |
+|---|---|---|
+| Ergebnis vs. Ereignis | Ergebnis ω = einzelner Ausgang · Ereignis E = Menge günstiger Ergebnisse | Würfel: Ergebnis {4}; Ereignis „gerade“ = {2, 4, 6} |
+| Absolute & relative Häufigkeit | h_n(E) = Trefferzahl / Gesamtzahl n (Wert zwischen 0 und 1 bzw. 0 %–100 %) | 12 Treffer bei 50 Würfen → 12/50 = 0,24 = 24 % |
+| Baumdiagramm & Vierfeldertafel | Mehrstufige Zufallsexperimente bzw. zwei Merkmale übersichtlich kreuzen | Zeilen- und Spaltensummen ergeben jeweils Gesamtzahl bzw. 100 % |
 
 **Beispiel:** 12 von 60 Würfen eine 6 → absolut 12, relativ 0,2 = 20 %.
 

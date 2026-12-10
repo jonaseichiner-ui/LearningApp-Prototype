@@ -79,19 +79,19 @@ Because no private OneNote material was shared, the curriculum is built from pub
 
 | Subject Group | Topics | Questions | Reference Tables | Source Module(s) |
 |---|---|---|---|---|
-| Physik (I) | 16 | 73 | 5 | `tools/karten.py`, `stoff2.py`, `stoff4.py`, `stoff5.py`, `stoff6_englisch.py`, `stoff7_vorrueckung.py` |
-| Mathematik (I) | 12 | 53 | 8 | `tools/karten.py`, `stoff2.py`, `stoff4.py`, `stoff5.py`, `stoff6_englisch.py`, `stoff7_vorrueckung.py` |
-| Deutsch | 9 | 39 | 4 | `tools/karten.py`, `stoff2.py`, `stoff4.py`, `stoff5.py`, `stoff6_englisch.py`, `stoff7_vorrueckung.py` |
+| Physik (I) | 16 | 75 | 7 | `tools/karten.py`, `stoff2.py`, `stoff4.py`, `stoff5.py`, `stoff6_englisch.py`, `stoff7_vorrueckung.py`, `stoff8_komplett.py` |
+| Mathematik (I) | 12 | 53 | 10 | `tools/karten.py`, `stoff2.py`, `stoff4.py`, `stoff5.py`, `stoff6_englisch.py`, `stoff7_vorrueckung.py`, `stoff8_komplett.py` |
+| Deutsch | 9 | 41 | 7 | `tools/karten.py`, `stoff2.py`, `stoff4.py`, `stoff5.py`, `stoff6_englisch.py`, `stoff7_vorrueckung.py`, `stoff8_komplett.py` |
 | Englisch | 17 | 43 | 10 | `tools/stoff3.py`, `stoff5.py`, `stoff6_englisch.py` |
-| Chemie (I) | 10 | 51 | 6 | `tools/karten.py`, `stoff2.py`, `stoff4.py`, `stoff5.py`, `stoff7_vorrueckung.py` |
-| Biologie | 7 | 36 | 3 | `tools/karten.py`, `stoff2.py`, `stoff4.py`, `stoff7_vorrueckung.py` |
-| Geschichte | 10 | 42 | 2 | `tools/karten.py`, `stoff2.py`, `stoff4.py`, `stoff7_vorrueckung.py` |
-| Geographie | 9 | 39 | 3 | `tools/karten.py`, `stoff2.py`, `stoff4.py`, `stoff5.py`, `stoff7_vorrueckung.py` |
-| Informationstechnologie (I) | 7 | 17 | 3 | `tools/stoff3.py`, `stoff5.py`, `stoff7_vorrueckung.py` |
-| Ethik & Religion (kath./ev.) | 13 | 20 | 3 | `tools/stoff3.py`, `stoff7_vorrueckung.py` |
+| Chemie (I) | 10 | 56 | 9 | `tools/karten.py`, `stoff2.py`, `stoff4.py`, `stoff5.py`, `stoff7_vorrueckung.py`, `stoff8_komplett.py` |
+| Biologie | 7 | 39 | 6 | `tools/karten.py`, `stoff2.py`, `stoff4.py`, `stoff7_vorrueckung.py`, `stoff8_komplett.py` |
+| Geschichte | 10 | 42 | 4 | `tools/karten.py`, `stoff2.py`, `stoff4.py`, `stoff7_vorrueckung.py`, `stoff8_komplett.py` |
+| Geographie | 10 | 46 | 10 | `tools/karten.py`, `stoff2.py`, `stoff4.py`, `stoff5.py`, `stoff7_vorrueckung.py`, `stoff8_komplett.py` |
+| Informationstechnologie (I) | 7 | 18 | 4 | `tools/stoff3.py`, `stoff5.py`, `stoff7_vorrueckung.py`, `stoff8_komplett.py` |
+| Ethik & Religion (kath./ev.) | 13 | 23 | 6 | `tools/stoff3.py`, `stoff7_vorrueckung.py`, `stoff8_komplett.py` |
 | Remaining elective/arts/sport subjects (10) | 35 | 57 | — | `tools/stoff3.py` |
 
-**Total: 22 subjects · 145 topics · 470 questions · 47 structured reference tables (all Grade 8 promotion subjects via `tools/stoff5.py`, `stoff6_englisch.py`, `stoff7_vorrueckung.py`).** Topic overview: `docs/stoff-uebersicht.md`. Machine-readable database: `data/karten.json`. Readable subject modules: `stoff/*.md`.
+**Total: 22 subjects · 146 topics · 493 questions · 73 structured reference tables (all Grade 8 promotion subjects via `tools/stoff5.py`, `stoff6_englisch.py`, `stoff7_vorrueckung.py`, `stoff8_komplett.py`).** Topic overview: `docs/stoff-uebersicht.md`. Machine-readable database: `data/karten.json`. Readable subject modules: `stoff/*.md`.
 
 ---
 
@@ -120,6 +120,7 @@ tools/stoff4.py               15 supplementary core topics (41 cards)
 tools/stoff5.py               WPFG I full-year chapters (BEREICHE_MAP) + 17 topics, 43 cards
 tools/stoff6_englisch.py      Complete English tenses, forms & reference tables (+7 topics, +19 cards)
 tools/stoff7_vorrueckung.py   Reference tables & drills across all promotion subjects (+32 cards, +37 tables)
+tools/stoff8_komplett.py      LehrplanPLUS completeness audit across all promotion subjects (+1 topic, +23 cards, +26 tables)
 tools/build.py                Generates index.html, data/karten.json, stoff/*.md, docs/
 data/karten.json              Machine-readable curriculum database
 stoff/*.md                    Readable Markdown modules
@@ -134,7 +135,7 @@ tests/smoke_test.js           Node VM DOM regression & smoke test suite
 ## 8. STATUS (2026-12-10, Version 4)
 
 - **Fully built, hardened, and tested** (`python3 tools/build.py` + `node tests/smoke_test.js` passing, CI workflow in `.github/workflows/ci.yml`).
-- **Curriculum:** All 22 Bavarian Realschule Grade 8 subjects · 145 topics · 470 questions · 47 reference tables across every promotion subject (`stoff5.py`, `stoff6_englisch.py`, `stoff7_vorrueckung.py`), mobile drawer & bottom bar, Arena.ai Research Dark-Mode default (+ Light toggle), and interactive offline Mini-Erklärvideos.
+- **Curriculum:** All 22 Bavarian Realschule Grade 8 subjects · 146 topics · 493 questions · 73 reference tables across every promotion subject (`stoff5.py`, `stoff6_englisch.py`, `stoff7_vorrueckung.py`, `stoff8_komplett.py`), mobile drawer & bottom bar, Arena.ai Research Dark-Mode default (+ Light toggle), and interactive offline Mini-Erklärvideos.
 - **Open:** Teacher-specific phrasing and formulas from the student's notebook/OneNote (must be supplied by the learner); upcoming exam dates noted in earlier sessions (Physics 11.12., German 14.12., Chemistry 18.12.).
 - **Next step:** Use daily (2 × 25 min), refine cards from class notebooks after exams.
 
@@ -168,3 +169,6 @@ tests/smoke_test.js           Node VM DOM regression & smoke test suite
 - **2026-12-10 (11)** — **All Grade 8 Promotion Subjects (*Vorrückungsfächer*) + Repo Cleanup:**
   - Added `tools/stoff7_vorrueckung.py` (+32 cards, +37 reference tables → **145 topics, 470 questions, 47 tables**) giving Physik I, Mathematik I, Chemie I, Deutsch, Biologie, Geschichte, Geographie, Informationstechnologie (WPFG I), Ethik, and Religion (kath./ev.) full reference tables and key drills.
   - Updated `tools/build.py` to render reference tables inside `stoff/*.md`; deleted redundant legacy `stoff/physik-thermodynamik.md` and updated all `.md` documentation files.
+- **2026-12-10 (12)** — **Full LehrplanPLUS Audit & Completeness Pass (`v2.3.0`):**
+  - Audited every official Bavarian Realschule Grade 8 syllabus page (`lehrplanplus.bayern.de`) across all promotion subjects and added `tools/stoff8_komplett.py` (+1 topic, +23 cards, +26 tables → **146 topics, 493 questions, 73 reference tables**).
+  - Closed every remaining subtopic gap: Geographie (Hurrikans, Tornados, Blizzards, Erdbeben/Vulkanismus Hawaii, Großlandschaften, Stadtentwicklung Denver/São Paulo, Agrobusiness/Plantagen, Produktketten Smartphone/Jeans, HDI, Ökologischer Fußabdruck, Siegel Fair Trade/FSC/MSC, China/Indien, Aralsee), Chemie I (Linde-Verfahren/Luft, Rutherford, Energiestufen-/Kugelwolkenmodell, Isotope, Wasseranalyse 2:1, Explosionen/Abgaskat), Biologie (Eireifezyklus & Verhütung, Homologie/Analogie/Darwin/Mosaikformen, Destruenten/Biotechnologie/Virenzyklus), Physik I (Akustik Doppler/dB/Hz, Astronomie-Weltbilder), Mathematik I (Haus der Vierecke, Baumdiagramm/Vierfeldertafel), Geschichte (Quellen/Karikaturen/Denkmäler Walhalla, Längsschnitte), Deutsch (Protokoll, Bewerbung, gestörte Kommunikation, Ausnahmeregeln), IT I (DIN 5008/Formatvorlagen), Ethik/Religion (Maslow, Flow, Strafmündigkeit, 4× *sola*, Diakonie, 7 Sakramente).

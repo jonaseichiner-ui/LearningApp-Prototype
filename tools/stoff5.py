@@ -426,8 +426,8 @@ BEREICHE_MAP = {
         {
             "id": "ge-am",
             "titel": "Doppelkontinent Amerika",
-            "beschreibung": "Naturraum & Naturrisiken, Besiedlung & Stadtentwicklung, Landwirtschaft/Rohstoffe sowie USA vs. Brasilien & Grenzen.",
-            "topics": ["eo-amerika", "eo-staedte", "eo-wirtschaft", "ge-grenzen"],
+            "beschreibung": "Naturraum, Hurrikans/Tornados/Blizzards & Erdbeben, Besiedlung & Stadtentwicklung, Landwirtschaft/Rohstoffe sowie USA vs. Brasilien & Grenzen.",
+            "topics": ["eo-amerika", "geo-stuerme", "eo-staedte", "eo-wirtschaft", "ge-grenzen"],
         },
         {
             "id": "ge-as",
