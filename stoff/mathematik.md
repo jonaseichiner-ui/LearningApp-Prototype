@@ -1,0 +1,430 @@
+# Mathematik — Klasse 8 (Stoff-Modul)
+
+**Thema:** Klasse 8: Vierecke bis Daten und Zufall
+
+**Hinweis:** Rechenweg immer selbst aufschreiben. Lernbereiche 1-7 laut LehrplanPLUS.
+
+> **So benutzen:** Lerntext EINMAL kurz lesen, dann die Fragen ohne Blick beantworten.
+> Fehler sofort erklären und an Tag 1 / 3 / 7 / 14 wiederholen. Nicht mehrmals durchlesen.
+
+## Quellen
+
+- https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/8/mathematik/wpfg1
+- https://www.lehrplanplus.bayern.de/sixcms/media.php/71/RS_M_08_I_M_Grundlegende%20Inhalte.pdf
+- https://www.lehrplanplus.bayern.de/sixcms/media.php/71/RS_M_08_II_M_Grundlegende%20Inhalte.pdf
+- https://www.schlaukopf.de/realschule/klasse8/
+
+**Rechtliches:** Es wurden keine Aufgaben aus Schulbüchern kopiert. Alle Fragen sind neu formuliert; Grundlage sind öffentlich zugängliche Lehrpläne und Materialien.
+**Wichtig:** Es zaehlt, was die Lehrkraft tatsaechlich im Unterricht / OneNote behandelt hat.
+
+---
+
+## Vierecke
+
+**Lernziel:** Ich kenne die Eigenschaften von Trapez, Drachen, Parallelogramm, Raute, Rechteck, Quadrat.
+
+**Dauer:** ca. 10 Min · **Niveau:** 2/3 · **Grafik:** `viereck`
+
+### Kurz erklärt
+
+Ein Viereck hat vier Seiten, vier Winkel und zwei Diagonalen. Die besonderen Vierecke unterscheidet man an parallelen Seiten, gleich langen Seiten, rechten Winkeln und den Diagonalen.
+
+Quadrat ist Sonderfall von Raute UND Rechteck; Rechteck und Raute sind Sonderfälle des Parallelogramms.
+
+Merke: Je mehr Eigenschaften, desto spezieller das Viereck.
+
+**Beispiel:** Parallelogramm: gegenüberliegende Seiten parallel und gleich lang, Diagonalen halbieren einander.
+
+### Abfrage-Fragen (4)
+
+**[m01 · definition]** Nenne die charakteristischen Eigenschaften eines Parallelogramms.
+
+- **Antwort:** Gegenueberliegende Seiten sind parallel und gleich lang, gegenueberliegende Winkel sind gleich, die Diagonalen halbieren einander.
+- **Erklärung:** Reihenfolge im Lehrplan: Trapez, Drachenviereck, Parallelogramm, Raute, Rechteck, Quadrat.
+
+**[m02 · definition]** Wodurch unterscheiden sich Raute, Rechteck und Quadrat?
+
+- **Antwort:** Raute: vier gleich lange Seiten, Diagonalen stehen senkrecht aufeinander. Rechteck: vier rechte Winkel, gleich lange Diagonalen. Quadrat: beides zusammen.
+- **Erklärung:** Das Quadrat ist Sonderfall von Raute UND Rechteck – das wird gern gefragt.
+
+**[m03 · definition]** Was zeichnet Trapez und Drachenviereck aus?
+
+- **Antwort:** Trapez: mindestens ein Paar paralleler Seiten. Drachenviereck: zwei Paare benachbarter gleich langer Seiten, eine Diagonale ist Symmetrieachse.
+- **Erklärung:** Bei Konstruktionen immer zuerst die gegebenen Eigenschaften markieren.
+
+**[m32 · definition]** Nenne je eine Eigenschaft, die Quadrat, Rechteck und Raute gemeinsam haben – und eine, die sie unterscheidet.
+
+- **Antwort:** Gemeinsam: alle sind Parallelogramme. Unterschied: nur Quadrat hat vier gleiche Seiten UND vier rechte Winkel; Raute hat gleiche Seiten, Rechteck rechte Winkel.
+- **Erklärung:** Hierarchie: Viereck → Parallelogramm → Raute/Rechteck → Quadrat.
+
+---
+
+## Drehung & Punktspiegelung
+
+**Lernziel:** Ich kann Drehungen beschreiben und Koordinaten um 90°/180° drehen.
+
+**Dauer:** ca. 8 Min · **Niveau:** 2/3 · **Grafik:** `drehung`
+
+### Kurz erklärt
+
+Eine Drehung ist festgelegt durch Drehzentrum Z, Drehwinkel und Drehrichtung. Sie ist eine Kongruenzabbildung: Längen, Winkel und Fläche bleiben erhalten.
+
+Die Punktspiegelung ist eine Drehung um 180°.
+
+Für Vektoren gilt: 90° gegen den Uhrzeigersinn (x|y) → (−y|x), 180° → (−x|−y).
+
+**Beispiel:** (3|2) um 90° gegen den Uhrzeigersinn gedreht ergibt (−2|3).
+
+### Abfrage-Fragen (3)
+
+**[m04 · definition]** Was ist eine Drehung und welche Eigenschaften hat sie?
+
+- **Antwort:** Kongruenzabbildung, festgelegt durch Drehzentrum, Drehwinkel und Drehrichtung. Laengen, Winkel und Flaeche bleiben erhalten, das Zentrum bleibt fix.
+- **Erklärung:** Die Punktspiegelung ist der Sonderfall einer Drehung um 180°.
+
+**[m05 · rechnen]** Wie dreht man einen Vektor um 90° bzw. 180°? Gib die Koordinatenregeln.
+
+- **Antwort:** 90° gegen den Uhrzeigersinn: (x|y) -> (-y|x). 90° im Uhrzeigersinn: (x|y) -> (y|-x). 180°: (x|y) -> (-x|-y).
+- **Erklärung:** Rechenweg aufschreiben, nicht nur das Ergebnis: zuerst Regel notieren, dann einsetzen, dann Bildpunkt zum Ursprung addieren.
+
+**[m33 · rechnen]** Drehe den Vektor (4|−1) um 90° im Uhrzeigersinn.
+
+- **Antwort:** (y|−x) = (−1|−4).
+- **Erklärung:** Gegen den Uhrzeigersinn wäre (1|4) – Richtung vorher klären.
+
+---
+
+## Raumgeometrie
+
+**Lernziel:** Ich kann Symmetrien, Axialschnitte und 3D-Koordinaten beschreiben.
+
+**Dauer:** ca. 8 Min · **Niveau:** 2/3 · **Grafik:** `koerper`
+
+### Kurz erklärt
+
+Rotationskörper entstehen, wenn man eine Fläche um eine Achse dreht: Rechteck → Zylinder, Dreieck → Kegel, Halbkreis → Kugel.
+
+Der Axialschnitt ist die Schnittfläche mit einer Ebene durch die Achse.
+
+Im 3D-Koordinatensystem hat ein Punkt drei Koordinaten (x|y|z).
+
+**Beispiel:** Axialschnitt eines Zylinders = Rechteck; Axialschnitt einer Kugel = Kreis.
+
+### Abfrage-Fragen (4)
+
+**[m06 · definition]** Was sind Symmetrieebene, Symmetrieachse und Symmetriezentrum?
+
+- **Antwort:** Ebene spiegelt den Koerper in sich selbst; Achse laesst ihn bei Drehung unveraendert; Zentrum ist Punkt der Punktspiegelung.
+- **Erklärung:** Bei Rotationskoerpern (Zylinder, Kegel, Kugel) ist die Achse zugleich Symmetrieachse.
+
+**[m07 · definition]** Was ist ein Axialschnitt?
+
+- **Antwort:** Schnittflaeche eines Rotationskoerpers mit einer Ebene, die die Achse enthaelt: Zylinder -> Rechteck, Kegel -> Dreieck, Kugel -> Kreis.
+- **Erklärung:** Umgekehrt aus dem Axialschnitt den Koerper benennen koennen.
+
+**[m08 · definition]** Wie ist das dreidimensionale Koordinatensystem aufgebaut?
+
+- **Antwort:** Drei Achsen x, y, z; ein Punkt wird mit drei Koordinaten (x|y|z) angegeben; Ebenen sind z. B. die xy-Ebene mit z = 0.
+- **Erklärung:** Erst die Achse beschriften, dann Punkt fuer Punkt eintragen – Skizze hilft.
+
+**[m36 · definition]** Welcher Rotationskörper entsteht aus einem Rechteck, einem Dreieck, einem Halbkreis?
+
+- **Antwort:** Rechteck → Zylinder, Dreieck → Kegel, Halbkreis → Kugel.
+- **Erklärung:** Umgekehrt aus dem Axialschnitt erkennen.
+
+---
+
+## Terme & binomische Formeln
+
+**Lernziel:** Ich kann Terme umformen, ausklammern und die binomischen Formeln anwenden.
+
+**Dauer:** ca. 10 Min · **Niveau:** 2/3 · **Grafik:** `formel`
+
+### Kurz erklärt
+
+Gleiche Variablen mit gleicher Potenz darf man zusammenfassen. Einen gemeinsamen Faktor klammert man aus (Distributivgesetz).
+
+Die drei binomischen Formeln: (a+b)² = a²+2ab+b², (a−b)² = a²−2ab+b², (a+b)(a−b) = a²−b².
+
+Häufigster Fehler: das gemischte Glied 2ab vergessen.
+
+**Beispiel:** (x+3)² = x²+6x+9 – nicht x²+9.
+
+### Abfrage-Fragen (8)
+
+**[m09 · merksatz]** Schreibe die drei binomischen Formeln auf.
+
+- **Antwort:** (a+b)² = a²+2ab+b² ; (a-b)² = a²-2ab+b² ; (a+b)(a-b) = a²-b².
+- **Erklärung:** Haeufiger Fehler: das gemischte Glied 2ab vergessen. Immer Zwischenschritt aufschreiben.
+
+**[m10 · rechnen]** Löse 3(x-2) = 2x + 5. Beschreibe den Rechenweg.
+
+- **Antwort:** Ausmultiplizieren: 3x-6 = 2x+5 | -2x: x-6 = 5 | +6: x = 11. Probe: 3·9 = 27, 2·11+5 = 27.
+- **Erklärung:** Reihenfolge: Klammern aufloesen -> zusammenfassen -> Variable isolieren -> Probe.
+
+**[m11 · merksatz]** Worauf musst du bei Ungleichungen achten?
+
+- **Antwort:** Beim Multiplizieren oder Dividieren mit einer negativen Zahl dreht sich das Relationszeichen um.
+- **Erklärung:** Beispiel: -2x < 6 -> x > -3. Sonst gelten die gleichen Umformungen wie bei Gleichungen.
+
+**[m12 · definition]** Wie findest du den Extremwert eines quadratischen Terms ax²+bx+c?
+
+- **Antwort:** Quadratische Ergaenzung oder Scheitelpunktform: x_S = -b/(2a), y_S = c - b²/(4a); bei a>0 Minimum, bei a<0 Maximum.
+- **Erklärung:** Extremwertaufgaben oft mit Flaechenberechnung kombiniert: erst Term aufstellen, dann Extremwert bestimmen.
+
+**[m23 · methode]** Wie uebst du Mathe richtig, statt Aufgaben nur durchzulesen?
+
+- **Antwort:** Rechenweg selbst aufschreiben: 1. Was ist gegeben/gesucht? 2. Regel/Formel notieren. 3. Schritt fuer Schritt rechnen. 4. Probe. 5. Bei Fehler die genaue Fehlerstelle markieren.
+- **Erklärung:** Durchlesen einer Musterloesung fuehlt sich nach Koennen an, ist aber Wiedererkennen. Ohne eigenes Blatt kein Lerneffekt.
+
+**[m24 · rechnen]** Vereinfache (x+3)² - (x+3)(x-3). Beschreibe die Schritte.
+
+- **Antwort:** (x²+6x+9) - (x²-9) = x²+6x+9-x²+9 = 6x+18 = 6(x+3).
+- **Erklärung:** Beide binomischen Formeln anwenden, dann Minusklammer aufloesen (Vorzeichen!), dann zusammenfassen und ausklammern.
+
+**[m25 · rechnen]** Klammere aus: 6x² + 9x.
+
+- **Antwort:** 3x(2x + 3). Beide Summanden enthalten 3x.
+- **Erklärung:** Probe: 3x·2x + 3x·3 = 6x² + 9x.
+
+**[m26 · rechnen]** Berechne (2a − 5)² mit Rechenweg.
+
+- **Antwort:** (2a)² − 2·2a·5 + 5² = 4a² − 20a + 25.
+- **Erklärung:** Häufiger Fehler: 2ab vergessen oder Vorzeichen falsch.
+
+---
+
+## Gleichungen & Ungleichungen
+
+**Lernziel:** Ich löse Gleichungen Schritt für Schritt und beachte Vorzeichenregeln.
+
+**Dauer:** ca. 10 Min · **Niveau:** 2/3 · **Grafik:** `waage`
+
+### Kurz erklärt
+
+Reihenfolge: Klammern auflösen → zusammenfassen → Variable auf eine Seite → Zahlen auf die andere → auflösen → Probe.
+
+Bei Ungleichungen dreht sich das Relationszeichen um, wenn man mit einer negativen Zahl multipliziert oder dividiert.
+
+Immer die Lösungsmenge angeben und probeweise einsetzen.
+
+**Beispiel:** −2x < 6 → x > −3 (Zeichen dreht sich um!).
+
+### Abfrage-Fragen (2)
+
+**[m27 · rechnen]** Löse 4(x−1) − 2x = 3x + 5.
+
+- **Antwort:** 4x−4−2x = 3x+5 → 2x−4 = 3x+5 → −9 = x → x = −9.
+- **Erklärung:** Probe: links 4(−10)+18 = −22, rechts −27+5 = −22.
+
+**[m28 · rechnen]** Löse die Ungleichung −3x + 6 ≥ 15.
+
+- **Antwort:** −3x ≥ 9 → x ≤ −3 (Zeichen dreht sich um, weil durch −3 geteilt wird).
+- **Erklärung:** Immer an die Umkehrung denken.
+
+---
+
+## Bruchterme & Bruchgleichungen
+
+**Lernziel:** Ich bestimme die Definitionsmenge und löse Verhältnisgleichungen.
+
+**Dauer:** ca. 9 Min · **Niveau:** 3/3 · **Grafik:** `bruch`
+
+### Kurz erklärt
+
+Ein Bruchterm hat eine Variable im Nenner. Der Nenner darf nie null werden – darum immer zuerst die Definitionsmenge bestimmen.
+
+Bei Verhältnisgleichungen multipliziert man kreuzweise und prüft anschließend gegen die Definitionsmenge.
+
+Vergessene Definitionsmenge kostet in Schulaufgaben regelmäßig Punkte.
+
+**Beispiel:** 3/(x−2): D = alle Zahlen außer 2. x/4 = 3/6 → 6x = 12 → x = 2.
+
+### Abfrage-Fragen (3)
+
+**[m13 · definition]** Was ist ein Bruchterm und warum braucht man eine Definitionsmenge?
+
+- **Antwort:** Ein Term mit einer Variablen im Nenner. Der Nenner darf nicht null werden, daher muessen diese Werte ausgeschlossen werden.
+- **Erklärung:** Beispiel: 3/(x-2) -> D = alle reellen Zahlen ohne 2.
+
+**[m14 · rechnen]** Löse die Verhältnisgleichung x/4 = 3/6. Nenne den Rechenweg.
+
+- **Antwort:** Definitionsmenge: Nenner != 0. Kreuzweise multiplizieren: 6x = 12 -> x = 2. Probe: 2/4 = 3/6 = 0,5.
+- **Erklärung:** Immer zuerst die Definitionsmenge notieren, sonst fehlen Punkte.
+
+**[m29 · definition]** Bestimme die Definitionsmenge von 5/(x²−9).
+
+- **Antwort:** Nenner ≠ 0 → x² ≠ 9 → D = alle Zahlen außer 3 und −3.
+- **Erklärung:** Bei Quadraten im Nenner gibt es oft zwei ausgeschlossene Werte.
+
+---
+
+## Lineare Funktionen
+
+**Lernziel:** Ich deute m und t, zeichne Geraden und berechne Nullstellen.
+
+**Dauer:** ca. 12 Min · **Niveau:** 3/3 · **Grafik:** `gerade`
+
+### Kurz erklärt
+
+Eine Funktion ordnet jedem x genau ein y zu. Bei y = mx + t ist m die Steigung (Δy/Δx) und t der y-Achsenabschnitt.
+
+Zeichnen: t auf der y-Achse markieren, mit dem Steigungsdreieck einen zweiten Punkt setzen, Gerade ziehen.
+
+Nullstelle: y = 0 setzen und nach x auflösen. Parallele Geraden haben gleiches m, orthogonale erfüllen m₁·m₂ = −1.
+
+**Beispiel:** y = 2x − 6: t = −6, m = 2, Nullstelle bei x = 3.
+
+### Abfrage-Fragen (8)
+
+**[m15 · definition]** Wann ist eine Zuordnung eine Funktion?
+
+- **Antwort:** Wenn jedem x-Wert genau ein y-Wert zugeordnet ist (eindeutige Zuordnung).
+- **Erklärung:** Gegenbeispiel: Zu einer Person mehrere Telefonnummern -> keine eindeutige Zuordnung.
+
+**[m16 · definition]** Was bedeuten m und t in y = mx + t?
+
+- **Antwort:** m ist die Steigung (Steigungsdreieck: delta y / delta x), t ist der y-Achsenabschnitt, also der Wert bei x = 0.
+- **Erklärung:** m>0 steigend, m<0 fallend, m=0 waagerechte Gerade; Sonderfall x = konstant: senkrechte Gerade, keine Funktion.
+
+**[m17 · rechnen]** Wie berechnest du die Nullstelle von y = 2x - 6?
+
+- **Antwort:** y = 0 setzen: 2x - 6 = 0 -> 2x = 6 -> x = 3. Nullstelle bei x = 3, Punkt (3|0).
+- **Erklärung:** Immer mit Probe: y(3) = 0. Die Nullstelle ist ein x-Wert, nicht ein Punkt – beides wird verwechselt.
+
+**[m18 · methode]** Wie zeichnest du den Graphen einer linearen Funktion?
+
+- **Antwort:** t auf der y-Achse markieren, mit dem Steigungsdreieck m = delta y / delta x einen zweiten Punkt setzen, Gerade durch beide Punkte ziehen.
+- **Erklärung:** Bei m = 3/2: 2 nach rechts, 3 nach oben. Wertetabelle als Kontrolle.
+
+**[m19 · definition]** Wie haengen die Steigungen paralleler und orthogonaler Geraden zusammen?
+
+- **Antwort:** Parallel: gleiche Steigung m, unterschiedliches t. Orthogonal (senkrecht): m1 · m2 = -1.
+- **Erklärung:** Parallelen haben keine gemeinsame Nullstelle, ausser sie sind identisch.
+
+**[m20 · methode]** Nenne die vier Darstellungsformen einer Funktion und wie man wechselt.
+
+- **Antwort:** Gleichung/Term, Wertetabelle, Graph, verbale Beschreibung. Aus der Gleichung Werte rechnen -> Tabelle -> Punkte zeichnen -> Graph.
+- **Erklärung:** Definitionsmenge und Wertemenge mit angeben, wenn gefragt.
+
+**[m30 · rechnen]** Bestimme die Geradengleichung durch (0|−2) und (2|4).
+
+- **Antwort:** t = −2; m = (4−(−2))/(2−0) = 3 → y = 3x − 2.
+- **Erklärung:** Erst t ablesen, dann m mit dem Steigungsdreieck berechnen.
+
+**[m31 · rechnen]** Wie lautet die Gleichung einer Geraden senkrecht zu y = 2x + 1 durch den Ursprung?
+
+- **Antwort:** m₂ = −1/2 → y = −0,5x.
+- **Erklärung:** Orthogonal: m₁·m₂ = −1.
+
+---
+
+## Daten & Zufall
+
+**Lernziel:** Ich unterscheide Ergebnis und Ereignis und berechne relative Häufigkeiten.
+
+**Dauer:** ca. 8 Min · **Niveau:** 1/3 · **Grafik:** `baum`
+
+### Kurz erklärt
+
+Ein Zufallsexperiment hat bekannte mögliche Ausgänge, ist aber im Einzelfall nicht vorhersagbar und beliebig oft wiederholbar.
+
+Ergebnis = ein Ausgang (z. B. Würfel zeigt 3). Ereignis = eine Menge von Ergebnissen (z. B. gerade Zahl).
+
+Relative Häufigkeit = absolute Häufigkeit / Gesamtzahl.
+
+**Beispiel:** 12 von 60 Würfen eine 6 → absolut 12, relativ 0,2 = 20 %.
+
+### Abfrage-Fragen (4)
+
+**[m21 · definition]** Was ist der Unterschied zwischen Ergebnis und Ereignis?
+
+- **Antwort:** Ergebnis = ein einzelner Ausgang (z. B. Wuerfel zeigt 3). Ereignis = Menge von Ergebnissen (z. B. gerade Zahl = {2,4,6}).
+- **Erklärung:** Baumdiagramm fuer mehrstufige Versuche, Vierfeldertafel fuer zwei Merkmale.
+
+**[m22 · rechnen]** Was sind absolute und relative Haeufigkeit?
+
+- **Antwort:** Absolute Haeufigkeit = Anzahl der Treffer. Relative Haeufigkeit = absolute Haeufigkeit / Gesamtzahl (oft in Prozent).
+- **Erklärung:** Beispiel: 12 von 60 Wuerfen -> absolut 12, relativ 0,2 = 20 %.
+
+**[m34 · definition]** Nenne die vier Bedingungen eines Zufallsexperiments.
+
+- **Antwort:** Festgelegte Bedingungen; mögliche Ergebnisse sind vorher bekannt und genau eines tritt ein; nicht vorhersagbar; beliebig oft wiederholbar.
+- **Erklärung:** Aus dem LehrplanPLUS, Grundlegende Inhalte Jahrgangsstufe 8.
+
+**[m35 · rechnen]** Wie groß ist die relative Häufigkeit, wenn bei 80 Würfen 14 Mal eine 6 fällt?
+
+- **Antwort:** 14/80 = 0,175 = 17,5 %.
+- **Erklärung:** Relativ = Anteil, absolut = Anzahl.
+
+---
+
+## Dreiecke & Kongruenzsätze (Zweig II/III)
+
+**Lernziel:** Ich kenne die Dreiecksungleichung und die vier Kongruenzsätze.
+
+**Dauer:** ca. 10 Min · **Niveau:** 3/3 · **Grafik:** `viereck`
+
+### Kurz erklärt
+
+Dreiecksungleichung: Die Summe zweier Seitenlängen ist immer größer als die dritte. Der längeren Seite liegt der größere Winkel gegenüber.
+
+Kongruenzsätze: SSS (drei Seiten), SWS (zwei Seiten + eingeschlossener Winkel), SSWg/SsW (zwei Seiten + Gegenwinkel der größeren Seite), WSW (eine Seite + zwei anliegende Winkel).
+
+Konstruktion: zuerst die gegebene Strecke zeichnen, dann Kreise um die Endpunkte mit den gegebenen Radien; deren Schnittpunkt ist der dritte Punkt.
+
+**Beispiel:** Bei SSS mit 4 cm, 5 cm, 8 cm: 4+5 > 8, also konstruierbar.
+
+### Abfrage-Fragen (3)
+
+**[m37 · definition]** Was besagt die Dreiecksungleichung?
+
+- **Antwort:** Die Summe zweier Seitenlängen ist stets größer als die dritte Seite.
+- **Erklärung:** Prüfung vor jeder SSS-Konstruktion: 4+5 > 8?
+
+**[m38 · merksatz]** Nenne die vier Kongruenzsätze.
+
+- **Antwort:** SSS, SWS, SSWg (SsW), WSW.
+- **Erklärung:** Bei SSWg muss der Winkel der größeren der beiden Seiten gegenüberliegen.
+
+**[m39 · methode]** Wie konstruierst du ein Dreieck aus drei Seiten (SSS)?
+
+- **Antwort:** Gegebene Strecke AB zeichnen → Kreis um A mit Radius AC → Kreis um B mit Radius BC → Schnittpunkt C verbinden.
+- **Erklärung:** Vorher Dreiecksungleichung prüfen; es gibt zwei spiegelbildliche Lösungen.
+
+---
+
+## Konstruktion & Schrägbilder
+
+**Lernziel:** Ich plane eine Konstruktion mit fünf Bestimmungsstücken und zeichne Schrägbilder.
+
+**Dauer:** ca. 10 Min · **Niveau:** 3/3 · **Grafik:** `koerper`
+
+### Kurz erklärt
+
+Ein allgemeines Viereck ist durch fünf Bestimmungsstücke eindeutig konstruierbar. Vorgehen: Planfigur skizzieren, ein Teildreieck mit einem Kongruenzsatz konstruieren, dann die fehlenden Stücke antragen.
+
+Schrägbild: Schrägbildachse zeichnen, in der Zeichenebene senkrecht dazu verlaufende Strecken verkürzt (Verzerrungsmaßstab q, z. B. 0,5) und unter einem Verzerrungswinkel (z. B. 45°) eintragen.
+
+Immer zuerst Planfigur, dann Reihenfolge der Schritte notieren.
+
+**Beispiel:** Rechteck als Grundfläche einer Pyramide: zuerst AB, dann AD/BC verzerrt, dann Spitze S über dem Diagonalenschnittpunkt M.
+
+### Abfrage-Fragen (3)
+
+**[m40 · definition]** Was sind die 'fünf Bestimmungsstücke' eines Vierecks?
+
+- **Antwort:** Fünf unabhängige Angaben (Seiten, Winkel, Diagonalen), die das Viereck eindeutig festlegen.
+- **Erklärung:** Vorgehen: Planfigur → Teildreieck mit Kongruenzsatz → restliche Stücke antragen.
+
+**[m41 · definition]** Was bedeuten Verzerrungsmaßstab q und Verzerrungswinkel bei Schrägbildern?
+
+- **Antwort:** q gibt an, wie stark Tiefenlinien verkürzt werden (z. B. 0,5); der Winkel gibt ihre Richtung an (z. B. 45°).
+- **Erklärung:** Linien in der Zeichenebene bleiben unverzerrt.
+
+**[m42 · definition]** Wie prüfst du eine Konstruktion?
+
+- **Antwort:** Alle gegebenen Maße nachmessen, Reihenfolge der Schritte kontrollieren und die Planfigur mit dem Ergebnis vergleichen.
+- **Erklärung:** Saubere Hilfslinien dünn, Ergebnislinien kräftig zeichnen.
+
+---

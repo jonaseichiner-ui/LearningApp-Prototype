@@ -1,0 +1,122 @@
+# Religion (ev.) — Klasse 8 (Stoff-Modul)
+
+**Thema:** Reformation, Ökumene, Propheten, Buddhismus
+
+**Hinweis:** Alternative zu Ethik / katholischer Religionslehre.
+
+> **So benutzen:** Lerntext EINMAL kurz lesen, dann die Fragen ohne Blick beantworten.
+> Fehler sofort erklären und an Tag 1 / 3 / 7 / 14 wiederholen. Nicht mehrmals durchlesen.
+
+## Quellen
+
+- https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/8/evangelische-religionslehre
+
+**Rechtliches:** Es wurden keine Aufgaben aus Schulbüchern kopiert. Alle Fragen sind neu formuliert; Grundlage sind öffentlich zugängliche Lehrpläne und Materialien.
+**Wichtig:** Es zaehlt, was die Lehrkraft tatsaechlich im Unterricht / OneNote behandelt hat.
+
+---
+
+## Martin Luther & Reformation
+
+**Lernziel:** Ich nenne zentrale reformatorische Einsichten und ihre Folgen.
+
+**Dauer:** ca. 10 Min · **Niveau:** 2/3 · **Grafik:** `zeitstrahl`
+
+### Kurz erklärt
+
+Ausgangslage um 1500: Missstaende in der Kirche, Notlage der Bevoelkerung, kulturelle Aufbrueche. Luther kritisierte den Ablasshandel.
+
+Zentrale Einsichten: Rechtfertigung allein aus Gnade, Bedeutung der Bibel (sola scriptura), Priestertum aller Getauften, ein neues Gottesbild.
+
+Folgen: Spaltung in evangelische und katholische Kirche, Bibeluebersetzung und Entwicklung des Hochdeutschen, deutschsprachiger Gottesdienst, Katechismus, Landeskirchen.
+
+**Beispiel:** Kritisch zu sehen: Luthers Haltung im Bauernkrieg und seine Aeusserungen ueber Juden.
+
+### Abfrage-Fragen (2)
+
+**[re01 · merksatz]** Nenne drei zentrale reformatorische Einsichten.
+
+- **Antwort:** Rechtfertigung allein aus Gnade; die Bibel als maßgebliche Quelle (sola scriptura); Priestertum aller Getauften.
+- **Erklärung:** Dazu ein verändertes Gottesbild: der befreiende Zuspruch des Evangeliums.
+
+**[re02 · definition]** Welche bleibende Bedeutung hat Luthers Bibelübersetzung?
+
+- **Antwort:** Sie machte die Bibel deutschsprachig zugänglich und prägte die Entwicklung des Hochdeutschen.
+- **Erklärung:** Dazu: deutschsprachiger Gottesdienst, Katechismus, Landeskirchen.
+
+---
+
+## Ökumene – Einheit in der Vielfalt
+
+**Lernziel:** Ich erklaere Ökumene und nenne Unterschiede zwischen den Konfessionen.
+
+**Dauer:** ca. 8 Min · **Niveau:** 2/3 · **Grafik:** `quelle`
+
+### Kurz erklärt
+
+Ökumene meint das Miteinander der christlichen Kirchen trotz Trennungen: evangelisch-lutherisch, reformiert, Freikirchen, roemisch-katholisch, orthodox.
+
+Unterschiede betreffen Amtsverstaendnis, Sakramente, Gottesdienst und Kirchenordnung; verbindend sind Taufe, Bibel und Glaube an Christus.
+
+Beispiele weltweiter Ökumene: Taizé, Partnerkirchen, CVJM/YMCA.
+
+**Beispiel:** „Einheit in Vielfalt“ heisst nicht, Unterschiede wegdiskutieren.
+
+### Abfrage-Fragen (1)
+
+**[re03 · definition]** Was bedeutet Ökumene?
+
+- **Antwort:** Das Miteinander und die Annäherung der christlichen Kirchen bei bleibenden Unterschieden.
+- **Erklärung:** Beispiel: Taizé, Partnerkirchen, gemeinsame Gottesdienste.
+
+---
+
+## Propheten & Gerechtigkeit
+
+**Lernziel:** Ich deute prophetische Rede und uebertrage sie auf heutige Fragen.
+
+**Dauer:** ca. 9 Min · **Niveau:** 2/3 · **Grafik:** `quelle`
+
+### Kurz erklärt
+
+Propheten treten in der Koenigs- und Exilszeit Israels auf. Sie klagen Abkehr von Gott, soziale Ungerechtigkeit und leere Rituale an und rufen zur Umkehr.
+
+Struktur: Botenformel, Klagewort, Drohspruch; daneben Heilsworte (Jes 11).
+
+Heute: Einsatz fuer Gerechtigkeit, Frieden und Bewahrung der Schoepfung als 'prophetisches Wirken'.
+
+**Beispiel:** Botenformel: „So spricht der HERR“ – der Prophet spricht nicht aus eigener Vollmacht.
+
+### Abfrage-Fragen (1)
+
+**[re04 · merksatz]** Nenne drei Themen prophetischer Kritik.
+
+- **Antwort:** Abkehr von Gott, soziale Ungerechtigkeit, Kultkritik (Rituale ohne Haltung).
+- **Erklärung:** Propheten rufen zur Umkehr und kündigen Heil an.
+
+---
+
+## Buddhismus
+
+**Lernziel:** Ich stelle die vier edlen Wahrheiten und den Lebensweg des Buddha dar.
+
+**Dauer:** ca. 9 Min · **Niveau:** 2/3 · **Grafik:** `quelle`
+
+### Kurz erklärt
+
+Siddhartha Gautama verlaesst ein behuetetes Leben, begegnet Alter, Krankheit und Tod und sucht nach einem Ausweg aus dem Leid. Unter dem Bodhi-Baum erlangt er Erleuchtung.
+
+Vier edle Wahrheiten: Das Leid, seine Ursache (Begehren/Anhaften), seine Aufhebung und der edle achtfache Pfad.
+
+Vergleich mit dem Christentum: Erloesung durch eigene Einsicht vs. durch Gottes Gnade.
+
+**Beispiel:** Drei Zufluchten: Buddha, Dharma (Lehre), Sangha (Gemeinschaft).
+
+### Abfrage-Fragen (1)
+
+**[re05 · definition]** Was sind die drei Zufluchten?
+
+- **Antwort:** Buddha, Dharma (Lehre), Sangha (Gemeinschaft).
+- **Erklärung:** Entsprechung im Christentum: Gemeinde/Kirche als Gemeinschaft der Glaubenden.
+
+---
