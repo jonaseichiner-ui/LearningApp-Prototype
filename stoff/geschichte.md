@@ -31,9 +31,17 @@ Montesquieu forderte die Teilung der Staatsgewalt in Gesetzgebung, Regierung und
 
 Diese Ideen stehen hinter 1776 und 1789.
 
+#### Denker der Aufklärung & Staatsformen
+
+| Denker / Begriff | Kernidee | Folge für moderne Demokratien |
+|---|---|---|
+| Montesquieu | Gewaltenteilung: Legislative (Gesetze), Exekutive (Ausführung), Judikative (Gerichte) | Verhindert Machtmissbrauch wie im Absolutismus |
+| Rousseau | Volkssouveränität: Alle Staatsgewalt geht vom Volk aus | Demokratie & Wahlen |
+| Immanuel Kant | „Sapere aude!“ — Ausgang des Menschen aus selbstverschuldeter Unmündigkeit | Mündiger Bürger, Meinungs- und Pressefreiheit |
+
 **Beispiel:** „Habe Mut, dich deines eigenen Verstandes zu bedienen“ (Kant) – kurz und typisch für die Epoche.
 
-### Abfrage-Fragen (8)
+### Abfrage-Fragen (9)
 
 **[g01 · definition]** Nenne die Kerngedanken der Aufklaerung.
 
@@ -74,6 +82,11 @@ Diese Ideen stehen hinter 1776 und 1789.
 
 - **Antwort:** Teilung der Staatsgewalt in Legislative, Exekutive und Judikative zur Kontrolle der Macht.
 - **Erklärung:** Heute Kernmerkmal von Rechtsstaatlichkeit.
+
+**[w8_gs10 · definition]** Welche drei Staatsgewalten trennt Montesquieu in seiner Gewaltenteilung?
+
+- **Antwort:** Legislative (gesetzgebende Gewalt), Exekutive (ausführende Gewalt) und Judikative (rechtsprechende Gewalt).
+- **Erklärung:** So kontrollieren sich die Gewalten gegenseitig (Gegenentwurf zum Absolutismus).
 
 ---
 
@@ -148,7 +161,7 @@ Der Widerstand gegen die französische Herrschaft förderte das deutsche Nationa
 
 **Beispiel:** Datenkette: 1804 Kaisertum · 1806 Ende HRR + Königreich Bayern · 1813/15 Befreiungskriege.
 
-### Abfrage-Fragen (4)
+### Abfrage-Fragen (5)
 
 **[g08 · definition]** Was bedeutet Saekularisation?
 
@@ -169,6 +182,11 @@ Der Widerstand gegen die französische Herrschaft förderte das deutsche Nationa
 
 - **Antwort:** Überführung kirchlicher Besitztümer und Herrschaftsrechte in staatlichen Besitz; Kern der Modernisierung Bayerns unter Montgelas.
 - **Erklärung:** 1806: Ende des HRR und Gründung des Königreichs Bayern.
+
+**[w8_gs11 · merksatz]** Welche politischen Veränderungen brachte das Jahr 1806 für Bayern unter Minister Montgelas?
+
+- **Antwort:** Bayern wurde Königreich im Rheinbund, vergrößerte sein Gebiet und erhielt durch Säkularisation und Reformen ein einheitliches, modernes Staatswesen (1808 erste Verfassung).
+- **Erklärung:** Viele heutige bayerische Strukturen stammen aus dieser Reformzeit.
 
 ---
 
@@ -271,9 +289,22 @@ Einerseits: Stabilität, Sozialgesetzgebung, wirtschaftliche Modernisierung. And
 
 Historiengemälde zur Reichsgründung sind bewusste Inszenierungen – ihre Aussagekraft ist begrenzt.
 
+#### Pflichtdaten Geschichte 8 (1776–1890) auf einen Blick
+
+| Jahr / Epoche | Ereignis | Historische Bedeutung |
+|---|---|---|
+| 1776 | Unabhängigkeitserklärung der USA | Menschenrechte & Aufklärung erstmals in Verfassungspraxis (4. Juli) |
+| 1789 | Beginn Französische Revolution (14. Juli Bastille) | Ende des Absolutismus, Erklärung der Menschen- und Bürgerrechte |
+| 1806 | Bayern wird Königreich (Rheinbund, Montgelas) | Säkularisation, Verfassung 1808/1818, modernes Verwaltungssystem |
+| 1814/15 | Wiener Kongress | Restauration, Deutscher Bund (Fürstenbund unter Österreichs Führung) |
+| 1832 | Hambacher Fest | Forderung nach nationaler Einheit, Freiheit und Volkssouveränität |
+| 1848/49 | Märzrevolution & Paulskirchenparlament | Erstes gesamtdeutsches Parlament, Grundrechte (scheitert an Fürsten) |
+| 1871 | Gründung des Deutschen Kaiserreichs (18. Jan.) | „Kleindeutsche Lösung“ unter Preußen; Reichskanzler Bismarck, Dreiklassenwahlrecht Preußen vs. allg. Männerwahlrecht Reichstag |
+| 1883–1889 | Bismarcks Sozialgesetze | Kranken-, Unfall- und Rentenversicherung (Reaktion auf Soziale Frage) |
+
 **Beispiel:** „Ambivalent“ heißt hier: zwei gegensätzliche Seiten gleichzeitig benennen und belegen.
 
-### Abfrage-Fragen (3)
+### Abfrage-Fragen (4)
 
 **[g17 · definition]** Nenne die grundlegenden Daten und Begriffe zum Deutschen Kaiserreich.
 
@@ -289,6 +320,11 @@ Historiengemälde zur Reichsgründung sind bewusste Inszenierungen – ihre Auss
 
 - **Antwort:** Stabilität, Sozialgesetzgebung, Modernisierung einerseits; Obrigkeitsstaat, Militarismus, Nationalismus andererseits.
 - **Erklärung:** „Ambivalent“ heißt: beide Seiten benennen und belegen.
+
+**[w8_gs12 · warum]** Warum schuf Reichskanzler Bismarck in den 1880er-Jahren die Sozialversicherungen (Kranken-, Unfall-, Rentenversicherung)?
+
+- **Antwort:** Einerseits um die akute Not der Arbeiter (Soziale Frage) zu mildern, andererseits um der Sozialdemokratie politischen Rückhalt zu entziehen (Zuckerbrot neben dem Sozialistengesetz).
+- **Erklärung:** Sie bildeten die Grundlage des heutigen deutschen Sozialstaats.
 
 ---
 

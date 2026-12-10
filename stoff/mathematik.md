@@ -33,9 +33,20 @@ Quadrat ist Sonderfall von Raute UND Rechteck; Rechteck und Raute sind Sonderfä
 
 Merke: Je mehr Eigenschaften, desto spezieller das Viereck.
 
+#### Alle 6 Viereckstypen — Seiten, Winkel, Diagonalen & Symmetrie
+
+| Viereck | Seiten & Winkel | Diagonalen & Symmetrie | Flächeninhalt A |
+|---|---|---|---|
+| Quadrat | 4 gleich lange Seiten, 4× 90° | gleich lang, senkrecht, halbieren sich · 4 Sym.-Achsen + punktsym. | A = a² = ½·e² |
+| Rechteck | gegenüber gleich lang, 4× 90° | gleich lang, halbieren sich · 2 Mittelsenkr. + punktsym. | A = a · b |
+| Raute (Rhombus) | 4 gleich lange Seiten, gegenüber gl. Winkel | stehen senkrecht, halbieren sich · 2 Diagonalen als Achsen + punktsym. | A = ½ · e · f = a · h |
+| Parallelogramm | gegenüber parallel & gleich lang | halbieren sich · KEINE Achse, punktsymmetrisch | A = g · h |
+| Gleichschenkl. Trapez | ein Paar parallel, Schenkel gleich lang | gleich lang, Basiswinkel gleich · 1 Symmetrieachse | A = ½ · (a + c) · h |
+| Drachenviereck | je zwei anliegende Seiten gleich lang | stehen senkrecht, eine halbiert die andere · 1 Sym.-Achse | A = ½ · e · f |
+
 **Beispiel:** Parallelogramm: gegenüberliegende Seiten parallel und gleich lang, Diagonalen halbieren einander.
 
-### Abfrage-Fragen (4)
+### Abfrage-Fragen (5)
 
 **[m01 · definition]** Nenne die charakteristischen Eigenschaften eines Parallelogramms.
 
@@ -57,6 +68,11 @@ Merke: Je mehr Eigenschaften, desto spezieller das Viereck.
 - **Antwort:** Gemeinsam: alle sind Parallelogramme. Unterschied: nur Quadrat hat vier gleiche Seiten UND vier rechte Winkel; Raute hat gleiche Seiten, Rechteck rechte Winkel.
 - **Erklärung:** Hierarchie: Viereck → Parallelogramm → Raute/Rechteck → Quadrat.
 
+**[w8_ma15 · definition]** Welche beiden besonderen Vierecke haben senkrecht aufeinander stehende Diagonalen?
+
+- **Antwort:** Quadrat, Raute und Drachenviereck.
+- **Erklärung:** Nur bei Quadrat und Raute halbieren sich die senkrechten Diagonalen zusätzlich gegenseitig.
+
 ---
 
 ## Drehung & Punktspiegelung
@@ -72,6 +88,15 @@ Eine Drehung ist festgelegt durch Drehzentrum Z, Drehwinkel und Drehrichtung. Si
 Die Punktspiegelung ist eine Drehung um 180°.
 
 Für Vektoren gilt: 90° gegen den Uhrzeigersinn (x|y) → (−y|x), 180° → (−x|−y).
+
+#### Drehung & Punktspiegelung (Mathe 8 I) — alle Abbildungsregeln
+
+| Drehwinkel φ (um O(0|0)) | Vektor-Regel (x|y) → ? | Eigenschaften |
+|---|---|---|
+| φ = +90° (gegen Uhrzeiger) | (x | y) → (−y | x) | Koordinaten tauschen, neuer x-Wert ändert Vorzeichen |
+| φ = −90° (mit Uhrzeiger) | (x | y) → (y | −x) | Koordinaten tauschen, neuer y-Wert ändert Vorzeichen |
+| φ = 180° (Punktspiegelung) | (x | y) → (−x | −y) | Beide Vorzeichen drehen um; Bildgeraden sind parallel |
+| Allgemein um Z(x_Z|y_Z) | Erst ZP = P − Z drehen, dann + Z | Kongruenzabbildung: längen-, winkel- und flächentreu |
 
 **Beispiel:** (3|2) um 90° gegen den Uhrzeigersinn gedreht ergibt (−2|3).
 
@@ -107,6 +132,15 @@ Rotationskörper entstehen, wenn man eine Fläche um eine Achse dreht: Rechteck 
 Der Axialschnitt ist die Schnittfläche mit einer Ebene durch die Achse.
 
 Im 3D-Koordinatensystem hat ein Punkt drei Koordinaten (x|y|z).
+
+#### Raumgeometrie: Rotationskörper, Axialschnitte & Schrägbild
+
+| Körper / Regel | Entstehung / Axialschnitt | Merkregel (Schrägbild / 3D) |
+|---|---|---|
+| Zylinder | Rechteck rotiert um Seite → Axialschnitt: Rechteck | 2 kongruente Kreisflächen + gekrümmte Mantelfläche |
+| Kegel | Rechtw. Dreieck rotiert um Kathete → Axialschnitt: gleichsch. Dreieck | Kreisgrundfläche + Spitze; Seitenlinie s² = r² + h² |
+| Kugel | Halbkreis rotiert um Durchmesser → Axialschnitt: Kreis | Alle Punkte haben gleichen Abstand r vom Mittelpunkt M |
+| Schrägbild-Regeln | Verzerrungswinkel ω = 45° · Verkürzungsfaktor q = 0,5 | Frontfläche in wahrer Größe; Tiefenlinien unter 45° halb so lang |
 
 **Beispiel:** Axialschnitt eines Zylinders = Rechteck; Axialschnitt einer Kugel = Kreis.
 
@@ -147,6 +181,15 @@ Gleiche Variablen mit gleicher Potenz darf man zusammenfassen. Einen gemeinsamen
 Die drei binomischen Formeln: (a+b)² = a²+2ab+b², (a−b)² = a²−2ab+b², (a+b)(a−b) = a²−b².
 
 Häufigster Fehler: das gemischte Glied 2ab vergessen.
+
+#### Binomische Formeln, Potenz- & Klammerregeln (Mathe 8 I)
+
+| Regel | Formel | Beispiel |
+|---|---|---|
+| 1. Binomische Formel | (a + b)² = a² + 2ab + b² | (x + 3)² = x² + 6x + 9 |
+| 2. Binomische Formel | (a − b)² = a² − 2ab + b² | (2x − 5)² = 4x² − 20x + 25 |
+| 3. Binomische Formel | (a + b)(a − b) = a² − b² | (x + 4)(x − 4) = x² − 16 |
+| Scheitelform (Extremwert) | T(x) = a(x − x_S)² + y_S | a > 0 → Min y_S; a < 0 → Max y_S bei x = x_S |
 
 **Beispiel:** (x+3)² = x²+6x+9 – nicht x²+9.
 
@@ -208,9 +251,18 @@ Bei Ungleichungen dreht sich das Relationszeichen um, wenn man mit einer negativ
 
 Immer die Lösungsmenge angeben und probeweise einsetzen.
 
+#### Lineare Gleichungen & Ungleichungen — Lösungsfälle & Inversionsregel
+
+| Fall / Regel | Ergebnis nach Umformung | Lösungsmenge L |
+|---|---|---|
+| Eindeutige Lösung | x = a (z. B. x = 4) | L = {4} (falls 4 ∈ G) |
+| Wahre Aussage | 0 = 0 oder 5 = 5 | L = G (alle Zahlen der Grundmenge) |
+| Falsche Aussage | 0 = 7 oder 3 < 1 | L = ∅ (leere Menge / keine Lösung) |
+| Inversionsregel (Ungl.) | Multiplikation/Division mit NEGATIVER Zahl | Ungleichheitszeichen dreht sich um! (< ↔ >, ≤ ↔ ≥) |
+
 **Beispiel:** −2x < 6 → x > −3 (Zeichen dreht sich um!).
 
-### Abfrage-Fragen (2)
+### Abfrage-Fragen (4)
 
 **[m27 · rechnen]** Löse 4(x−1) − 2x = 3x + 5.
 
@@ -221,6 +273,16 @@ Immer die Lösungsmenge angeben und probeweise einsetzen.
 
 - **Antwort:** −3x ≥ 9 → x ≤ −3 (Zeichen dreht sich um, weil durch −3 geteilt wird).
 - **Erklärung:** Immer an die Umkehrung denken.
+
+**[w8_ma10 · fehler]** Was passiert beim Lösen einer Ungleichung, wenn man beide Seiten durch −3 teilt (Inversionsregel)?
+
+- **Antwort:** Das Ungleichheitszeichen dreht sich um (z. B. wird aus < ein > und aus ≤ ein ≥).
+- **Erklärung:** Beispiel: −3x < 12 | :(−3) ⇒ x > −4.
+
+**[w8_ma11 · definition]** Wann hat eine lineare Gleichung L = G und wann L = ∅?
+
+- **Antwort:** Bei einer immer wahren Aussage (z. B. 0 = 0) gilt L = G; bei einer falschen Aussage (z. B. 0 = 5) gilt L = ∅.
+- **Erklärung:** G ist die Grundmenge; L = ∅ bedeutet, keine Zahl löst die Gleichung.
 
 ---
 
@@ -238,9 +300,18 @@ Bei Verhältnisgleichungen multipliziert man kreuzweise und prüft anschließend
 
 Vergessene Definitionsmenge kostet in Schulaufgaben regelmäßig Punkte.
 
+#### Bruchterme & Bruchgleichungen — Schritte ohne Fehler
+
+| Schritt | Regel | Beispiel |
+|---|---|---|
+| 1. Definitionsmenge D | Jeden Nenner = 0 setzen und ausschließen! | bei 3/(x − 2): x − 2 = 0 ⇒ x = 2 ⇒ D = ℚ \ {2} |
+| 2. Kürzen | Nur aus Produkten kürzen (vorher faktorisieren!) | (x² − 9)/(x − 3) = (x − 3)(x + 3)/(x − 3) = x + 3 |
+| 3. Gleichung lösen | Mit Hauptnenner multiplizieren (oder über Kreuz) | 3/(x−2) = 6/(x+1) ⇒ 3(x+1) = 6(x−2) |
+| 4. Abgleich mit D | Lösung nur gültig, wenn sie in D liegt! | ergibt x = 2 bei D = ℚ\{2} ⇒ L = ∅ (Scheinlösung!) |
+
 **Beispiel:** 3/(x−2): D = alle Zahlen außer 2. x/4 = 3/6 → 6x = 12 → x = 2.
 
-### Abfrage-Fragen (3)
+### Abfrage-Fragen (4)
 
 **[m13 · definition]** Was ist ein Bruchterm und warum braucht man eine Definitionsmenge?
 
@@ -256,6 +327,11 @@ Vergessene Definitionsmenge kostet in Schulaufgaben regelmäßig Punkte.
 
 - **Antwort:** Nenner ≠ 0 → x² ≠ 9 → D = alle Zahlen außer 3 und −3.
 - **Erklärung:** Bei Quadraten im Nenner gibt es oft zwei ausgeschlossene Werte.
+
+**[w8_ma12 · rechnen]** Bestimme die Definitionsmenge D (in ℚ) für den Bruchterm (x + 1) / (x² − 9).
+
+- **Antwort:** D = ℚ \ {−3; 3}, weil x² − 9 = 0 für x = 3 und x = −3 den Nenner zu null macht.
+- **Erklärung:** Durch 0 darf man nie teilen!
 
 ---
 
@@ -273,9 +349,19 @@ Zeichnen: t auf der y-Achse markieren, mit dem Steigungsdreieck einen zweiten Pu
 
 Nullstelle: y = 0 setzen und nach x auflösen. Parallele Geraden haben gleiches m, orthogonale erfüllen m₁·m₂ = −1.
 
+#### Lineare Funktionen, Geraden & Determinanten (Mathe 8 I)
+
+| Begriff | Formel / Bedingung | Bedeutung / Beispiel |
+|---|---|---|
+| Geradengleichung | y = m · x + t | m = Steigung, t = y-Achsenabschnitt (Punkt (0|t)) |
+| Steigung aus 2 Punkten | m = (y₂ − y₁) / (x₂ − x₁) | Durch Steigungsdreieck Δy / Δx ablesbar |
+| Nullstelle | y = 0 setzen ⇒ x_N = −t / m | Schnittpunkt mit der x-Achse N(x_N | 0) |
+| Parallele / Orthogonale | parallel: m₁ = m₂ · orthogonal: m₁ · m₂ = −1 | m₁ = 2 ⇒ orthogonal m₂ = −0,5 |
+| Determinante (Fläche) | A_Δ = ½ · |x₁·y₂ − y₁·x₂| | Spannvektoren AB, AC gegen den Uhrzeigersinn! |
+
 **Beispiel:** y = 2x − 6: t = −6, m = 2, Nullstelle bei x = 3.
 
-### Abfrage-Fragen (8)
+### Abfrage-Fragen (9)
 
 **[m15 · definition]** Wann ist eine Zuordnung eine Funktion?
 
@@ -317,6 +403,11 @@ Nullstelle: y = 0 setzen und nach x auflösen. Parallele Geraden haben gleiches 
 - **Antwort:** m₂ = −1/2 → y = −0,5x.
 - **Erklärung:** Orthogonal: m₁·m₂ = −1.
 
+**[w8_ma13 · rechnen]** Berechne die Nullstelle der linearen Funktion y = 2x − 6.
+
+- **Antwort:** y = 0 ⇒ 2x − 6 = 0 ⇒ x = 3; Nullstelle ist N(3 | 0).
+- **Erklärung:** Nullstelle = Schnittpunkt mit der x-Achse, dort ist immer y = 0.
+
 ---
 
 ## Daten & Zufall
@@ -333,9 +424,18 @@ Ergebnis = ein Ausgang (z. B. Würfel zeigt 3). Ereignis = eine Menge von Ergebn
 
 Relative Häufigkeit = absolute Häufigkeit / Gesamtzahl.
 
+#### Daten & Zufall — Baumdiagramm, Pfadregeln & Vierfeldertafel
+
+| Regel | Formel | Wann anwenden? |
+|---|---|---|
+| Relative Häufigkeit | h_n(E) = absolute Häufigkeit k / Gesamtzahl n | Auswertung von Versuchsreihen (Gesetz der großen Zahlen) |
+| 1. Pfadregel (Produkt) | P(Pfad) = p₁ · p₂ · … | Wahrscheinlichkeit entlang EINES Pfades im Baum |
+| 2. Pfadregel (Summe) | P(Ereignis) = P(Pfad 1) + P(Pfad 2) + … | Mehrere Pfade führen zum günstigen Ereignis |
+| Gegenereignis | P(Ē) = 1 − P(E) | Schneller bei „mindestens einmal“ (1 − P(keinmal)) |
+
 **Beispiel:** 12 von 60 Würfen eine 6 → absolut 12, relativ 0,2 = 20 %.
 
-### Abfrage-Fragen (4)
+### Abfrage-Fragen (5)
 
 **[m21 · definition]** Was ist der Unterschied zwischen Ergebnis und Ereignis?
 
@@ -356,6 +456,11 @@ Relative Häufigkeit = absolute Häufigkeit / Gesamtzahl.
 
 - **Antwort:** 14/80 = 0,175 = 17,5 %.
 - **Erklärung:** Relativ = Anteil, absolut = Anzahl.
+
+**[w8_ma14 · merksatz]** Wie lauten die 1. und 2. Pfadregel beim Baumdiagramm?
+
+- **Antwort:** 1. Pfadregel (entlang eines Pfades): Wahrscheinlichkeiten multiplizieren. 2. Pfadregel (mehrere günstige Pfade): Pfadwahrscheinlichkeiten addieren.
+- **Erklärung:** Für „mindestens einmal“ ist oft das Gegenereignis 1 − P(keinmal) am schnellsten.
 
 ---
 

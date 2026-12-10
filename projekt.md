@@ -77,18 +77,21 @@ Because no private OneNote material was shared, the curriculum is built from pub
 
 ## 5. Curriculum Modules (All Built)
 
-| Subject Group | Topics | Questions | Source Module(s) |
-|---|---|---|---|
-| Physik | 11 | 58 | `tools/karten.py`, `stoff2.py`, `stoff4.py` + `stoff/physik-thermodynamik.md` |
-| Mathematik | 10 | 42 | `tools/karten.py`, `stoff2.py`, `stoff4.py` |
-| Deutsch | 8 | 33 | `tools/karten.py`, `stoff2.py`, `stoff4.py` |
-| Geschichte | 10 | 39 | `tools/karten.py`, `stoff2.py`, `stoff4.py` |
-| Geographie | 8 | 35 | `tools/karten.py`, `stoff2.py`, `stoff4.py` |
-| Biologie | 7 | 33 | `tools/karten.py`, `stoff2.py`, `stoff4.py` |
-| Chemie | 9 | 43 | `tools/karten.py`, `stoff2.py`, `stoff4.py` |
-| 15 additional subjects (Englisch → Sport) | 58 | 93 | `tools/stoff3.py` |
+| Subject Group | Topics | Questions | Reference Tables | Source Module(s) |
+|---|---|---|---|---|
+| Physik (I) | 16 | 73 | 5 | `tools/karten.py`, `stoff2.py`, `stoff4.py`, `stoff5.py`, `stoff6_englisch.py`, `stoff7_vorrueckung.py` |
+| Mathematik (I) | 12 | 53 | 8 | `tools/karten.py`, `stoff2.py`, `stoff4.py`, `stoff5.py`, `stoff6_englisch.py`, `stoff7_vorrueckung.py` |
+| Deutsch | 9 | 39 | 4 | `tools/karten.py`, `stoff2.py`, `stoff4.py`, `stoff5.py`, `stoff6_englisch.py`, `stoff7_vorrueckung.py` |
+| Englisch | 17 | 43 | 10 | `tools/stoff3.py`, `stoff5.py`, `stoff6_englisch.py` |
+| Chemie (I) | 10 | 51 | 6 | `tools/karten.py`, `stoff2.py`, `stoff4.py`, `stoff5.py`, `stoff7_vorrueckung.py` |
+| Biologie | 7 | 36 | 3 | `tools/karten.py`, `stoff2.py`, `stoff4.py`, `stoff7_vorrueckung.py` |
+| Geschichte | 10 | 42 | 2 | `tools/karten.py`, `stoff2.py`, `stoff4.py`, `stoff7_vorrueckung.py` |
+| Geographie | 9 | 39 | 3 | `tools/karten.py`, `stoff2.py`, `stoff4.py`, `stoff5.py`, `stoff7_vorrueckung.py` |
+| Informationstechnologie (I) | 7 | 17 | 3 | `tools/stoff3.py`, `stoff5.py`, `stoff7_vorrueckung.py` |
+| Ethik & Religion (kath./ev.) | 13 | 20 | 3 | `tools/stoff3.py`, `stoff7_vorrueckung.py` |
+| Remaining elective/arts/sport subjects (10) | 35 | 57 | — | `tools/stoff3.py` |
 
-**Total: 22 subjects · 138 topics · 419 questions (WPFG I Grade 8 full-year coverage via `tools/stoff5.py`).** Topic overview: `docs/stoff-uebersicht.md`. Machine-readable database: `data/karten.json`. Readable subject modules: `stoff/*.md`.
+**Total: 22 subjects · 145 topics · 470 questions · 47 structured reference tables (all Grade 8 promotion subjects via `tools/stoff5.py`, `stoff6_englisch.py`, `stoff7_vorrueckung.py`).** Topic overview: `docs/stoff-uebersicht.md`. Machine-readable database: `data/karten.json`. Readable subject modules: `stoff/*.md`.
 
 ---
 
@@ -114,6 +117,9 @@ tools/karten.py               Base core-subject cards (171)
 tools/stoff2.py               Core texts, 48 topics, 71 extra cards, sources
 tools/stoff3.py               15 additional subjects (58 topics, 93 cards)
 tools/stoff4.py               15 supplementary core topics (41 cards)
+tools/stoff5.py               WPFG I full-year chapters (BEREICHE_MAP) + 17 topics, 43 cards
+tools/stoff6_englisch.py      Complete English tenses, forms & reference tables (+7 topics, +19 cards)
+tools/stoff7_vorrueckung.py   Reference tables & drills across all promotion subjects (+32 cards, +37 tables)
 tools/build.py                Generates index.html, data/karten.json, stoff/*.md, docs/
 data/karten.json              Machine-readable curriculum database
 stoff/*.md                    Readable Markdown modules
@@ -128,7 +134,7 @@ tests/smoke_test.js           Node VM DOM regression & smoke test suite
 ## 8. STATUS (2026-12-10, Version 4)
 
 - **Fully built, hardened, and tested** (`python3 tools/build.py` + `node tests/smoke_test.js` passing, CI workflow in `.github/workflows/ci.yml`).
-- **Curriculum:** All 22 Bavarian Realschule Grade 8 subjects · 145 topics · 438 questions, with full-year WPFG I chapters, complete English tenses/forms/tables (`stoff6_englisch.py`), mobile drawer & bottom bar, Arena.ai Research Dark-Mode default (+ Light toggle), and interactive offline Mini-Erklärvideos.
+- **Curriculum:** All 22 Bavarian Realschule Grade 8 subjects · 145 topics · 470 questions · 47 reference tables across every promotion subject (`stoff5.py`, `stoff6_englisch.py`, `stoff7_vorrueckung.py`), mobile drawer & bottom bar, Arena.ai Research Dark-Mode default (+ Light toggle), and interactive offline Mini-Erklärvideos.
 - **Open:** Teacher-specific phrasing and formulas from the student's notebook/OneNote (must be supplied by the learner); upcoming exam dates noted in earlier sessions (Physics 11.12., German 14.12., Chemistry 18.12.).
 - **Next step:** Use daily (2 × 25 min), refine cards from class notebooks after exams.
 
@@ -156,3 +162,9 @@ tests/smoke_test.js           Node VM DOM regression & smoke test suite
 - **2026-12-10 (9)** — **Version 4: WPFG I Grade 8 completion, 3-level hierarchy, Arena.ai Dark Mode & Mini-Erklärvideos:**
   - Added `tools/stoff5.py` with LehrplanPLUS Grade 8 WPFG I expansion (+17 topics, +43 cards across Physics I, Math I, English, IT, Chemistry I, German, Geography) and full-year `BEREICHE_MAP` chapters → **138 topics, 419 questions across 22 subjects**.
   - Added 3-level navigation (`Fach -> Themenbereich -> Unterthemen & Modi`), WPFG I sidebar filter (`Alle 22` toggleable), Arena.ai Research Dark-Mode default (+ Light toggle), structured reading texts with highlighted formulas, upgraded bespoke SVGs for all 57 diagram keys, and interactive 4-step offline Mini-Erklärvideo players.
+- **2026-12-10 (10)** — **Mobile Phone UI + Complete English Tenses & Reference Tables:**
+  - Added slide-over mobile drawer (`☰ Fächer`), fixed bottom thumb-navigation bar (`.mob-bar`), `16px` mobile inputs (preventing iOS auto-zoom), and 42px+ touch targets.
+  - Added `tools/stoff6_englisch.py` (+7 topics, +19 cards → **145 topics, 438 questions**) covering all English tenses (+ / − / ? / short answers / spelling rules / signal words), irregular verbs, modals & substitutes, passive across all tenses, phrasal verbs, linking words, and responsive reference tables (`tabellen` / `.ref-tbl`).
+- **2026-12-10 (11)** — **All Grade 8 Promotion Subjects (*Vorrückungsfächer*) + Repo Cleanup:**
+  - Added `tools/stoff7_vorrueckung.py` (+32 cards, +37 reference tables → **145 topics, 470 questions, 47 tables**) giving Physik I, Mathematik I, Chemie I, Deutsch, Biologie, Geschichte, Geographie, Informationstechnologie (WPFG I), Ethik, and Religion (kath./ev.) full reference tables and key drills.
+  - Updated `tools/build.py` to render reference tables inside `stoff/*.md`; deleted redundant legacy `stoff/physik-thermodynamik.md` and updated all `.md` documentation files.

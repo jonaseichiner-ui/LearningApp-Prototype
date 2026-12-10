@@ -110,6 +110,16 @@ Vier edle Wahrheiten: Das Leid, seine Ursache (Begehren/Anhaften), seine Aufhebu
 
 Vergleich mit dem Christentum: Erloesung durch eigene Einsicht vs. durch Gottes Gnade.
 
+#### Die 5 Weltreligionen im Vergleich
+
+| Religion | Ursprung / Schrift / Gotteshaus | Zentrale Kernaussage |
+|---|---|---|
+| Judentum | Abraham/Mose · Tora (Tanach) · Synagoge | Monotheismus (ein Gott), Bund & Gebote (Schabbat) |
+| Christentum | Jesus von Nazareth · Bibel (AT + NT) · Kirche | Nächstenliebe, Vergebung, Erlösung (Ostern/Weihnachten) |
+| Islam | Mohammed · Koran · Moschee | Ein Gott (Allah), 5 Säulen (Glaubensbekenntnis, Gebet, Almosen, Fasten, Pilgerfahrt) |
+| Hinduismus | Indien (kein Einzelgründer) · Veden/Upanishaden · Tempel | Karma & Wiedergeburt (Samsara), Ziel Befreiung (Moksha) |
+| Buddhismus | Siddhartha Gautama (Buddha) · Palikanon · Stupa/Tempel | 4 Edle Wahrheiten & Achtfacher Pfad zur Überwindung des Leids (Nirwana) |
+
 **Beispiel:** Drei Zufluchten: Buddha, Dharma (Lehre), Sangha (Gemeinschaft).
 
 ### Abfrage-Fragen (1)

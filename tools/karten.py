@@ -584,7 +584,7 @@ CHEMIE = [
 FAECHER = [
     {"id": "physik", "name": "Physik", "farbe": "#3b6ea5", "thema": "Thermodynamik I (Kapitel seit Schuljahresbeginn)",
      "hinweis": "Pruefungsrelevant laut Ansage der Lehrkraft: Temperatur, innere Energie, Temperaturmessung/-geraete, Waermestroemung, -leitung, -strahlung. Aufgabenarten: Merksaetze, Definitionen, Teilchenmodell-Erklaerungen, Versuche, Beobachtungen, Versuchsskizzen.",
-     "karten": PHYSIK, "manuelles_modul": "stoff/physik-thermodynamik.md"},
+     "karten": PHYSIK},
     {"id": "mathematik", "name": "Mathematik", "farbe": "#2f7d6f", "thema": "Klasse 8: Vierecke bis Daten und Zufall",
      "hinweis": "Rechenweg immer selbst aufschreiben. Lernbereiche 1-7 laut LehrplanPLUS.", "karten": MATHE},
     {"id": "deutsch", "name": "Deutsch", "farbe": "#8a5a8f", "thema": "Klasse 8: Sprechen, Texte, Schreiben, Sprache",

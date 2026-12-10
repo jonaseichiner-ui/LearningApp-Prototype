@@ -148,14 +148,22 @@ assert(ids['theme-toggle'].textContent.includes('Hell'), 'Theme toggle should sw
 click({ act: 'theme' });
 assert(ids['theme-toggle'].textContent.includes('Dunkel'), 'Theme toggle should switch back to Dunkel');
 
-/* ---------- Complete English tenses & reference tables + mobile drawer ---------- */
+/* ---------- Complete English & all Vorrückungsfach reference tables + mobile drawer ---------- */
 click({ act: 'lernen', fach: 'englisch' });
 check('Englisch full-year areas', 'Alle Zeitformen', 'Phrasal Verbs');
 click({ act: 'thema', fach: 'englisch', tid: 'en-tenses-present' });
 check('Englisch Simple Present table', 'ref-tbl', 'Signalwörter', 'doesn&#39;t play');
+click({ act: 'thema', fach: 'mathematik', tid: 'ma-vierecke' });
+check('Mathe Vierecke reference table', 'ref-tbl', 'Gleichschenkl. Trapez');
+click({ act: 'thema', fach: 'chemie', tid: 'ch-stoffe' });
+check('Chemie Nachweisreaktionen table', 'ref-tbl', 'Glimmspanprobe', 'Kalkwasserprobe');
+click({ act: 'thema', fach: 'biologie', tid: 'bi-medizin' });
+check('Biologie Impfen table', 'ref-tbl', 'Aktive Immunisierung', 'Passive Immunisierung');
+click({ act: 'thema', fach: 'informationstechnologie', tid: 'it-tabellen' });
+check('IT Tabellenkalkulation table', 'ref-tbl', '$A$1', 'WENN-Funktion');
 click({ act: 'menu-toggle' });
 click({ act: 'menu-close' });
-console.log('OK  3-level hierarchy, Mini-Erklärvideo, WPFG I filter, theme, English tables & mobile drawer');
+console.log('OK  3-level hierarchy, Mini-Erklärvideo, WPFG I filter, theme, all Vorrückungsfach tables & mobile drawer');
 
 /* ---------- Learning loop & exercise formats ---------- */
 click({ act: 'thema-ueben', fach: 'mathematik', tid: 'ma-funktionen' });
@@ -391,7 +399,7 @@ for (const f of db.faecher) {
 }
 assert(db.faecher.length === 22, 'Expected 22 subjects, found ' + db.faecher.length);
 assert(themen >= 145, 'Topic count too low: ' + themen);
-assert(fragen >= 438, 'Question count too low: ' + fragen);
+assert(fragen >= 470, 'Question count too low: ' + fragen);
 console.log('OK  Database: ' + db.faecher.length + ' subjects · ' + themen + ' topics · ' + fragen + ' questions');
 
 if (fehler) { console.error('\n' + fehler + ' FAILURES'); process.exitCode = 1; }

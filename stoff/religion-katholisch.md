@@ -130,9 +130,19 @@ Buddhismus: Siddhartha Gautama, die vier edlen Wahrheiten, Leid und seine Ueberw
 
 Zentraler Vergleich: Selbst- vs. Fremderloesung; zyklisches vs. lineares Zeitverstaendnis.
 
+#### Die 5 Weltreligionen im Vergleich
+
+| Religion | Ursprung / Schrift / Gotteshaus | Zentrale Kernaussage |
+|---|---|---|
+| Judentum | Abraham/Mose · Tora (Tanach) · Synagoge | Monotheismus (ein Gott), Bund & Gebote (Schabbat) |
+| Christentum | Jesus von Nazareth · Bibel (AT + NT) · Kirche | Nächstenliebe, Vergebung, Erlösung (Ostern/Weihnachten) |
+| Islam | Mohammed · Koran · Moschee | Ein Gott (Allah), 5 Säulen (Glaubensbekenntnis, Gebet, Almosen, Fasten, Pilgerfahrt) |
+| Hinduismus | Indien (kein Einzelgründer) · Veden/Upanishaden · Tempel | Karma & Wiedergeburt (Samsara), Ziel Befreiung (Moksha) |
+| Buddhismus | Siddhartha Gautama (Buddha) · Palikanon · Stupa/Tempel | 4 Edle Wahrheiten & Achtfacher Pfad zur Überwindung des Leids (Nirwana) |
+
 **Beispiel:** Vier edle Wahrheiten: Leid -> Ursache -> Aufhebung -> Weg dorthin.
 
-### Abfrage-Fragen (2)
+### Abfrage-Fragen (3)
 
 **[rk05 · definition]** Nenne die vier edlen Wahrheiten des Buddhismus.
 
@@ -143,5 +153,10 @@ Zentraler Vergleich: Selbst- vs. Fremderloesung; zyklisches vs. lineares Zeitver
 
 - **Antwort:** Der Kreislauf von Geburt, Tod und Wiedergeburt, aus dem der Hinduismus ausbrechen möchte.
 - **Erklärung:** Karma bezeichnet die Wirkung der Taten auf diesen Kreislauf.
+
+**[w8_et10 · definition]** Nenne die heiligen Schriften von Judentum, Christentum und Islam.
+
+- **Antwort:** Judentum: Tora (Tanach) · Christentum: Bibel (Altes und Neues Testament) · Islam: Koran.
+- **Erklärung:** Alle drei sind abrahamitische, monotheistische Religionen.
 
 ---

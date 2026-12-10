@@ -14,7 +14,9 @@ tools/stoff2.py   ─┤
 tools/stoff3.py   ─┼─→ tools/build.py ─→ data/karten.json
 tools/stoff4.py   ─┤                   ├─→ stoff/<subject>.md
 tools/stoff5.py   ─┤                   ├─→ docs/stoff-uebersicht.md
-app.template.html ┘                   └─→ index.html   (template + inline JSON)
+tools/stoff6_englisch.py   ─┤          └─→ index.html   (template + inline JSON)
+tools/stoff7_vorrueckung.py ─┤
+app.template.html ┘
 ```
 
 `index.html` is **generated**. Never edit it directly.
@@ -25,6 +27,8 @@ app.template.html ┘                   └─→ index.html   (template + inlin
 - `tools/stoff3.py`: 15 additional subjects (English through Sport) via `FAECHER_EXTRA`, `THEMEN_EXTRA`, `KARTEN_EXTRA`.
 - `tools/stoff4.py`: Supplementary core-subject curriculum areas (Physics mechanics/electricity/astronomy/acoustics, Math triangles/congruence, German drama/grammar, History wars, Geo current issues, Biology evolution, Chemistry atomic structure/alkanes).
 - `tools/stoff5.py`: Grade 8 WPFG I curriculum expansion (+17 topics, +43 cards across Physics I, Math I, English, IT, Chemistry I, German, Geography), `WPFG1_FAECHER`, and full-year chapter groupings (`BEREICHE_MAP`).
+- `tools/stoff6_englisch.py`: Complete English tenses, forms (`+`/`−`/`?`), irregular verbs, modals & substitutes, passive across tenses, phrasal verbs, linking words, and reference tables (+7 topics, +19 cards, 10 tables).
+- `tools/stoff7_vorrueckung.py`: Comprehensive reference tables & drills across all Grade 8 promotion subjects — Mathematik I, Physik I, Chemie I, Deutsch, Biologie, Geschichte, Geographie, Informationstechnologie, Ethik & Religion (+32 cards, +37 tables).
 
 **Other German states:** Create `tools/stoff_<state>.py` following the structure of `tools/stoff3.py` and import it in `tools/build.py`.
 
@@ -151,7 +155,7 @@ Animations use pure CSS keyframes with `.anim`; `body.bewegung-aus .anim` and `@
 
 ## 9. Tests & CI
 
-`tests/smoke_test.js` runs `index.html`'s inline JS inside a Node VM DOM harness and verifies embedded JSON parity with `data/karten.json`, syntax validity, all views, all 121 topic SVGs, the 3-phase loop, keyboard shortcuts, gap-drill quick launch, all 5 formats, coordinate/abbreviation edge cases in `Reihenfolge`, `vergleicheAntwort` (including sign and chemical formula checks), search with umlaut normalization and custom cards, practice exams, JSON validation/image sanitization, storage quota warnings, and curriculum consistency.
+`tests/smoke_test.js` runs `index.html`'s inline JS inside a Node VM DOM harness and verifies embedded JSON parity with `data/karten.json`, syntax validity, all views, all 145 topic SVGs, the 3-level WPFG I hierarchy, mobile drawer/bottom-bar, reference tables across promotion subjects, Mini-Erklärvideo player controls, the 3-phase loop, keyboard shortcuts, gap-drill quick launch, all 5 formats, coordinate/abbreviation edge cases in `Reihenfolge`, `vergleicheAntwort` (including sign and chemical formula checks), search with umlaut normalization and custom cards, practice exams, JSON validation/image sanitization, storage quota warnings, and curriculum consistency.
 
 ```bash
 python3 tools/build.py

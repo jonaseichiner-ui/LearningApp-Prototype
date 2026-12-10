@@ -33,9 +33,19 @@ Temperatur ist ein Maß für die mittlere Bewegungsenergie dieser Teilchen: Je s
 
 Wichtig: Die Temperatur beschreibt einen Zustand. Wärme ist dagegen Energie, die unterwegs ist – vom wärmeren zum kälteren Körper.
 
+#### Aggregatzustände & Phasenübergänge im Überblick
+
+| Zustand / Übergang | Teilchenbild | Energiebilanz |
+|---|---|---|
+| Fest (s) | Feste Plätze im Gitter, schwingen nur; feste Form & Volumen | kleinste innere Energie bei gleicher Masse |
+| Flüssig (l) | Leicht verschiebbar, kein festes Gitter; festes Volumen, formbar | mittlere Bewegungsenergie |
+| Gasförmig (g) | Große Abstände, fliegen frei & schnell; füllt jeden Raum | größte Bewegungsenergie |
+| Schmelzen / Verdampfen / Sublimieren | Ordnung wird aufgebrochen (f→fl, fl→g, f→g) | Energie ZUFÜHREN (Temperatur bleibt am Punkt konstant!) |
+| Erstarren / Kondensieren / Resublimieren | Teilchen binden sich wieder enger | Energie wird ABGEGEBEN |
+
 **Beispiel:** Eine Tasse Tee und ein See können 40 °C haben. Der See hat viel mehr innere Energie, aber die gleiche Temperatur – weil die Teilchen im Mittel gleich schnell sind, es aber viel mehr davon sind.
 
-### Abfrage-Fragen (8)
+### Abfrage-Fragen (9)
 
 **[p01 · definition]** Nenne die drei Aussagen des Teilchenmodells.
 
@@ -76,6 +86,11 @@ Wichtig: Die Temperatur beschreibt einen Zustand. Wärme ist dagegen Energie, di
 
 - **Antwort:** Warmes Wasser hat eine geringere Dichte und bleibt oben; kaltes sinkt ab. Wasser leitet Wärme schlecht, daher bleibt die Schichtung stabil.
 - **Erklärung:** Verbindet Konvektion, Dichte und Wärmeleitung.
+
+**[w8_ph21 · definition]** Wie heißen die direkten Phasenübergänge zwischen fest und gasförmig (ohne flüssig)?
+
+- **Antwort:** fest → gasförmig heißt Sublimieren; gasförmig → fest heißt Resublimieren.
+- **Erklärung:** Beispiel: Trockeneis (festes CO₂) sublimiert bei Zimmertemperatur.
 
 ---
 
@@ -163,9 +178,19 @@ Ein Thermoskop zeigt nur wärmer oder kälter. Ein Thermometer hat zusätzlich e
 
 Je nach Anlass wählt man Flüssigkeits-, Bimetall-, elektronische oder Infrarot-Thermometer.
 
+#### Basisgrößen, Einheiten & Umrechnungen Physik 8
+
+| Größe & Symbol | SI-Einheit | Wichtige Umrechnung |
+|---|---|---|
+| Temperatur T / ϑ | Kelvin (K) / Grad Celsius (°C) | T (in K) = ϑ (in °C) + 273,15 · ΔT = Δϑ |
+| Energie E / Arbeit W | Joule (1 J = 1 N·m = 1 W·s) | 1 kJ = 1000 J · 1 kWh = 3 600 000 J |
+| Leistung P | Watt (1 W = 1 J/s) | 1 kW = 1000 W · 1 MW = 1 000 000 W |
+| Kraft F | Newton (1 N) | Ortsfaktor Erde g ≈ 9,81 N/kg (F_G = m · g) |
+| Stromstärke I / Ladung Q | Ampere (1 A) / Coulomb (1 C) | 1 A = 1000 mA · 1 C = 6,24 · 10¹⁸ Elementarladungen e |
+
 **Beispiel:** Beim Fiebermessen berührungslos mit Infrarot: Das Gerät misst die Wärmestrahlung, nicht die Teilchen selbst.
 
-### Abfrage-Fragen (5)
+### Abfrage-Fragen (6)
 
 **[p09 · definition]** Unterscheide Thermoskop und Thermometer.
 
@@ -192,6 +217,11 @@ Je nach Anlass wählt man Flüssigkeits-, Bimetall-, elektronische oder Infrarot
 - **Antwort:** Ein berührungsloses Infrarot-Thermometer, weil Kontaktgeräte den Messbereich überschreiten oder beschädigt würden.
 - **Erklärung:** Immer begründen: Messbereich, Genauigkeit, Berührung, Reaktionszeit.
 
+**[w8_ph20 · rechnen]** Rechne 27 °C in Kelvin (K) und 200 K in °C um.
+
+- **Antwort:** 27 °C = 27 + 273,15 = 300,15 K (ca. 300 K); 200 K = 200 − 273,15 = −73,15 °C.
+- **Erklärung:** Der Nullpunkt 0 K liegt beim absoluten Nullpunkt (−273,15 °C).
+
 ---
 
 ## Wärmeleitung
@@ -207,6 +237,14 @@ Am warmen Ende schwingen die Teilchen stärker. Sie stoßen ihre Nachbarn an und
 Das funktioniert besonders gut in Metallen. Holz, Kunststoff, Glas, Styropor und unbewegte Luft leiten fast nicht: Sie sind Isolatoren.
 
 Je größer der Temperaturunterschied, desto schneller fließt Energie.
+
+#### Die 3 Wärmetransportarten im direkten Vergleich
+
+| Transportart | Wie wird Energie übertragen? | Medium nötig? & Beispiel |
+|---|---|---|
+| Wärmeleitung | Teilchen stoßen Nachbarteilchen an (freie Elektronen in Metallen!) | Ja (v. a. Feststoffe) · Metalllöffel im heißen Tee |
+| Wärmeströmung (Konvektion) | Warmes Fluid dehnt sich aus, Dichte sinkt, steigt auf (Kreislauf) | Ja (Flüssigkeiten & Gase) · Heizkörper erwärmt Zimmerluft |
+| Wärmestrahlung | Elektromagnetische Strahlung (Infrarot); dunkle matte Flächen absorbieren gut | NEIN (funktioniert im Vakuum!) · Sonne erwärmt Erde |
 
 **Beispiel:** Der Griff am Metalltopf ist aus Kunststoff, damit die Energie nicht bis zur Hand wandert.
 
@@ -577,6 +615,17 @@ Beim zweiseitigen Hebel gilt im Gleichgewicht das Hebelgesetz: Kraft · Kraftarm
 
 Beim Flaschenzug teilt sich die Gewichtskraft auf n tragende Seilstücke: Zugkraft F = F_G / n, dafür ist der Zugweg n-mal so lang.
 
+#### Formelsammlung Physik 8 (Mechanik, Wärmelehre, Elektrizität)
+
+| Größe | Formel & Zeichen | Einheit |
+|---|---|---|
+| Mechanische Arbeit | W = F · s | 1 J (Joule) = 1 N·m |
+| Leistung | P = W / t = ΔE / t | 1 W (Watt) = 1 J/s |
+| Wirkungsgrad | η = E_nutz / E_zu | ohne Einheit (0 bis 1 bzw. %) |
+| Hebelgesetz | F₁ · l₁ = F₂ · l₂ | N · m = N · m |
+| Elektrische Stromstärke | I = Q / t | 1 A (Ampere) = 1 C/s |
+| Temperatur-Umrechnung | T (in K) = ϑ (in °C) + 273,15 | K (Kelvin) / °C |
+
 **Beispiel:** Um eine 400 N schwere Kiste mit einem 4-Seil-Flaschenzug 1 m hochzuheben, braucht man ideal nur 100 N Zugkraft – zieht aber 4 m Seil durch.
 
 ### Abfrage-Fragen (3)
@@ -616,7 +665,7 @@ Der Wirkungsgrad η = E_nutz / E_zu (zwischen 0 und 1 bzw. 0 %–100 %) beschrei
 
 **Beispiel:** Hebt ein Kran 500 N in 5 s um 4 m, leistet er W = 2000 J und P = 2000 J / 5 s = 400 W.
 
-### Abfrage-Fragen (2)
+### Abfrage-Fragen (3)
 
 **[w8_ph06 · definition]** Wie grenzt man Arbeit W und Leistung P voneinander ab, und wie lauten ihre Formeln?
 
@@ -627,6 +676,11 @@ Der Wirkungsgrad η = E_nutz / E_zu (zwischen 0 und 1 bzw. 0 %–100 %) beschrei
 
 - **Antwort:** η = E_nutz / E_zu = 350 J / 500 J = 0,70 = 70 %.
 - **Erklärung:** Die restlichen 150 J gehen z. B. durch Reibung als Wärme an die Umgebung.
+
+**[w8_ph22 · warum]** Was bedeutet „Energieentwertung“ bei einer Glühlampe oder einem Motor?
+
+- **Antwort:** Ein Teil der zugeführten Energie wird in nicht mehr nutzbare Wärme (innere Energie der Umgebung) umgewandelt — Gesamtenergie bleibt erhalten, aber der Wirkungsgrad η ist < 100 %.
+- **Erklärung:** Energie geht nie verloren, aber ihre Nutzbarkeit sinkt.
 
 ---
 
@@ -678,9 +732,18 @@ Ein Stromstärkemessgerät (Amperemeter) wird stets in Reihe zum Verbraucher ges
 
 Ab wenigen zehn Milliampere (ca. 30–50 mA) durch den Körper droht Lebensgefahr; FI-Schutzschalter und Sicherungen schalten bei Fehlern blitzschnell ab.
 
+#### Elektrische Schaltungen, Messgeräte & Schutzmaßnahmen
+
+| Thema | Regel | Begründung / Sicherheit |
+|---|---|---|
+| Reihenschaltung | Stromstärke überall gleich: I_ges = I₁ = I₂ | Nur ein unverzweigter Weg für Elektronen |
+| Parallelschaltung | Knotenregel: I_ges = I₁ + I₂ | Strom teilt sich auf die Zweige auf |
+| Amperemeter (Stromstärke) | Immer IN REIHE zum Verbraucher schalten | Sehr kleiner Innenwiderstand — parallel droht Kurzschluss! |
+| Körperschutz & FI | Ab ~30–50 mA Lebensgefahr; Schutzleiter + FI-Schalter | FI vergleicht Hin- und Rückstrom und trennt in < 30 ms |
+
 **Beispiel:** Fließen 6 C Ladung in 2 s durch ein Kabel, beträgt die Stromstärke I = 6 C / 2 s = 3 A.
 
-### Abfrage-Fragen (2)
+### Abfrage-Fragen (3)
 
 **[w8_ph10 · rechnen]** Durch einen Draht fließt in 4 Sekunden eine Ladung von 12 C. Wie groß ist die elektrische Stromstärke I?
 
@@ -691,5 +754,10 @@ Ab wenigen zehn Milliampere (ca. 30–50 mA) durch den Körper droht Lebensgefah
 
 - **Antwort:** Es wird in Reihe zum Verbraucher geschaltet; parallel zur Quelle würde wegen des sehr kleinen Innenwiderstands ein gefährlicher Kurzschluss entstehen.
 - **Erklärung:** Stromstärke fließt DURCH das Amperemeter – daher Reihenschaltung.
+
+**[w8_ph23 · merksatz]** Wie verhalten sich die Stromstärken in Reihen- und Parallelschaltung?
+
+- **Antwort:** In der Reihenschaltung ist die Stromstärke überall gleich (I_ges = I₁ = I₂); in der Parallelschaltung teilt sie sich an den Verzweigungen auf (I_ges = I₁ + I₂).
+- **Erklärung:** Knotenregel: Zufließender Strom = abfließender Strom.
 
 ---

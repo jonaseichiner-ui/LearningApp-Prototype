@@ -197,6 +197,15 @@ Wichtige Falle: Im If-Satz selbst steht niemals „would“!
 
 Zur Abgrenzung: Typ 1 (real: Simple Present / will), Typ 2 (unwahrscheinlich jetzt: Simple Past / would + Infinitiv), Typ 3 (verpasst: Past Perfect / would have + 3. Form).
 
+#### Alle 4 If-Clauses (Typ 0, 1, 2, 3) im Vergleich
+
+| Typ | If-Teil (Bedingung) | Hauptsatz (Folge) | Bedeutung & Beispiel |
+|---|---|---|---|
+| Typ 0 (Fakt) | Simple Present | Simple Present | Naturgesetz/immer wahr: If you heat ice, it melts. |
+| Typ 1 (Real) | Simple Present | will / can / must + V₁ | Wahrscheinlich: If it rains, we'll stay inside. |
+| Typ 2 (Irreal jetzt) | Simple Past (were) | would / could + V₁ | Unwahrscheinlich/jetzt anders: If I had a car, I would drive. |
+| Typ 3 (Verpasst) | Past Perfect (had + V₃) | would / could have + V₃ | Vergangen, nicht änderbar: If I had studied, I would have passed. |
+
 **Beispiel:** If I had revised the rules, I would have passed the test. (Nicht: *If I would have revised…*)
 
 ### Abfrage-Fragen (3)
@@ -233,6 +242,16 @@ Als emphatic pronoun betonen sie „selbst / höchstpersönlich“ (I repaired t
 Achtung: „each other“ bedeutet „einander / sich gegenseitig“ (Tom and Mia helped each other ≠ helped themselves!). Manche deutschen reflexiven Verben sind im Englischen nicht reflexiv (to meet, to remember, to feel).
 
 Verben mit zwei Objekten (give, send, show, tell): Entweder „give + Person + Sache“ ODER „give + Sache + to/for + Person“.
+
+#### Personal-, Possessiv- & Reflexivpronomen komplett
+
+| Subjekt | Objekt | Possessiv (vor Nomen / alleinstehend) | Reflexiv / Emphatic |
+|---|---|---|---|
+| I | me | my / mine | myself |
+| you | you | your / yours | yourself / yourselves |
+| he / she / it | him / her / it | his / her(hers) / its | himself / herself / itself |
+| we | us | our / ours | ourselves |
+| they | them | their / theirs | themselves (≠ each other!) |
 
 **Beispiel:** We wrote each other messages. / She gave her friend a ticket = She gave a ticket to her friend.
 
@@ -303,6 +322,17 @@ Typische Schreibweisen (AE / BE): color/colour, center/centre, traveled/travelle
 
 Wortbildung hilft beim Textverstehen: Präfixe (un-, dis-, re-), Suffixe (-tion, -able, -ful, -less) und Konversion (to offer → the offer).
 
+#### American English (AE) vs. British English (BE) — wichtigste Paare
+
+| Deutsch | American English (AE) | British English (BE) |
+|---|---|---|
+| Aufzug / Bürgersteig | elevator / sidewalk | lift / pavement |
+| Herbst / Ferien | fall / vacation | autumn / holiday |
+| LKW / U-Bahn | truck / subway | lorry / underground (tube) |
+| Kino / Film | movie theater / movie | cinema / film |
+| Wohnung / Pommes | apartment / french fries | flat / chips |
+| Rechtschreibung | color, center, traveled, program | colour, centre, travelled, programme |
+
 **Beispiel:** AE: „We took the elevator in the fall.“ = BE: „We took the lift in autumn.“
 
 ### Abfrage-Fragen (2)
@@ -364,6 +394,18 @@ Bildung: am / is / are + verb-ing. Schreibregeln: stummes -e fällt weg (make �
 
 Wichtig: State Verbs (Zustandsverben wie know, believe, understand, love, like, hate, want, need, own, mean) stehen normalerweise NICHT im Progressive!
 
+#### Simple Present vs. Present Progressive — alle Formen im Überblick
+
+| Form / Merkmal | Simple Present | Present Progressive |
+|---|---|---|
+| Aussage (+) | I/you/we/they play · he/she/it plays | I am playing · he/she/it is playing · we/you/they are playing |
+| Verneinung (−) | don't play · he/she/it doesn't play | I'm not playing · isn't playing · aren't playing |
+| Frage (?) | Do you play? · Does he play? | Are you playing? · Is he playing? |
+| Kurzantwort | Yes, he does. / No, he doesn't. | Yes, he is. / No, he isn't. |
+| Rechtschreibung | watch→watches · try→tries · go→goes | make→making · sit→sitting · lie→lying |
+| Signalwörter | always, usually, often, sometimes, never, every day | now, right now, at the moment, Look!, Listen!, today |
+| Satzstellung | Häufigkeitsadverb VOR Vollverb (often goes), NACH be (is always) | am/is/are + Subjekt + -ing bei Fragen |
+
 **Beispiel:** Simple Present: She always studies at 5 p.m. — Does she study? — She doesn't study.
 Present Progressive: Look! She is studying right now. (Nicht: *I am knowing the answer.*)
 
@@ -416,6 +458,19 @@ Das Past Progressive (was / were + verb-ing) beschreibt eine Handlung, die zu ei
 
 Zusammenspiel: while + Past Progressive (längere Hintergrundhandlung) vs. when + Simple Past (plötzliche Unterbrechung).
 
+#### Simple Past & Past Progressive — Formen + 20 wichtige unregelmäßige Verben
+
+| Zeit / Verb | Aussage (+) / 1.–3. Form | Verneinung (−) & Frage (?) / Deutsch |
+|---|---|---|
+| Simple Past (regelm.) | worked / stopped / studied | didn't work · Did you work? · Yes, I did. |
+| to be (Simple Past) | was (I/he/she/it) · were (you/we/they) | wasn't / weren't · Was she…? · Were they…? |
+| Past Progressive | was/were + verb-ing (was reading) | wasn't/weren't reading · Was he reading? |
+| be · go · see · do | was/were–been · went–gone · saw–seen · did–done | sein · gehen · sehen · tun |
+| have · make · take · give | had–had · made–made · took–taken · gave–given | haben · machen · nehmen · geben |
+| know · think · buy · bring | knew–known · thought–thought · bought–bought · brought–brought | wissen · denken · kaufen · bringen |
+| write · speak · tell · say | wrote–written · spoke–spoken · told–told · said–said | schreiben · sprechen · erzählen · sagen |
+| find · leave · lose · win | found–found · left–left · lost–lost · won–won | finden · verlassen · verlieren · gewinnen |
+
 **Beispiel:** While Tom was cooking (Hintergrund), his phone rang (Unterbrechung). — Did he answer? — No, he didn't hear it.
 
 ### Abfrage-Fragen (4)
@@ -462,6 +517,15 @@ Present Perfect Progressive (have/has + been + verb-ing) betont die lange Dauer 
 
 Das Past Perfect (had + 3. Form, verneint hadn't + 3. Form) ist die Vorvergangenheit: Was schon VOR einem anderen Ereignis der Vergangenheit passiert war (mit after, before, when, by the time).
 
+#### Present Perfect vs. Simple Past vs. Past Perfect
+
+| Zeitform | Bildung (+ / − / ?) | Wann benutzen? & Signalwörter |
+|---|---|---|
+| Present Perfect Simple | have/has + V₃ · haven't/hasn't + V₃ · Have/Has + S + V₃? | Bezug zu jetzt / Dauer bis jetzt: since, for, already, just, yet, ever, never |
+| Present Perfect Prog. | have/has been + -ing | Dauer einer Handlung bis jetzt betonen: how long, for hours, all day |
+| Simple Past | V₂ / -ed · didn't + V₁ · Did + S + V₁? | Abgeschlossen mit festem Zeitpunkt: yesterday, last week, ago, in 2019 |
+| Past Perfect | had + V₃ · hadn't + V₃ · Had + S + V₃? | Vorvergangenheit (passierte noch früher): after, before, by the time |
+
 **Beispiel:** I have lived here since 2020 / for six years. — Past Perfect: After Mia had finished her homework, she went out.
 
 ### Abfrage-Fragen (3)
@@ -501,6 +565,15 @@ Im Englischen wählt man die Zukunftsform nach der Situation:
 
 4) Simple Present: für feste Fahrpläne, Stundenpläne und Öffnungszeiten (The bus leaves at 7:45).
 
+#### Zukunftsformen im direkten Vergleich
+
+| Form | Bildung (+ / − / ?) | Typische Verwendung |
+|---|---|---|
+| will-future | will + V₁ · won't + V₁ · Will + S + V₁? | Spontan, Versprechen, Vermutung (I think, probably) |
+| going-to-future | am/is/are + going to + V₁ · isn't going to… | Fester Plan/Absicht, klares Anzeichen jetzt |
+| Present Progressive | am/is/are + -ing (+ Zukunftszeit) | Fest abgemachter Termin (tomorrow at 6 p.m.) |
+| Simple Present | V₁ / V₁+s (Do/Does…) | Fahrplan, Stundenplan, offizielles Programm |
+
 **Beispiel:** Phone rings: „I'll get it!“ (spontan) · „Next summer we're going to visit Vancouver.“ (Plan) · „The flight leaves at 9 a.m.“ (Flugplan).
 
 ### Abfrage-Fragen (1)
@@ -531,6 +604,16 @@ Da sie keinen Infinitiv und kein Past Participle haben, nutzt man in Vergangenhe
 • may (dürfen) → be allowed to (We were allowed to stay / won't be allowed to)
 
 Riesige Falle bei der Verneinung: „mustn't“ bedeutet VERBOTEN (du darfst nicht!). „needn't“ oder „don't/doesn't have to“ bedeutet NICHT NÖTIG (du musst nicht).
+
+#### Modal Verbs & ihre Ersatzformen (alle Zeiten)
+
+| Bedeutung | Gegenwart (Modal) | Verneinung (Achtung!) | Ersatzform (Past / Future / Inf.) |
+|---|---|---|---|
+| Fähigkeit | can | can't / cannot | be able to (was able to / will be able to) |
+| Pflicht / Müssen | must | needn't / don't have to (= nicht nötig!) | have to (had to / will have to) |
+| Verbot | — | mustn't (= darf nicht!) | not be allowed to |
+| Erlaubnis | may / can | may not / can't | be allowed to (was allowed to / will be allowed to) |
+| Ratschlag | should | shouldn't | ought to |
 
 **Beispiel:** You mustn't use your phone in class (Verbot!) vs. You don't have to bring a dictionary (nicht nötig).
 
@@ -572,6 +655,18 @@ Grundformel für ALLE Zeiten: Form von „to be“ (in der passenden Zeitform!) 
 
 Verben mit zwei Objekten: Meist wird die Person Subjekt (I was offered a job). Personal Passive: He is said / believed / known to + Infinitiv (bzw. to have + V₃ für Vergangenheit).
 
+#### Passive Voice in allen Zeitformen
+
+| Zeitform | Aktiv (Beispiel) | Passiv: to be + 3. Form (V₃) |
+|---|---|---|
+| Simple Present | They make cars here. | Cars are made here. |
+| Present Progressive | They are painting the room. | The room is being painted. |
+| Simple Past | Someone stole my bag. | My bag was stolen. |
+| Present Perfect | She has written the email. | The email has been written. |
+| Past Perfect | They had closed the gate. | The gate had been closed. |
+| will-future | They will open the park. | The park will be opened. |
+| Modalverb | You must finish it. | It must be finished. |
+
 **Beispiel:** Active: Someone has repaired my bike. → Passive: My bike has been repaired.
 Personal Passive: People say Canada is huge. → Canada is said to be huge.
 
@@ -599,6 +694,18 @@ Für gute Texte und Hör-/Leseverstehen in Klasse 8 braucht man mehr als Einzelv
 2) Verb + to-infinitive vs. Verb + -ing: Nach want, decide, hope, promise, plan, refuse, manage folgt to + Infinitiv (decided to go). Nach enjoy, avoid, mind, suggest, finish, keep, can't stand folgt -ing (enjoyed reading). Achtung bei remember/stop: stop smoking (aufhören zu rauchen) vs. stop to smoke (anhalten, um zu rauchen)!
 
 3) Linking Words für Aufsätze & Stellungnahmen: Addition (moreover, in addition, furthermore), Gegensatz (however, although, even though, despite + Nomen/-ing, on the one hand … on the other hand), Grund/Folge (because, because of + Nomen, therefore, as a result).
+
+#### Wichtige Phrasal Verbs & Linking Words (Klasse 8)
+
+| Kategorie | Englisch (Ausdruck) | Bedeutung & Beispiel |
+|---|---|---|
+| Phrasal Verb | give up / find out / look after | aufgeben / herausfinden / sich kümmern um |
+| Phrasal Verb | run out of / put off / turn down | ausgehen (Vorrat) / verschieben / ablehnen |
+| Phrasal Verb | look forward to + -ing | sich freuen auf (I look forward to hearing from you) |
+| Verb + to-inf. | decide, hope, plan, promise, want, refuse | She promised to help me. |
+| Verb + -ing | enjoy, avoid, suggest, finish, mind, keep | Would you mind opening the window? |
+| Linking (Gegensatz) | however, although, despite + noun/-ing | jedoch, obwohl, trotz (Despite the traffic…) |
+| Linking (Folge/Plus) | therefore, as a result, furthermore | deshalb, infolgedessen, außerdem |
 
 **Beispiel:** Although it was raining, we went hiking. = Despite the rain, we went hiking. — I'm looking forward to seeing you!
 

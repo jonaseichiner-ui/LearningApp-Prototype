@@ -68,7 +68,44 @@
      "niveau": 1,
      "lernziel": "Ich kann mit dem Teilchenmodell erklären, was Temperatur bedeutet.",
      "text": "Alle Stoffe bestehen aus sehr kleinen Teilchen. Sie bewegen sich ständig und unregelmäßig, und zwischen ihnen wirken Kräfte.\nTemperatur ist ein Maß für die mittlere Bewegungsenergie dieser Teilchen: Je schneller sie sich im Mittel bewegen, desto wärmer ist der Körper.\nWichtig: Die Temperatur beschreibt einen Zustand. Wärme ist dagegen Energie, die unterwegs ist – vom wärmeren zum kälteren Körper.",
-     "beispiel": "Eine Tasse Tee und ein See können 40 °C haben. Der See hat viel mehr innere Energie, aber die gleiche Temperatur – weil die Teilchen im Mittel gleich schnell sind, es aber viel mehr davon sind."
+     "beispiel": "Eine Tasse Tee und ein See können 40 °C haben. Der See hat viel mehr innere Energie, aber die gleiche Temperatur – weil die Teilchen im Mittel gleich schnell sind, es aber viel mehr davon sind.",
+     "tabellen": [
+      {
+       "titel": "Aggregatzustände & Phasenübergänge im Überblick",
+       "spalten": [
+        "Zustand / Übergang",
+        "Teilchenbild",
+        "Energiebilanz"
+       ],
+       "zeilen": [
+        [
+         "Fest (s)",
+         "Feste Plätze im Gitter, schwingen nur; feste Form & Volumen",
+         "kleinste innere Energie bei gleicher Masse"
+        ],
+        [
+         "Flüssig (l)",
+         "Leicht verschiebbar, kein festes Gitter; festes Volumen, formbar",
+         "mittlere Bewegungsenergie"
+        ],
+        [
+         "Gasförmig (g)",
+         "Große Abstände, fliegen frei & schnell; füllt jeden Raum",
+         "größte Bewegungsenergie"
+        ],
+        [
+         "Schmelzen / Verdampfen / Sublimieren",
+         "Ordnung wird aufgebrochen (f→fl, fl→g, f→g)",
+         "Energie ZUFÜHREN (Temperatur bleibt am Punkt konstant!)"
+        ],
+        [
+         "Erstarren / Kondensieren / Resublimieren",
+         "Teilchen binden sich wieder enger",
+         "Energie wird ABGEGEBEN"
+        ]
+       ]
+      }
+     ]
     },
     {
      "id": "ph-energie",
@@ -88,7 +125,44 @@
      "niveau": 1,
      "lernziel": "Ich kann Messprinzipien nennen und Messfehler vermeiden.",
      "text": "Temperatur ist etwas auf der Teilchenebene. Beim Messen nutzt man aber eine sichtbare Eigenschaft, die sich mit der Temperatur ändert – zum Beispiel das Volumen einer Flüssigkeit.\nEin Thermoskop zeigt nur wärmer oder kälter. Ein Thermometer hat zusätzlich eine geeichte Skala mit Fixpunkten (0 °C schmelzendes Eis, 100 °C siedendes Wasser).\nJe nach Anlass wählt man Flüssigkeits-, Bimetall-, elektronische oder Infrarot-Thermometer.",
-     "beispiel": "Beim Fiebermessen berührungslos mit Infrarot: Das Gerät misst die Wärmestrahlung, nicht die Teilchen selbst."
+     "beispiel": "Beim Fiebermessen berührungslos mit Infrarot: Das Gerät misst die Wärmestrahlung, nicht die Teilchen selbst.",
+     "tabellen": [
+      {
+       "titel": "Basisgrößen, Einheiten & Umrechnungen Physik 8",
+       "spalten": [
+        "Größe & Symbol",
+        "SI-Einheit",
+        "Wichtige Umrechnung"
+       ],
+       "zeilen": [
+        [
+         "Temperatur T / ϑ",
+         "Kelvin (K) / Grad Celsius (°C)",
+         "T (in K) = ϑ (in °C) + 273,15 · ΔT = Δϑ"
+        ],
+        [
+         "Energie E / Arbeit W",
+         "Joule (1 J = 1 N·m = 1 W·s)",
+         "1 kJ = 1000 J · 1 kWh = 3 600 000 J"
+        ],
+        [
+         "Leistung P",
+         "Watt (1 W = 1 J/s)",
+         "1 kW = 1000 W · 1 MW = 1 000 000 W"
+        ],
+        [
+         "Kraft F",
+         "Newton (1 N)",
+         "Ortsfaktor Erde g ≈ 9,81 N/kg (F_G = m · g)"
+        ],
+        [
+         "Stromstärke I / Ladung Q",
+         "Ampere (1 A) / Coulomb (1 C)",
+         "1 A = 1000 mA · 1 C = 6,24 · 10¹⁸ Elementarladungen e"
+        ]
+       ]
+      }
+     ]
     },
     {
      "id": "ph-leitung",
@@ -98,7 +172,34 @@
      "niveau": 2,
      "lernziel": "Ich erkläre Wärmeleitung mit dem Teilchenmodell.",
      "text": "Am warmen Ende schwingen die Teilchen stärker. Sie stoßen ihre Nachbarn an und geben so Energie weiter – der Stoff selbst bleibt an seinem Platz.\nDas funktioniert besonders gut in Metallen. Holz, Kunststoff, Glas, Styropor und unbewegte Luft leiten fast nicht: Sie sind Isolatoren.\nJe größer der Temperaturunterschied, desto schneller fließt Energie.",
-     "beispiel": "Der Griff am Metalltopf ist aus Kunststoff, damit die Energie nicht bis zur Hand wandert."
+     "beispiel": "Der Griff am Metalltopf ist aus Kunststoff, damit die Energie nicht bis zur Hand wandert.",
+     "tabellen": [
+      {
+       "titel": "Die 3 Wärmetransportarten im direkten Vergleich",
+       "spalten": [
+        "Transportart",
+        "Wie wird Energie übertragen?",
+        "Medium nötig? & Beispiel"
+       ],
+       "zeilen": [
+        [
+         "Wärmeleitung",
+         "Teilchen stoßen Nachbarteilchen an (freie Elektronen in Metallen!)",
+         "Ja (v. a. Feststoffe) · Metalllöffel im heißen Tee"
+        ],
+        [
+         "Wärmeströmung (Konvektion)",
+         "Warmes Fluid dehnt sich aus, Dichte sinkt, steigt auf (Kreislauf)",
+         "Ja (Flüssigkeiten & Gase) · Heizkörper erwärmt Zimmerluft"
+        ],
+        [
+         "Wärmestrahlung",
+         "Elektromagnetische Strahlung (Infrarot); dunkle matte Flächen absorbieren gut",
+         "NEIN (funktioniert im Vakuum!) · Sonne erwärmt Erde"
+        ]
+       ]
+      }
+     ]
     },
     {
      "id": "ph-stroemung",
@@ -260,7 +361,39 @@
      "beispiel": "Fließen 6 C Ladung in 2 s durch ein Kabel, beträgt die Stromstärke I = 6 C / 2 s = 3 A.",
      "grafik": "stromkreis",
      "dauer": 9,
-     "niveau": 2
+     "niveau": 2,
+     "tabellen": [
+      {
+       "titel": "Elektrische Schaltungen, Messgeräte & Schutzmaßnahmen",
+       "spalten": [
+        "Thema",
+        "Regel",
+        "Begründung / Sicherheit"
+       ],
+       "zeilen": [
+        [
+         "Reihenschaltung",
+         "Stromstärke überall gleich: I_ges = I₁ = I₂",
+         "Nur ein unverzweigter Weg für Elektronen"
+        ],
+        [
+         "Parallelschaltung",
+         "Knotenregel: I_ges = I₁ + I₂",
+         "Strom teilt sich auf die Zweige auf"
+        ],
+        [
+         "Amperemeter (Stromstärke)",
+         "Immer IN REIHE zum Verbraucher schalten",
+         "Sehr kleiner Innenwiderstand — parallel droht Kurzschluss!"
+        ],
+        [
+         "Körperschutz & FI",
+         "Ab ~30–50 mA Lebensgefahr; Schutzleiter + FI-Schalter",
+         "FI vergleicht Hin- und Rückstrom und trennt in < 30 ms"
+        ]
+       ]
+      }
+     ]
     }
    ],
    "quellen": [
@@ -959,6 +1092,46 @@
      "antwort": "Es wird in Reihe zum Verbraucher geschaltet; parallel zur Quelle würde wegen des sehr kleinen Innenwiderstands ein gefährlicher Kurzschluss entstehen.",
      "erklaerung": "Stromstärke fließt DURCH das Amperemeter – daher Reihenschaltung.",
      "topic": "ph-stromkreis"
+    },
+    {
+     "id": "w8_ph20",
+     "typ": "rechnen",
+     "thema": "Temperaturmessung & Geräte",
+     "unterthema": "Temperaturskalen",
+     "frage": "Rechne 27 °C in Kelvin (K) und 200 K in °C um.",
+     "antwort": "27 °C = 27 + 273,15 = 300,15 K (ca. 300 K); 200 K = 200 − 273,15 = −73,15 °C.",
+     "erklaerung": "Der Nullpunkt 0 K liegt beim absoluten Nullpunkt (−273,15 °C).",
+     "topic": "ph-messen"
+    },
+    {
+     "id": "w8_ph21",
+     "typ": "definition",
+     "thema": "Teilchenmodell & Temperatur",
+     "unterthema": "Aggregatzustände",
+     "frage": "Wie heißen die direkten Phasenübergänge zwischen fest und gasförmig (ohne flüssig)?",
+     "antwort": "fest → gasförmig heißt Sublimieren; gasförmig → fest heißt Resublimieren.",
+     "erklaerung": "Beispiel: Trockeneis (festes CO₂) sublimiert bei Zimmertemperatur.",
+     "topic": "ph-teilchen"
+    },
+    {
+     "id": "w8_ph22",
+     "typ": "warum",
+     "thema": "Arbeit, Leistung & Wirkungsgrad",
+     "unterthema": "Energieentwertung",
+     "frage": "Was bedeutet „Energieentwertung“ bei einer Glühlampe oder einem Motor?",
+     "antwort": "Ein Teil der zugeführten Energie wird in nicht mehr nutzbare Wärme (innere Energie der Umgebung) umgewandelt — Gesamtenergie bleibt erhalten, aber der Wirkungsgrad η ist < 100 %.",
+     "erklaerung": "Energie geht nie verloren, aber ihre Nutzbarkeit sinkt.",
+     "topic": "ph-leistung"
+    },
+    {
+     "id": "w8_ph23",
+     "typ": "merksatz",
+     "thema": "Elektrischer Stromkreis, Stromstärke & Sicherheit",
+     "unterthema": "Schaltungen",
+     "frage": "Wie verhalten sich die Stromstärken in Reihen- und Parallelschaltung?",
+     "antwort": "In der Reihenschaltung ist die Stromstärke überall gleich (I_ges = I₁ = I₂); in der Parallelschaltung teilt sie sich an den Verzweigungen auf (I_ges = I₁ + I₂).",
+     "erklaerung": "Knotenregel: Zufließender Strom = abfließender Strom.",
+     "topic": "ph-stromkreis"
     }
    ]
   },
@@ -1020,7 +1193,56 @@
      "niveau": 2,
      "lernziel": "Ich kenne die Eigenschaften von Trapez, Drachen, Parallelogramm, Raute, Rechteck, Quadrat.",
      "text": "Ein Viereck hat vier Seiten, vier Winkel und zwei Diagonalen. Die besonderen Vierecke unterscheidet man an parallelen Seiten, gleich langen Seiten, rechten Winkeln und den Diagonalen.\nQuadrat ist Sonderfall von Raute UND Rechteck; Rechteck und Raute sind Sonderfälle des Parallelogramms.\nMerke: Je mehr Eigenschaften, desto spezieller das Viereck.",
-     "beispiel": "Parallelogramm: gegenüberliegende Seiten parallel und gleich lang, Diagonalen halbieren einander."
+     "beispiel": "Parallelogramm: gegenüberliegende Seiten parallel und gleich lang, Diagonalen halbieren einander.",
+     "tabellen": [
+      {
+       "titel": "Alle 6 Viereckstypen — Seiten, Winkel, Diagonalen & Symmetrie",
+       "spalten": [
+        "Viereck",
+        "Seiten & Winkel",
+        "Diagonalen & Symmetrie",
+        "Flächeninhalt A"
+       ],
+       "zeilen": [
+        [
+         "Quadrat",
+         "4 gleich lange Seiten, 4× 90°",
+         "gleich lang, senkrecht, halbieren sich · 4 Sym.-Achsen + punktsym.",
+         "A = a² = ½·e²"
+        ],
+        [
+         "Rechteck",
+         "gegenüber gleich lang, 4× 90°",
+         "gleich lang, halbieren sich · 2 Mittelsenkr. + punktsym.",
+         "A = a · b"
+        ],
+        [
+         "Raute (Rhombus)",
+         "4 gleich lange Seiten, gegenüber gl. Winkel",
+         "stehen senkrecht, halbieren sich · 2 Diagonalen als Achsen + punktsym.",
+         "A = ½ · e · f = a · h"
+        ],
+        [
+         "Parallelogramm",
+         "gegenüber parallel & gleich lang",
+         "halbieren sich · KEINE Achse, punktsymmetrisch",
+         "A = g · h"
+        ],
+        [
+         "Gleichschenkl. Trapez",
+         "ein Paar parallel, Schenkel gleich lang",
+         "gleich lang, Basiswinkel gleich · 1 Symmetrieachse",
+         "A = ½ · (a + c) · h"
+        ],
+        [
+         "Drachenviereck",
+         "je zwei anliegende Seiten gleich lang",
+         "stehen senkrecht, eine halbiert die andere · 1 Sym.-Achse",
+         "A = ½ · e · f"
+        ]
+       ]
+      }
+     ]
     },
     {
      "id": "ma-drehung",
@@ -1030,7 +1252,39 @@
      "niveau": 2,
      "lernziel": "Ich kann Drehungen beschreiben und Koordinaten um 90°/180° drehen.",
      "text": "Eine Drehung ist festgelegt durch Drehzentrum Z, Drehwinkel und Drehrichtung. Sie ist eine Kongruenzabbildung: Längen, Winkel und Fläche bleiben erhalten.\nDie Punktspiegelung ist eine Drehung um 180°.\nFür Vektoren gilt: 90° gegen den Uhrzeigersinn (x|y) → (−y|x), 180° → (−x|−y).",
-     "beispiel": "(3|2) um 90° gegen den Uhrzeigersinn gedreht ergibt (−2|3)."
+     "beispiel": "(3|2) um 90° gegen den Uhrzeigersinn gedreht ergibt (−2|3).",
+     "tabellen": [
+      {
+       "titel": "Drehung & Punktspiegelung (Mathe 8 I) — alle Abbildungsregeln",
+       "spalten": [
+        "Drehwinkel φ (um O(0|0))",
+        "Vektor-Regel (x|y) → ?",
+        "Eigenschaften"
+       ],
+       "zeilen": [
+        [
+         "φ = +90° (gegen Uhrzeiger)",
+         "(x | y) → (−y | x)",
+         "Koordinaten tauschen, neuer x-Wert ändert Vorzeichen"
+        ],
+        [
+         "φ = −90° (mit Uhrzeiger)",
+         "(x | y) → (y | −x)",
+         "Koordinaten tauschen, neuer y-Wert ändert Vorzeichen"
+        ],
+        [
+         "φ = 180° (Punktspiegelung)",
+         "(x | y) → (−x | −y)",
+         "Beide Vorzeichen drehen um; Bildgeraden sind parallel"
+        ],
+        [
+         "Allgemein um Z(x_Z|y_Z)",
+         "Erst ZP = P − Z drehen, dann + Z",
+         "Kongruenzabbildung: längen-, winkel- und flächentreu"
+        ]
+       ]
+      }
+     ]
     },
     {
      "id": "ma-raum",
@@ -1040,7 +1294,39 @@
      "niveau": 2,
      "lernziel": "Ich kann Symmetrien, Axialschnitte und 3D-Koordinaten beschreiben.",
      "text": "Rotationskörper entstehen, wenn man eine Fläche um eine Achse dreht: Rechteck → Zylinder, Dreieck → Kegel, Halbkreis → Kugel.\nDer Axialschnitt ist die Schnittfläche mit einer Ebene durch die Achse.\nIm 3D-Koordinatensystem hat ein Punkt drei Koordinaten (x|y|z).",
-     "beispiel": "Axialschnitt eines Zylinders = Rechteck; Axialschnitt einer Kugel = Kreis."
+     "beispiel": "Axialschnitt eines Zylinders = Rechteck; Axialschnitt einer Kugel = Kreis.",
+     "tabellen": [
+      {
+       "titel": "Raumgeometrie: Rotationskörper, Axialschnitte & Schrägbild",
+       "spalten": [
+        "Körper / Regel",
+        "Entstehung / Axialschnitt",
+        "Merkregel (Schrägbild / 3D)"
+       ],
+       "zeilen": [
+        [
+         "Zylinder",
+         "Rechteck rotiert um Seite → Axialschnitt: Rechteck",
+         "2 kongruente Kreisflächen + gekrümmte Mantelfläche"
+        ],
+        [
+         "Kegel",
+         "Rechtw. Dreieck rotiert um Kathete → Axialschnitt: gleichsch. Dreieck",
+         "Kreisgrundfläche + Spitze; Seitenlinie s² = r² + h²"
+        ],
+        [
+         "Kugel",
+         "Halbkreis rotiert um Durchmesser → Axialschnitt: Kreis",
+         "Alle Punkte haben gleichen Abstand r vom Mittelpunkt M"
+        ],
+        [
+         "Schrägbild-Regeln",
+         "Verzerrungswinkel ω = 45° · Verkürzungsfaktor q = 0,5",
+         "Frontfläche in wahrer Größe; Tiefenlinien unter 45° halb so lang"
+        ]
+       ]
+      }
+     ]
     },
     {
      "id": "ma-terme",
@@ -1092,7 +1378,39 @@
      "niveau": 2,
      "lernziel": "Ich löse Gleichungen Schritt für Schritt und beachte Vorzeichenregeln.",
      "text": "Reihenfolge: Klammern auflösen → zusammenfassen → Variable auf eine Seite → Zahlen auf die andere → auflösen → Probe.\nBei Ungleichungen dreht sich das Relationszeichen um, wenn man mit einer negativen Zahl multipliziert oder dividiert.\nImmer die Lösungsmenge angeben und probeweise einsetzen.",
-     "beispiel": "−2x < 6 → x > −3 (Zeichen dreht sich um!)."
+     "beispiel": "−2x < 6 → x > −3 (Zeichen dreht sich um!).",
+     "tabellen": [
+      {
+       "titel": "Lineare Gleichungen & Ungleichungen — Lösungsfälle & Inversionsregel",
+       "spalten": [
+        "Fall / Regel",
+        "Ergebnis nach Umformung",
+        "Lösungsmenge L"
+       ],
+       "zeilen": [
+        [
+         "Eindeutige Lösung",
+         "x = a (z. B. x = 4)",
+         "L = {4} (falls 4 ∈ G)"
+        ],
+        [
+         "Wahre Aussage",
+         "0 = 0 oder 5 = 5",
+         "L = G (alle Zahlen der Grundmenge)"
+        ],
+        [
+         "Falsche Aussage",
+         "0 = 7 oder 3 < 1",
+         "L = ∅ (leere Menge / keine Lösung)"
+        ],
+        [
+         "Inversionsregel (Ungl.)",
+         "Multiplikation/Division mit NEGATIVER Zahl",
+         "Ungleichheitszeichen dreht sich um! (< ↔ >, ≤ ↔ ≥)"
+        ]
+       ]
+      }
+     ]
     },
     {
      "id": "ma-brueche",
@@ -1102,7 +1420,39 @@
      "niveau": 3,
      "lernziel": "Ich bestimme die Definitionsmenge und löse Verhältnisgleichungen.",
      "text": "Ein Bruchterm hat eine Variable im Nenner. Der Nenner darf nie null werden – darum immer zuerst die Definitionsmenge bestimmen.\nBei Verhältnisgleichungen multipliziert man kreuzweise und prüft anschließend gegen die Definitionsmenge.\nVergessene Definitionsmenge kostet in Schulaufgaben regelmäßig Punkte.",
-     "beispiel": "3/(x−2): D = alle Zahlen außer 2. x/4 = 3/6 → 6x = 12 → x = 2."
+     "beispiel": "3/(x−2): D = alle Zahlen außer 2. x/4 = 3/6 → 6x = 12 → x = 2.",
+     "tabellen": [
+      {
+       "titel": "Bruchterme & Bruchgleichungen — Schritte ohne Fehler",
+       "spalten": [
+        "Schritt",
+        "Regel",
+        "Beispiel"
+       ],
+       "zeilen": [
+        [
+         "1. Definitionsmenge D",
+         "Jeden Nenner = 0 setzen und ausschließen!",
+         "bei 3/(x − 2): x − 2 = 0 ⇒ x = 2 ⇒ D = ℚ \\ {2}"
+        ],
+        [
+         "2. Kürzen",
+         "Nur aus Produkten kürzen (vorher faktorisieren!)",
+         "(x² − 9)/(x − 3) = (x − 3)(x + 3)/(x − 3) = x + 3"
+        ],
+        [
+         "3. Gleichung lösen",
+         "Mit Hauptnenner multiplizieren (oder über Kreuz)",
+         "3/(x−2) = 6/(x+1) ⇒ 3(x+1) = 6(x−2)"
+        ],
+        [
+         "4. Abgleich mit D",
+         "Lösung nur gültig, wenn sie in D liegt!",
+         "ergibt x = 2 bei D = ℚ\\{2} ⇒ L = ∅ (Scheinlösung!)"
+        ]
+       ]
+      }
+     ]
     },
     {
      "id": "ma-funktionen",
@@ -1112,7 +1462,44 @@
      "niveau": 3,
      "lernziel": "Ich deute m und t, zeichne Geraden und berechne Nullstellen.",
      "text": "Eine Funktion ordnet jedem x genau ein y zu. Bei y = mx + t ist m die Steigung (Δy/Δx) und t der y-Achsenabschnitt.\nZeichnen: t auf der y-Achse markieren, mit dem Steigungsdreieck einen zweiten Punkt setzen, Gerade ziehen.\nNullstelle: y = 0 setzen und nach x auflösen. Parallele Geraden haben gleiches m, orthogonale erfüllen m₁·m₂ = −1.",
-     "beispiel": "y = 2x − 6: t = −6, m = 2, Nullstelle bei x = 3."
+     "beispiel": "y = 2x − 6: t = −6, m = 2, Nullstelle bei x = 3.",
+     "tabellen": [
+      {
+       "titel": "Lineare Funktionen, Geraden & Determinanten (Mathe 8 I)",
+       "spalten": [
+        "Begriff",
+        "Formel / Bedingung",
+        "Bedeutung / Beispiel"
+       ],
+       "zeilen": [
+        [
+         "Geradengleichung",
+         "y = m · x + t",
+         "m = Steigung, t = y-Achsenabschnitt (Punkt (0|t))"
+        ],
+        [
+         "Steigung aus 2 Punkten",
+         "m = (y₂ − y₁) / (x₂ − x₁)",
+         "Durch Steigungsdreieck Δy / Δx ablesbar"
+        ],
+        [
+         "Nullstelle",
+         "y = 0 setzen ⇒ x_N = −t / m",
+         "Schnittpunkt mit der x-Achse N(x_N | 0)"
+        ],
+        [
+         "Parallele / Orthogonale",
+         "parallel: m₁ = m₂ · orthogonal: m₁ · m₂ = −1",
+         "m₁ = 2 ⇒ orthogonal m₂ = −0,5"
+        ],
+        [
+         "Determinante (Fläche)",
+         "A_Δ = ½ · |x₁·y₂ − y₁·x₂|",
+         "Spannvektoren AB, AC gegen den Uhrzeigersinn!"
+        ]
+       ]
+      }
+     ]
     },
     {
      "id": "ma-zufall",
@@ -1122,7 +1509,39 @@
      "niveau": 1,
      "lernziel": "Ich unterscheide Ergebnis und Ereignis und berechne relative Häufigkeiten.",
      "text": "Ein Zufallsexperiment hat bekannte mögliche Ausgänge, ist aber im Einzelfall nicht vorhersagbar und beliebig oft wiederholbar.\nErgebnis = ein Ausgang (z. B. Würfel zeigt 3). Ereignis = eine Menge von Ergebnissen (z. B. gerade Zahl).\nRelative Häufigkeit = absolute Häufigkeit / Gesamtzahl.",
-     "beispiel": "12 von 60 Würfen eine 6 → absolut 12, relativ 0,2 = 20 %."
+     "beispiel": "12 von 60 Würfen eine 6 → absolut 12, relativ 0,2 = 20 %.",
+     "tabellen": [
+      {
+       "titel": "Daten & Zufall — Baumdiagramm, Pfadregeln & Vierfeldertafel",
+       "spalten": [
+        "Regel",
+        "Formel",
+        "Wann anwenden?"
+       ],
+       "zeilen": [
+        [
+         "Relative Häufigkeit",
+         "h_n(E) = absolute Häufigkeit k / Gesamtzahl n",
+         "Auswertung von Versuchsreihen (Gesetz der großen Zahlen)"
+        ],
+        [
+         "1. Pfadregel (Produkt)",
+         "P(Pfad) = p₁ · p₂ · …",
+         "Wahrscheinlichkeit entlang EINES Pfades im Baum"
+        ],
+        [
+         "2. Pfadregel (Summe)",
+         "P(Ereignis) = P(Pfad 1) + P(Pfad 2) + …",
+         "Mehrere Pfade führen zum günstigen Ereignis"
+        ],
+        [
+         "Gegenereignis",
+         "P(Ē) = 1 − P(E)",
+         "Schneller bei „mindestens einmal“ (1 − P(keinmal))"
+        ]
+       ]
+      }
+     ]
     },
     {
      "id": "ma-dreiecke",
@@ -1641,6 +2060,66 @@
      "antwort": "A = ½ · |5 · 4 − 1 · 2| = ½ · |20 − 2| = 9 FE.",
      "erklaerung": "Mit der zweireihigen Determinante |u_x · v_y − u_y · v_x| spart man aufwendige Höhenberechnungen.",
      "topic": "ma-determinante"
+    },
+    {
+     "id": "w8_ma10",
+     "typ": "fehler",
+     "thema": "Gleichungen & Ungleichungen",
+     "unterthema": "Ungleichungen",
+     "frage": "Was passiert beim Lösen einer Ungleichung, wenn man beide Seiten durch −3 teilt (Inversionsregel)?",
+     "antwort": "Das Ungleichheitszeichen dreht sich um (z. B. wird aus < ein > und aus ≤ ein ≥).",
+     "erklaerung": "Beispiel: −3x < 12 | :(−3) ⇒ x > −4.",
+     "topic": "ma-gleichungen"
+    },
+    {
+     "id": "w8_ma11",
+     "typ": "definition",
+     "thema": "Gleichungen & Ungleichungen",
+     "unterthema": "Lösungsfälle",
+     "frage": "Wann hat eine lineare Gleichung L = G und wann L = ∅?",
+     "antwort": "Bei einer immer wahren Aussage (z. B. 0 = 0) gilt L = G; bei einer falschen Aussage (z. B. 0 = 5) gilt L = ∅.",
+     "erklaerung": "G ist die Grundmenge; L = ∅ bedeutet, keine Zahl löst die Gleichung.",
+     "topic": "ma-gleichungen"
+    },
+    {
+     "id": "w8_ma12",
+     "typ": "rechnen",
+     "thema": "Bruchterme & Bruchgleichungen",
+     "unterthema": "Bruchterme",
+     "frage": "Bestimme die Definitionsmenge D (in ℚ) für den Bruchterm (x + 1) / (x² − 9).",
+     "antwort": "D = ℚ \\ {−3; 3}, weil x² − 9 = 0 für x = 3 und x = −3 den Nenner zu null macht.",
+     "erklaerung": "Durch 0 darf man nie teilen!",
+     "topic": "ma-brueche"
+    },
+    {
+     "id": "w8_ma13",
+     "typ": "rechnen",
+     "thema": "Lineare Funktionen",
+     "unterthema": "Lineare Funktionen",
+     "frage": "Berechne die Nullstelle der linearen Funktion y = 2x − 6.",
+     "antwort": "y = 0 ⇒ 2x − 6 = 0 ⇒ x = 3; Nullstelle ist N(3 | 0).",
+     "erklaerung": "Nullstelle = Schnittpunkt mit der x-Achse, dort ist immer y = 0.",
+     "topic": "ma-funktionen"
+    },
+    {
+     "id": "w8_ma14",
+     "typ": "merksatz",
+     "thema": "Daten & Zufall",
+     "unterthema": "Baumdiagramm",
+     "frage": "Wie lauten die 1. und 2. Pfadregel beim Baumdiagramm?",
+     "antwort": "1. Pfadregel (entlang eines Pfades): Wahrscheinlichkeiten multiplizieren. 2. Pfadregel (mehrere günstige Pfade): Pfadwahrscheinlichkeiten addieren.",
+     "erklaerung": "Für „mindestens einmal“ ist oft das Gegenereignis 1 − P(keinmal) am schnellsten.",
+     "topic": "ma-zufall"
+    },
+    {
+     "id": "w8_ma15",
+     "typ": "definition",
+     "thema": "Vierecke",
+     "unterthema": "Vierecke",
+     "frage": "Welche beiden besonderen Vierecke haben senkrecht aufeinander stehende Diagonalen?",
+     "antwort": "Quadrat, Raute und Drachenviereck.",
+     "erklaerung": "Nur bei Quadrat und Raute halbieren sich die senkrechten Diagonalen zusätzlich gegenseitig.",
+     "topic": "ma-vierecke"
     }
    ]
   },
@@ -1692,7 +2171,39 @@
      "niveau": 2,
      "lernziel": "Ich formuliere Kernaussagen und erkenne literarische Texte.",
      "text": "Eine Kernaussage ist ein Satz: das zentrale Anliegen, ohne Beispiele, ohne eigene Meinung.\nKurzgeschichten steigen mitten ins Geschehen ein, haben wenige Figuren und oft einen offenen oder überraschenden Schluss.\nBei Dramenauszügen achtest du auf Sprecherangaben, Regieanweisungen und Monolog/Dialog.",
-     "beispiel": "Statt „Der Junge geht in den Wald und …“ → „Der Text zeigt, dass Mut oft erst im Scheitern entsteht.“"
+     "beispiel": "Statt „Der Junge geht in den Wald und …“ → „Der Text zeigt, dass Mut oft erst im Scheitern entsteht.“",
+     "tabellen": [
+      {
+       "titel": "Textsorten & Erzähltechnik (Deutsch 8)",
+       "spalten": [
+        "Textsorte / Begriff",
+        "Merkmale",
+        "Worauf in der Analyse achten?"
+       ],
+       "zeilen": [
+        [
+         "Bericht vs. Reportage",
+         "Bericht: sachlich, W-Fragen, Präteritum · Reportage: subjektiv, szenisch, Eindrücke",
+         "Trennung von Information (Fakt) und Wertung/Atmosphäre"
+        ],
+        [
+         "Kurzgeschichte",
+         "Unvermittelter Einstieg, Alltagssituation, offener Schluss, Wendepunkt",
+         "Innerer Konflikt und Symbolik entschlüsseln"
+        ],
+        [
+         "Erzählperspektiven",
+         "Auktorial (allwissend) · Personal (durch Figur) · Ich-Erzähler",
+         "Einfluss auf Nähe zum Leser und Wissensvorsprung"
+        ],
+        [
+         "Erzählzeit vs. erzählte Zeit",
+         "Zeitdeckung (1:1, Dialog) · Zeitraffung (Sprung) · Zeitdehnung (Detail)",
+         "Spannungsaufbau an Höhepunkten"
+        ]
+       ]
+      }
+     ]
     },
     {
      "id": "de-pragmatisch",
@@ -1722,7 +2233,49 @@
      "niveau": 2,
      "lernziel": "Ich benenne sprachliche Mittel und beschreibe ihre Wirkung.",
      "text": "Metapher (bildhaft, ohne „wie“), Vergleich (mit „wie“), Personifikation (Dinge werden menschlich), Alliteration (gleicher Anlaut).\nIn der Analyse immer: Mittel nennen → Textstelle zitieren → Wirkung benennen → auf die Absicht beziehen.\nNur das Mittel zu nennen bringt kaum Punkte.",
-     "beispiel": "„Das Meer aus Menschen“ (Metapher) macht die Enge und Anonymität spürbar."
+     "beispiel": "„Das Meer aus Menschen“ (Metapher) macht die Enge und Anonymität spürbar.",
+     "tabellen": [
+      {
+       "titel": "Wichtigste Stilmittel, Metrum & Reimschemata",
+       "spalten": [
+        "Begriff",
+        "Erklärung",
+        "Beispiel"
+       ],
+       "zeilen": [
+        [
+         "Metapher / Vergleich",
+         "Vergleich: mit „wie“ · Metapher: übertragenes Bild ohne „wie“",
+         "stark wie ein Löwe (Vergleich) vs. ein Meer aus Licht (Metapher)"
+        ],
+        [
+         "Personifikation",
+         "Unbelebtem oder Abstraktem menschliche Eigenschaften geben",
+         "Die Sonne lacht · Der Wind flüstert"
+        ],
+        [
+         "Anapher / Parallelismus",
+         "Anapher: gleiches Wort am Satz-/Versanfang · Parallelismus: gleicher Satzbau",
+         "Er sah… Er hörte… Er schwieg."
+        ],
+        [
+         "Hyperbel / Ironie",
+         "Hyperbel: starke Übertreibung · Ironie: das Gegenteil meinen",
+         "todmüde, ein Meer von Tränen · „Na toll gemacht!“"
+        ],
+        [
+         "Metrum (Versmaß)",
+         "Jambus (x X́) · Trochäus (X́ x) · Daktylus (X́ x x) · Anapäst (x x X́)",
+         "Betonte (X́) und unbetonte (x) Silben markieren"
+        ],
+        [
+         "Reimschemata",
+         "Paarreim (aabb) · Kreuzreim (abab) · Umarmender Reim (abba)",
+         "Endsilben der Verse mit Buchstaben markieren"
+        ]
+       ]
+      }
+     ]
     },
     {
      "id": "de-sprechen",
@@ -1742,7 +2295,44 @@
      "niveau": 2,
      "lernziel": "Ich überarbeite Texte gezielt und nutze indirekte Rede, Paraphrase und Zitat.",
      "text": "Erst den roten Faden prüfen, dann die eigenen Fehlerschwerpunkte, dann Wortwahl und Satzanfänge, zuletzt Rechtschreibung.\nIndirekte Rede und Paraphrase geben Aussagen sinngemäß wieder; Zitate sind wörtlich, mit Anführungszeichen und Quellenangabe.\nDie Rechtschreibprüfung erwischt nicht alles – eigene Fehlerschwerpunkte kennen.",
-     "beispiel": "Zitat einleiten, belegen, deuten: „Wie die Zeile … zeigt, …“."
+     "beispiel": "Zitat einleiten, belegen, deuten: „Wie die Zeile … zeigt, …“.",
+     "tabellen": [
+      {
+       "titel": "Kommasetzung & Rechtschreib-Checks (Deutsch 8)",
+       "spalten": [
+        "Regelbereich",
+        "Wann steht ein Komma / wie testen?",
+        "Beispiel"
+       ],
+       "zeilen": [
+        [
+         "Nebensatz & Konjunktion",
+         "Vor/nach Nebensätzen mit weil, obwohl, dass, wenn, während, ob…",
+         "Ich lerne heute, weil morgen ein Test ist."
+        ],
+        [
+         "Relativsatz",
+         "Eingeleitet durch der/die/das, welcher/welche/welches (Bezugswort!)",
+         "Das Buch, das ich lese, ist spannend."
+        ],
+        [
+         "Infinitivgruppe",
+         "Pflicht bei um/ohne/statt/als/außer + zu ODER Verweiswort (es, daran)",
+         "Er übt, um besser zu werden. / Ich hoffe darauf, dich zu sehen."
+        ],
+        [
+         "das vs. dass",
+         "Ersatzprobe: dieses/jenes/welches passt → „das“; sonst → „dass“",
+         "Das Haus, das (welches) alt ist. / Ich weiß, dass es klappt."
+        ],
+        [
+         "Nominalisierung",
+         "Signalwörter (Artikel, Präposition + Artikel: beim, zum, am) → Groß!",
+         "beim Lesen, etwas Gutes, nichts Neues"
+        ]
+       ]
+      }
+     ]
     },
     {
      "id": "de-szenisch",
@@ -2160,6 +2750,46 @@
      "antwort": "Behauptung formulieren, genaues wörtliches Zitat in Anführungszeichen (oder sinngemäßen Beleg mit „vgl.“) anfügen und Zeilen- oder Seitenzahl in Klammern angeben.",
      "erklaerung": "Ohne Beleg bleibt jede Deutung nur eine unbewiesene Behauptung.",
      "topic": "de-epochen"
+    },
+    {
+     "id": "w8_de10",
+     "typ": "definition",
+     "thema": "Sprachliche Mittel & Wirkung",
+     "unterthema": "Stilmittel",
+     "frage": "Worin liegt der Unterschied zwischen einem Vergleich und einer Metapher?",
+     "antwort": "Der Vergleich verbindet zwei Bereiche mit einem Vergleichswort wie „wie“ („mutig wie ein Löwe“); die Metapher überträgt das Bild direkt ohne „wie“ („ein Meer aus Licht“).",
+     "erklaerung": "Beide erzeugen anschauliche Bilder im Text.",
+     "topic": "de-sprache"
+    },
+    {
+     "id": "w8_de11",
+     "typ": "anwendung",
+     "thema": "Überarbeiten & Grammatik",
+     "unterthema": "Rechtschreibung",
+     "frage": "Wie entscheidet man sicher zwischen „das“ und „dass“?",
+     "antwort": "Lässt sich das Wort durch „dieses“, „jenes“ oder „welches“ ersetzen, schreibt man „das“; sonst die Konjunktion „dass“.",
+     "erklaerung": "Beispiel: Das Buch, das (welches) ich lese, zeigt, dass Übung hilft.",
+     "topic": "de-ueberarbeiten"
+    },
+    {
+     "id": "w8_de12",
+     "typ": "fehler",
+     "thema": "Überarbeiten & Grammatik",
+     "unterthema": "Kommasetzung",
+     "frage": "Wann MUSS bei einer Infinitivgruppe (mit „zu“) zwingend ein Komma stehen?",
+     "antwort": "Wenn sie mit „um“, „ohne“, „statt“, „anstatt“, „außer“ oder „als“ eingeleitet wird, oder wenn ein Verweiswort (es, daran, darauf) im Hauptsatz steht.",
+     "erklaerung": "Beispiel: Ich lerne jeden Tag, um sicher zu bestehen.",
+     "topic": "de-ueberarbeiten"
+    },
+    {
+     "id": "w8_de13",
+     "typ": "merksatz",
+     "thema": "Schreiben & Argumentieren",
+     "unterthema": "Inhaltsangabe",
+     "frage": "In welchem Tempus und welchem Modus schreibt man eine Inhaltsangabe, und was gehört nicht hinein?",
+     "antwort": "Im Präsens (Vorzeitiges im Perfekt/Präteritum) und mit indirekter Rede (Konjunktiv I); keine wörtliche Rede, keine Spannungserhaltung, keine eigene Meinung.",
+     "erklaerung": "Sie fasst nur die wichtigsten Handlungsschritte sachlich zusammen.",
+     "topic": "de-schreiben"
     }
    ]
   },
@@ -2219,7 +2849,34 @@
      "niveau": 2,
      "lernziel": "Ich erkläre die Kerngedanken der Aufklärung und Gewaltenteilung.",
      "text": "Im 18. Jahrhundert setzten Denker auf Vernunft statt Tradition: natürliche Rechte, Freiheit, Gleichheit, Toleranz, Fortschritt durch Wissen.\nMontesquieu forderte die Teilung der Staatsgewalt in Gesetzgebung, Regierung und Rechtsprechung. Rousseau prägte die Volkssouveränität: Alle Macht geht vom Volk aus.\nDiese Ideen stehen hinter 1776 und 1789.",
-     "beispiel": "„Habe Mut, dich deines eigenen Verstandes zu bedienen“ (Kant) – kurz und typisch für die Epoche."
+     "beispiel": "„Habe Mut, dich deines eigenen Verstandes zu bedienen“ (Kant) – kurz und typisch für die Epoche.",
+     "tabellen": [
+      {
+       "titel": "Denker der Aufklärung & Staatsformen",
+       "spalten": [
+        "Denker / Begriff",
+        "Kernidee",
+        "Folge für moderne Demokratien"
+       ],
+       "zeilen": [
+        [
+         "Montesquieu",
+         "Gewaltenteilung: Legislative (Gesetze), Exekutive (Ausführung), Judikative (Gerichte)",
+         "Verhindert Machtmissbrauch wie im Absolutismus"
+        ],
+        [
+         "Rousseau",
+         "Volkssouveränität: Alle Staatsgewalt geht vom Volk aus",
+         "Demokratie & Wahlen"
+        ],
+        [
+         "Immanuel Kant",
+         "„Sapere aude!“ — Ausgang des Menschen aus selbstverschuldeter Unmündigkeit",
+         "Mündiger Bürger, Meinungs- und Pressefreiheit"
+        ]
+       ]
+      }
+     ]
     },
     {
      "id": "ge-amerika",
@@ -2279,7 +2936,59 @@
      "niveau": 2,
      "lernziel": "Ich beurteile das Kaiserreich als widersprüchlich.",
      "text": "1871 Reichsgründung in Versailles, Bismarck wurde Reichskanzler, der Reichstag war das Parlament.\nEinerseits: Stabilität, Sozialgesetzgebung, wirtschaftliche Modernisierung. Andererseits: Obrigkeitsstaat, Militarismus, Nationalismus, wenig parlamentarische Macht.\nHistoriengemälde zur Reichsgründung sind bewusste Inszenierungen – ihre Aussagekraft ist begrenzt.",
-     "beispiel": "„Ambivalent“ heißt hier: zwei gegensätzliche Seiten gleichzeitig benennen und belegen."
+     "beispiel": "„Ambivalent“ heißt hier: zwei gegensätzliche Seiten gleichzeitig benennen und belegen.",
+     "tabellen": [
+      {
+       "titel": "Pflichtdaten Geschichte 8 (1776–1890) auf einen Blick",
+       "spalten": [
+        "Jahr / Epoche",
+        "Ereignis",
+        "Historische Bedeutung"
+       ],
+       "zeilen": [
+        [
+         "1776",
+         "Unabhängigkeitserklärung der USA",
+         "Menschenrechte & Aufklärung erstmals in Verfassungspraxis (4. Juli)"
+        ],
+        [
+         "1789",
+         "Beginn Französische Revolution (14. Juli Bastille)",
+         "Ende des Absolutismus, Erklärung der Menschen- und Bürgerrechte"
+        ],
+        [
+         "1806",
+         "Bayern wird Königreich (Rheinbund, Montgelas)",
+         "Säkularisation, Verfassung 1808/1818, modernes Verwaltungssystem"
+        ],
+        [
+         "1814/15",
+         "Wiener Kongress",
+         "Restauration, Deutscher Bund (Fürstenbund unter Österreichs Führung)"
+        ],
+        [
+         "1832",
+         "Hambacher Fest",
+         "Forderung nach nationaler Einheit, Freiheit und Volkssouveränität"
+        ],
+        [
+         "1848/49",
+         "Märzrevolution & Paulskirchenparlament",
+         "Erstes gesamtdeutsches Parlament, Grundrechte (scheitert an Fürsten)"
+        ],
+        [
+         "1871",
+         "Gründung des Deutschen Kaiserreichs (18. Jan.)",
+         "„Kleindeutsche Lösung“ unter Preußen; Reichskanzler Bismarck, Dreiklassenwahlrecht Preußen vs. allg. Männerwahlrecht Reichstag"
+        ],
+        [
+         "1883–1889",
+         "Bismarcks Sozialgesetze",
+         "Kranken-, Unfall- und Rentenversicherung (Reaktion auf Soziale Frage)"
+        ]
+       ]
+      }
+     ]
     },
     {
      "id": "ge-methoden",
@@ -2706,6 +3415,36 @@
      "erklaerung": "Bilingualer Sachfachunterricht ist optional.",
      "topic": "ge-bilingual",
      "unterthema": "Vertiefung"
+    },
+    {
+     "id": "w8_gs10",
+     "typ": "definition",
+     "thema": "Aufklärung",
+     "unterthema": "Aufklärung",
+     "frage": "Welche drei Staatsgewalten trennt Montesquieu in seiner Gewaltenteilung?",
+     "antwort": "Legislative (gesetzgebende Gewalt), Exekutive (ausführende Gewalt) und Judikative (rechtsprechende Gewalt).",
+     "erklaerung": "So kontrollieren sich die Gewalten gegenseitig (Gegenentwurf zum Absolutismus).",
+     "topic": "ge-aufklaerung"
+    },
+    {
+     "id": "w8_gs11",
+     "typ": "merksatz",
+     "thema": "Napoleon & Bayern 1806",
+     "unterthema": "Bayern 1806",
+     "frage": "Welche politischen Veränderungen brachte das Jahr 1806 für Bayern unter Minister Montgelas?",
+     "antwort": "Bayern wurde Königreich im Rheinbund, vergrößerte sein Gebiet und erhielt durch Säkularisation und Reformen ein einheitliches, modernes Staatswesen (1808 erste Verfassung).",
+     "erklaerung": "Viele heutige bayerische Strukturen stammen aus dieser Reformzeit.",
+     "topic": "ge-napoleon"
+    },
+    {
+     "id": "w8_gs12",
+     "typ": "warum",
+     "thema": "Deutsches Kaiserreich 1871",
+     "unterthema": "Kaiserreich & Soziale Frage",
+     "frage": "Warum schuf Reichskanzler Bismarck in den 1880er-Jahren die Sozialversicherungen (Kranken-, Unfall-, Rentenversicherung)?",
+     "antwort": "Einerseits um die akute Not der Arbeiter (Soziale Frage) zu mildern, andererseits um der Sozialdemokratie politischen Rückhalt zu entziehen (Zuckerbrot neben dem Sozialistengesetz).",
+     "erklaerung": "Sie bildeten die Grundlage des heutigen deutschen Sozialstaats.",
+     "topic": "ge-kaiserreich"
     }
    ]
   },
@@ -2757,7 +3496,34 @@
      "niveau": 2,
      "lernziel": "Ich beschreibe die Grobgliederung Amerikas und erkläre Naturrisiken.",
      "text": "Nordamerika: Rocky Mountains im Westen, Appalachen im Osten, Great Plains und Mississippi in der Mitte, Große Seen im Norden. Südamerika: Anden im Westen, Amazonasbecken, Brasilianisches Bergland.\nGebirge, Erdbeben und Vulkane entstehen durch Plattenbewegungen. Hurrikan, Tornado und Blizzard sind unterschiedliche Sturmformen.\nVerwundbarkeit heißt: Wie stark ein Ereignis trifft, hängt von Infrastruktur und Wohlstand ab.",
-     "beispiel": "Gleiche Stärke, andere Folgen: Ein Hurrikan richtet in einer armen Region viel mehr Schaden an als in einer mit stabilen Häusern und Frühwarnung."
+     "beispiel": "Gleiche Stärke, andere Folgen: Ein Hurrikan richtet in einer armen Region viel mehr Schaden an als in einer mit stabilen Häusern und Frühwarnung.",
+     "tabellen": [
+      {
+       "titel": "Doppelkontinent Amerika — Naturrisiken, Migration & Grenzen",
+       "spalten": [
+        "Thema",
+        "Ursache / Faktoren",
+        "Beispiel"
+       ],
+       "zeilen": [
+        [
+         "Tornados & Hurrikane",
+         "Tornados: kalte Polarluft trifft feuchtwarme Golfluft · Hurrikane: warmes Meerwasser > 26 °C",
+         "Tornado Alley (Mittlerer Westen) · Karibik / US-Golfküste"
+        ],
+        [
+         "Push- vs. Pull-Faktoren",
+         "Push: Armut, Gewalt, Perspektivlosigkeit · Pull: Jobs, Sicherheit, Bildung",
+         "Migration von Lateinamerika Richtung USA"
+        ],
+        [
+         "Äußere vs. innere Grenzen",
+         "Äußere: Staatsgrenze USA–Mexiko · Innere: soziale Segregation in Städten",
+         "Grenzanlagen vs. Gated Communities neben Favelas in Brasilien"
+        ]
+       ]
+      }
+     ]
     },
     {
      "id": "eo-staedte",
@@ -2787,7 +3553,34 @@
      "niveau": 3,
      "lernziel": "Ich erkläre Monsun, Standortfaktoren und Land-Stadt-Gegensätze.",
      "text": "Im Sommer erwärmt sich das Land stärker als das Meer: feuchte Meeresluft strömt nach innen und bringt heftige Regenfälle; im Winter ist es umgekehrt.\nStandortfaktoren erklären, warum Wirtschaftszentren dort liegen, wo sie liegen: Rohstoffe, Hafen/Verkehr, Arbeitskräfte, Absatzmarkt, Energie, Politik.\nDer HDI misst Lebenserwartung, Bildung und Einkommen – aber keine Umweltbelastung oder Ungleichheit.",
-     "beispiel": "Bengaluru in Indien: gut ausgebildete Arbeitskräfte + internationale Anbindung → IT-Standort."
+     "beispiel": "Bengaluru in Indien: gut ausgebildete Arbeitskräfte + internationale Anbindung → IT-Standort.",
+     "tabellen": [
+      {
+       "titel": "Sommermonsun vs. Wintermonsun & Wirtschaftsmächte China/Indien",
+       "spalten": [
+        "Jahreszeit / Land",
+        "Luftdruck & Windrichtung",
+        "Folgen für Klima / Wirtschaft"
+       ],
+       "zeilen": [
+        [
+         "Sommermonsun (Juni–Sept.)",
+         "Tief über erhitztem Asien, Hoch über Indischem Ozean → feuchter SW-Wind",
+         "Starke Steigungsregen am Himalaya, Überschwemmungen, Reisanbau!"
+        ],
+        [
+         "Wintermonsun (Nov.–März)",
+         "Hoch über kaltem Festland, Tief über Ozean → trockener NO-Wind",
+         "Trockenzeit in Südasien, kaum Niederschlag"
+        ],
+        [
+         "China vs. Indien",
+         "China: „Werkbank der Welt“, Küsten-Sonderwirtschaftszonen, alternde Bev. · Indien: IT-Dienstleistungen (Bengaluru), sehr junge Bev.",
+         "Starke Stadt-Land-Disparitäten und Umweltbelastung in beiden Ländern"
+        ]
+       ]
+      }
+     ]
     },
     {
      "id": "eo-russland",
@@ -2797,7 +3590,34 @@
      "niveau": 2,
      "lernziel": "Ich beschreibe Naturräume und ökologische Folgen von Eingriffen.",
      "text": "Russland ist ein Vielvölkerstaat mit gewaltiger Ost-West-Ausdehnung: Tundra mit Permafrost, Taiga als größter Nadelwaldgürtel, Steppen und Wüsten.\nBodenschätze und Tourismus nutzen den Raum, erzeugen aber auch Schäden.\nDer Aralsee schrumpfte, weil Zuflüsse für die Baumwollbewässerung abgeleitet wurden – Salz, Staub und Gesundheitsprobleme waren die Folge.",
-     "beispiel": "Ursache (Flussumleitung) → Prozess (weniger Wasser, mehr Salz) → Folgen (Fischerei, Gesundheit, Staubstürme)."
+     "beispiel": "Ursache (Flussumleitung) → Prozess (weniger Wasser, mehr Salz) → Folgen (Fischerei, Gesundheit, Staubstürme).",
+     "tabellen": [
+      {
+       "titel": "Vegetations- und Klimazonen Russlands (Nord → Süd)",
+       "spalten": [
+        "Zone",
+        "Klima & Boden",
+        "Nutzung & Herausforderung"
+       ],
+       "zeilen": [
+        [
+         "Tundra (Norden)",
+         "Polar/subpolar, Dauerfrostboden (Permafrost), moos-/flechtenreich",
+         "Kaum Ackerbau; Rentiernomadismus, Erdöl/Erdgas"
+        ],
+        [
+         "Taiga (Mitte)",
+         "Kaltgemäßigt, borealer Nadelwald (größtes Waldgebiet der Erde)",
+         "Forstwirtschaft, Rohstoffe; Auftauen des Permafrosts gefährdet Bauten"
+        ],
+        [
+         "Steppe (Süden)",
+         "Gemäßigt-kontinental, fruchtbare Schwarzerdeböden",
+         "Intensiver Getreideanbau („Kornkammer“)"
+        ]
+       ]
+      }
+     ]
     },
     {
      "id": "eo-global",
@@ -3214,6 +4034,26 @@
      "antwort": "Trotz starker Rohstoff- und Agrarexporte gibt es große regionale und soziale Gegensätze (Armut, informelle Siedlungen, geringeres Pro-Kopf-Einkommen).",
      "erklaerung": "Die USA hingegen sind geprägt von Hochtechnologie, Dienstleistungen und hohem Wohlstandsniveau – bei dennoch spürbarer sozialer Spannbreite.",
      "topic": "ge-grenzen"
+    },
+    {
+     "id": "w8_ge10",
+     "typ": "warum",
+     "thema": "China & Indien",
+     "unterthema": "Monsun",
+     "frage": "Wie entsteht der regenreiche Sommermonsun in Südasien (Indien)?",
+     "antwort": "Im Sommer erhitzt sich das asiatische Festland stark (Tiefdruck), während über dem Indischen Ozean höherer Druck herrscht — feuchte Meeresluft strömt zum Festland und regnet am Himalaya stark ab.",
+     "erklaerung": "Im Winter dreht sich das System um (trockener Nordost-Wintermonsun).",
+     "topic": "eo-asien"
+    },
+    {
+     "id": "w8_ge11",
+     "typ": "definition",
+     "thema": "Amerika: Naturraum & Risiken",
+     "unterthema": "Migration",
+     "frage": "Nenne je zwei Push- und Pull-Faktoren bei Migration (z. B. Mittelamerika → USA).",
+     "antwort": "Push-Faktoren (wegdrückend): Armut, Arbeitslosigkeit, Gewalt/Unsicherheit. Pull-Faktoren (anziehend): höhere Löhne, Sicherheit, bessere Bildungschancen.",
+     "erklaerung": "Migration entsteht meist aus dem Zusammenspiel beider Faktoren.",
+     "topic": "eo-amerika"
     }
    ]
   },
@@ -3273,7 +4113,44 @@
      "niveau": 2,
      "lernziel": "Ich erkläre Bau, Vermehrung und das Schlüssel-Schloss-Prinzip.",
      "text": "Viren bestehen aus Erbsubstanz in einer Proteinhülle, haben keinen eigenen Stoffwechsel und sind keine Zellen.\nSie vermehren sich nur in Wirtszellen, deren Apparat sie umprogrammieren. Oberflächenstrukturen des Virus passen zu passenden Rezeptoren der Zelle – Schlüssel-Schloss-Prinzip.\nDeshalb wirken Antibiotika gegen Viren nicht.",
-     "beispiel": "Erkältungsviren befallen Zellen der Atemwege, nicht etwa Hautzellen – der „Schlüssel“ passt nur dort."
+     "beispiel": "Erkältungsviren befallen Zellen der Atemwege, nicht etwa Hautzellen – der „Schlüssel“ passt nur dort.",
+     "tabellen": [
+      {
+       "titel": "Bakterien vs. Pilze vs. Viren — der komplette Vergleich",
+       "spalten": [
+        "Merkmal",
+        "Bakterien",
+        "Pilze (z. B. Hefe/Schimmel)",
+        "Viren"
+       ],
+       "zeilen": [
+        [
+         "Lebewesen / Zelle?",
+         "Ja, Einzeller OHNE Zellkern (Prokaryoten)",
+         "Ja, Ein-/Mehrzeller MIT Zellkern (Eukaryoten)",
+         "NEIN! Keine Zellen, kein eigener Stoffwechsel"
+        ],
+        [
+         "Vermehrung",
+         "Zellteilung (ca. alle 20 Min.)",
+         "Sprossung (Hefe) / Sporen / Myzel",
+         "Brauchen Wirtszelle (Schlüssel-Schloss-Prinzip!)"
+        ],
+        [
+         "Nutzen / Beispiele",
+         "Darmflora, Joghurt, Destruenten / Karies, Angina",
+         "Brot/Bier (Hefe), Penicillin / Fußpilz",
+         "Grippe, Masern, Corona, HIV (Bakteriophagen in Forschung)"
+        ],
+        [
+         "Antibiotika wirksam?",
+         "JA (greifen Zellwand/Stoffwechsel an)",
+         "Nein (Antimykotika nötig)",
+         "NEIN! Antibiotika helfen NICHT gegen Viren!"
+        ]
+       ]
+      }
+     ]
     },
     {
      "id": "bi-immun",
@@ -3283,7 +4160,44 @@
      "niveau": 3,
      "lernziel": "Ich stelle eine Immunreaktion als Kette dar.",
      "text": "Äußere Abwehr: Haut, Schleimhäute, Tränenflüssigkeit, Magensäure. Blut besteht aus Plasma, roten Blutkörperchen, weißen Blutkörperchen und Blutplättchen.\nKette der Immunreaktion: Erreger dringt ein → Makrophagen fressen ihn und präsentieren Antigene → Lymphozyten werden aktiviert → Antikörper binden passgenau → Gedächtniszellen bleiben.\nAntikörper passen genau zu einem Antigen: spezifische Abwehr.",
-     "beispiel": "Beim zweiten Kontakt mit demselben Erreger reagieren Gedächtniszellen viel schneller – deshalb wirst du seltener krank."
+     "beispiel": "Beim zweiten Kontakt mit demselben Erreger reagieren Gedächtniszellen viel schneller – deshalb wirst du seltener krank.",
+     "tabellen": [
+      {
+       "titel": "Blutbestandteile & Spezifische Immunabwehr",
+       "spalten": [
+        "Zelltyp / Bestandteil",
+        "Aufgabe im Körper",
+        "Besonderheit"
+       ],
+       "zeilen": [
+        [
+         "Erythrozyten (rote BZ)",
+         "Sauerstofftransport (Hämoglobin)",
+         "Kernlos, scheibenförmig, häufigste Blutzellen"
+        ],
+        [
+         "Leukozyten (weiße BZ)",
+         "Immunabwehr (Fresszellen, T- & B-Lymphozyten)",
+         "Können Blutgefäße verlassen und ins Gewebe wandern"
+        ],
+        [
+         "Thrombozyten (Blutplättchen)",
+         "Blutgerinnung & Wundverschluss",
+         "Zellbruchstücke, bilden mit Fibrin einen Pfropf"
+        ],
+        [
+         "B-Zellen & Antikörper",
+         "Plasmazellen bilden spezifische Y-Antikörper gegen Antigene",
+         "Schlüssel-Schloss-Prinzip → Verklumpung der Erreger"
+        ],
+        [
+         "T-Killer- & Gedächtniszellen",
+         "Killerzellen zerstören befallene Körperzellen; Gedächtniszellen merken Antigen",
+         "Zweitinfektion verläuft blitzschnell ohne Symptome"
+        ]
+       ]
+      }
+     ]
     },
     {
      "id": "bi-medizin",
@@ -3293,7 +4207,44 @@
      "niveau": 2,
      "lernziel": "Ich unterscheide aktive/passive Immunisierung und erkläre Resistenzen.",
      "text": "Aktive Immunisierung (Impfung): der Körper bildet selbst Antikörper und Gedächtniszellen – Schutz dauert lange, braucht aber Zeit. Passiv: fertige Antikörper werden gespritzt – wirkt sofort, aber kurz.\nAllergie = Abwehr gegen eigentlich harmlose Stoffe (Pollen, Nahrung).\nBei zu kurzer oder falscher Antibiotika-Einnahme überleben unempfindliche Bakterien und vermehren sich: Resistenz.",
-     "beispiel": "Antibiotika bei einer Virus-Grippe zu nehmen hilft nicht, fördert aber Resistenzen."
+     "beispiel": "Antibiotika bei einer Virus-Grippe zu nehmen hilft nicht, fördert aber Resistenzen.",
+     "tabellen": [
+      {
+       "titel": "Aktive vs. Passive Immunisierung (Impfen) im Vergleich",
+       "spalten": [
+        "Merkmal",
+        "Aktive Immunisierung (Schutzimpfung)",
+        "Passive Immunisierung (Heilimpfung)"
+       ],
+       "zeilen": [
+        [
+         "Was wird gespritzt?",
+         "Abgeschwächte/abgetötete Erreger oder Antigen-Teile",
+         "Fertige Antikörper (z. B. aus Blutserum)"
+        ],
+        [
+         "Wer bildet Antikörper?",
+         "Der eigene Körper (B-Zellen + Gedächtniszellen)",
+         "Fremde Quelle (Körper bleibt passiv!)"
+        ],
+        [
+         "Wirkungseintritt",
+         "Langsam (Tage bis Wochen)",
+         "SOFORT!"
+        ],
+        [
+         "Schutzdauer",
+         "Langjährig / oft lebenslang (mit Auffrischung)",
+         "Nur wenige Wochen (Antikörper werden abgebaut)"
+        ],
+        [
+         "Wann eingesetzt?",
+         "Vorbeugend vor einer Ansteckung (z. B. Masern, Tetanus-Basis)",
+         "Notfall nach bereits erfolgter Infektion / Biss (z. B. Tollwut)"
+        ]
+       ]
+      }
+     ]
     },
     {
      "id": "bi-arbeiten",
@@ -3660,6 +4611,36 @@
      "erklaerung": "Der heutige Mensch ist eine Momentaufnahme, kein 'Ziel' der Evolution.",
      "topic": "bi-evolution",
      "unterthema": "Vertiefung"
+    },
+    {
+     "id": "w8_bi10",
+     "typ": "fehler",
+     "thema": "Viren",
+     "unterthema": "Bakterien vs. Viren",
+     "frage": "Warum wirken Antibiotika gegen bakterielle Infektionen, aber NICHT gegen Viren (wie Grippe oder Corona)?",
+     "antwort": "Antibiotika greifen Zellwand oder Stoffwechsel von Bakterien an — Viren sind jedoch keine Zellen und besitzen keinen eigenen Stoffwechsel.",
+     "erklaerung": "Antibiotika bei Virusinfektionen einzunehmen ist wirkungslos und fördert Resistenzen.",
+     "topic": "bi-viren"
+    },
+    {
+     "id": "w8_bi11",
+     "typ": "definition",
+     "thema": "Blut & Immunsystem",
+     "unterthema": "Blutbestandteile",
+     "frage": "Welche Aufgaben haben Erythrozyten, Leukozyten und Thrombozyten im Blut?",
+     "antwort": "Erythrozyten transportieren Sauerstoff, Leukozyten bekämpfen Krankheitserreger (Immunabwehr), Thrombozyten sorgen für die Blutgerinnung.",
+     "erklaerung": "Das Blutplasma transportiert zusätzlich Nährstoffe, Hormone, Wärme und Antikörper.",
+     "topic": "bi-immun"
+    },
+    {
+     "id": "w8_bi12",
+     "typ": "definition",
+     "thema": "Impfen, Allergien, Antibiotika",
+     "unterthema": "Impfen",
+     "frage": "Wie unterscheiden sich aktive und passive Immunisierung bei Wirkungseintritt und Schutzdauer?",
+     "antwort": "Aktive Impfung (Antigene): Schutz baut sich langsam auf, hält aber durch Gedächtniszellen Jahre/lebenslang. Passive Impfung (fertige Antikörper): wirkt sofort, hält aber nur wenige Wochen.",
+     "erklaerung": "Passiv nutzt man im Notfall nach bereits erfolgter Infektion.",
+     "topic": "bi-medizin"
     }
    ]
   },
@@ -3712,7 +4693,44 @@
      "niveau": 1,
      "lernziel": "Ich kenne Laborregeln und trenne Stoffebene von Teilchenebene.",
      "text": "Gefahrensymbole lesen, Schutzbrille, kleine Mengen, nie riechen oder kosten, Abfälle getrennt entsorgen.\nStoffebene = was man beobachtet (Farbe, Gas, Temperatur). Teilchenebene = Erklärung mit Atomen, Molekülen, Ionen.\nWortgleichung nennt Stoffe, Formelgleichung zusätzlich die Anzahl der Teilchen – ausgeglichen.",
-     "beispiel": "„Es entsteht ein Gas“ ist Beobachtung; „Atome gruppieren sich um“ ist Deutung."
+     "beispiel": "„Es entsteht ein Gas“ ist Beobachtung; „Atome gruppieren sich um“ ist Deutung.",
+     "tabellen": [
+      {
+       "titel": "Wichtige GHS-Gefahrstoffpiktogramme & Laborregeln",
+       "spalten": [
+        "Piktogramm",
+        "Bedeutung",
+        "Schutzmaßnahme im Labor"
+       ],
+       "zeilen": [
+        [
+         "Flamme (GHS02)",
+         "Entzündbar (brennt leicht)",
+         "Von offenen Flammen/Funken fernhalten"
+        ],
+        [
+         "Ätzwirkung (GHS05)",
+         "Ätzend (zerstört Haut/Augen/Metalle)",
+         "Schutzbrille, Schutzhandschuhe, Säure in Wasser gießen!"
+        ],
+        [
+         "Totenkopf (GHS06)",
+         "Akute Toxizität (giftig)",
+         "Unter dem Abzug arbeiten, nichts einatmen/verschlucken"
+        ],
+        [
+         "Ausrufezeichen (GHS07)",
+         "Reizend / gesundheitsschädlich",
+         "Haut- und Augenkontakt vermeiden"
+        ],
+        [
+         "Umwelt (GHS09)",
+         "Gewässergefährdend",
+         "Niemals in den Ausguss, in Sonderabfall sammeln!"
+        ]
+       ]
+      }
+     ]
     },
     {
      "id": "ch-stoffe",
@@ -3722,7 +4740,39 @@
      "niveau": 2,
      "lernziel": "Ich unterscheide Reinstoffe und Gemische und nenne Kenngrößen.",
      "text": "Reinstoffe haben konstante Eigenschaften, Gemische veränderbare. Homogen = gleichmäßig verteilt (Salzwasser), heterogen = sichtbar getrennt (Sand + Wasser).\nKenngrößen sind messbar und objektiv: Schmelz-/Siedetemperatur, Dichte, Löslichkeit, elektrische Leitfähigkeit. Sinne allein reichen nicht.\nReinstoffe teilt man in Elemente und Verbindungen ein.",
-     "beispiel": "Salzwasser ist ein homogenes Gemisch; beim Destillieren bleibt das Salz zurück."
+     "beispiel": "Salzwasser ist ein homogenes Gemisch; beim Destillieren bleibt das Salz zurück.",
+     "tabellen": [
+      {
+       "titel": "Die 4 wichtigsten Nachweisreaktionen (Chemie 8)",
+       "spalten": [
+        "Gesuchter Stoff",
+        "Nachweismittel / Methode",
+        "Positives Ergebnis"
+       ],
+       "zeilen": [
+        [
+         "Sauerstoff (O₂)",
+         "Glimmspanprobe",
+         "Glimmender Holzspan flammt hell auf"
+        ],
+        [
+         "Wasserstoff (H₂)",
+         "Knallgasprobe (brennender Span)",
+         "Helles Pfeifen / „Plopp“-Geräusch"
+        ],
+        [
+         "Kohlenstoffdioxid (CO₂)",
+         "Kalkwasserprobe (Ca(OH)₂-Lösung)",
+         "Klares Kalkwasser trübt sich milchig weiß"
+        ],
+        [
+         "Wasser (H₂O)",
+         "Wasserfreies Kupfersulfat (oder Watesmo-Papier)",
+         "Weißes Pulver färbt sich tiefblau"
+        ]
+       ]
+      }
+     ]
     },
     {
      "id": "ch-trennen",
@@ -3732,7 +4782,44 @@
      "niveau": 2,
      "lernziel": "Ich ordne Nachweisreaktionen und Trennverfahren zu.",
      "text": "Glimmspanprobe → Sauerstoff (Span flammt auf). Knallgasprobe → Wasserstoff (Knall). Kalkwasser → CO₂ (milchig trüb). Wasser → weißes Kupfersulfat wird blau.\nTrennverfahren nutzen Eigenschaften: Filtration (Teilchengröße), Destillation (Siedetemperatur), Magnetscheiden (Magnetismus), Extraktion (Löslichkeit).\nImmer Beobachtung UND Schlussfolgerung notieren.",
-     "beispiel": "Luft wird im Linde-Verfahren verflüssigt und wegen unterschiedlicher Siedetemperaturen fraktioniert destilliert."
+     "beispiel": "Luft wird im Linde-Verfahren verflüssigt und wegen unterschiedlicher Siedetemperaturen fraktioniert destilliert.",
+     "tabellen": [
+      {
+       "titel": "Alle wichtigen Trennverfahren nach Stoffeigenschaft",
+       "spalten": [
+        "Verfahren",
+        "Welches Gemisch?",
+        "Genutzte Stoffeigenschaft"
+       ],
+       "zeilen": [
+        [
+         "Filtration",
+         "Feststoff in Flüssigkeit (Suspension)",
+         "Unterschiedliche Teilchengröße (Porenweite Filter)"
+        ],
+        [
+         "Eindampfen / Kristallisieren",
+         "Gelöster Feststoff in Flüssigkeit",
+         "Unterschiedliche Siedetemperatur (Salz bleibt zurück)"
+        ],
+        [
+         "Destillation",
+         "Zwei mischbare Flüssigkeiten (z. B. Wasser/Alkohol)",
+         "Unterschiedliche Siedetemperaturen"
+        ],
+        [
+         "Chromatographie",
+         "Farbstoffgemische",
+         "Unterschiedliche Haftfähigkeit (Stationäre vs. mobile Phase)"
+        ],
+        [
+         "Magnetscheidung / Dekantieren",
+         "Eisen-Sand / unlösliche Dichteunterschiede",
+         "Magnetisierbarkeit / unterschiedliche Dichte"
+        ]
+       ]
+      }
+     ]
     },
     {
      "id": "ch-atome",
@@ -3782,7 +4869,44 @@
      "beispiel": "Natrium gibt ein Elektron ab (Na⁺), Chlor nimmt eins auf (Cl⁻) – beide erreichen Edelgaskonfiguration.",
      "grafik": "atom",
      "dauer": 12,
-     "niveau": 3
+     "niveau": 3,
+     "tabellen": [
+      {
+       "titel": "Atombau, Periodensystem (PSE) & Bindungsarten",
+       "spalten": [
+        "Begriff / Bindung",
+        "Aufbau / Regel",
+        "Eigenschaften & Beispiele"
+       ],
+       "zeilen": [
+        [
+         "Ordnungszahl Z",
+         "Anzahl der Protonen im Kern (= Elektronenzahl im Atom)",
+         "Legt das Element eindeutig fest"
+        ],
+        [
+         "Periode / Hauptgruppe",
+         "Periode = Elektronenschalen · Hauptgruppe = Valenzelektronen",
+         "Edelgase (VIII.): volle Schale, sehr reaktionsträge"
+        ],
+        [
+         "Ionenbindung (Salze)",
+         "Metall (gibt e⁻ ab → Kation+) + Nichtmetall (nimmt e⁻ auf → Anion−)",
+         "Hoher Schmelzpunkt, spröde, leiten in Schmelze/Lösung (NaCl)"
+        ],
+        [
+         "Elektronenpaarbindung",
+         "Nichtmetall + Nichtmetall teilen Elektronenpaare → Moleküle",
+         "Niedrige Schmelzpunkte, meist Nichtleiter (H₂O, CO₂, CH₄)"
+        ],
+        [
+         "Metallbindung",
+         "Metall-Atomrümpfe im Gitter + frei bewegliches Elektronengas",
+         "Leiten Strom & Wärme gut, verformbar, metallischer Glanz"
+        ]
+       ]
+      }
+     ]
     },
     {
      "id": "ch-stoffumsatz",
@@ -3792,7 +4916,39 @@
      "beispiel": "CH₄ + 2 O₂ → CO₂ + 2 H₂O; Kohlenstoff-Kreislauf schließt sich über Photosynthese.",
      "grafik": "reaktion",
      "dauer": 12,
-     "niveau": 3
+     "niveau": 3,
+     "tabellen": [
+      {
+       "titel": "Stoffumsatz (Mol) & Homologe Reihe der Alkane (CₙH₂ₙ₊₂)",
+       "spalten": [
+        "Alkan / Größe",
+        "Summenformel / Formel",
+        "Aggregatzustand (20 °C) / Einheit"
+       ],
+       "zeilen": [
+        [
+         "1–4: Methan, Ethan, Propan, Butan",
+         "CH₄ · C₂H₆ · C₃H₈ · C₄H₁₀",
+         "gasförmig (Erdgas, Campinggas)"
+        ],
+        [
+         "5–8: Pentan, Hexan, Heptan, Octan",
+         "C₅H₁₂ · C₆H₁₄ · C₇H₁₆ · C₈H₁₈",
+         "flüssig (Benzin-Bestandteile)"
+        ],
+        [
+         "Stoffmenge n",
+         "n = m / M",
+         "Einheit: mol (1 mol ≈ 6,022 · 10²³ Teilchen)"
+        ],
+        [
+         "Molare Masse M & Volumen V_m",
+         "M in g/mol (aus PSE) · V_m ≈ 24 L/mol (20 °C) bzw. 22,4 L/mol (0 °C)",
+         "V = n · V_m (für ideale Gase)"
+        ]
+       ]
+      }
+     ]
     },
     {
      "id": "ch-katalyse",
@@ -3802,7 +4958,34 @@
      "beispiel": "Im Auto-Katalysator setzen Edelmetalle wie Platin schädliche Abgase schon bei niedrigeren Temperaturen in ungiftigere Stoffe um.",
      "grafik": "reaktion",
      "dauer": 8,
-     "niveau": 2
+     "niveau": 2,
+     "tabellen": [
+      {
+       "titel": "Binäre Nomenklatur & Griechische Zahlwörter",
+       "spalten": [
+        "Zahl / Regel",
+        "Vorsilbe / Endung",
+        "Beispiele"
+       ],
+       "zeilen": [
+        [
+         "1 · 2 · 3 · 4 · 5 · 6",
+         "mono- · di- · tri- · tetra- · penta- · hexa-",
+         "CO₂ = Kohlenstoffdioxid · SO₃ = Schwefeltrioxid"
+        ],
+        [
+         "Metall + Nichtmetall",
+         "Metallname + Nichtmetallstamm + „-id“",
+         "NaCl = Natriumchlorid · MgO = Magnesiumoxid"
+        ],
+        [
+         "Verhältnis- vs. Molekülformel",
+         "Ionengitter: kleinstes Verhältnis · Molekül: exakte Atomzahl",
+         "NaCl (Gitter 1:1) vs. H₂O₂ (genau 2 H + 2 O pro Molekül)"
+        ]
+       ]
+      }
+     ]
     }
    ],
    "quellen": [
@@ -4269,6 +5452,56 @@
      "antwort": "Die Molekülformel gibt die genaue Atomzahl in einem einzelnen Molekül an; die Verhältnisformel gibt das kleinste Zahlenverhältnis der Ionen im Ionengitter an.",
      "erklaerung": "Bei Salzen wie NaCl gibt es keine einzelnen Moleküle, sondern riesige Ionengitter.",
      "topic": "ch-katalyse"
+    },
+    {
+     "id": "w8_ch10",
+     "typ": "merksatz",
+     "thema": "Stoffe & ihre Eigenschaften",
+     "unterthema": "Nachweisreaktionen",
+     "frage": "Nenne die Nachweisreaktionen für Sauerstoff (O₂), Wasserstoff (H₂) und Kohlenstoffdioxid (CO₂).",
+     "antwort": "O₂: Glimmspan flammt auf · H₂: Knallgasprobe (Pfeifen/Plopp) · CO₂: klares Kalkwasser trübt sich milchig weiß.",
+     "erklaerung": "Zusätzlich weist man Wasser mit weißem Kupfersulfat nach (färbt sich blau).",
+     "topic": "ch-stoffe"
+    },
+    {
+     "id": "w8_ch11",
+     "typ": "definition",
+     "thema": "Atombau & Periodensystem",
+     "unterthema": "Bindungen",
+     "frage": "Worin unterscheiden sich Ionengitter (Salze) und Metallgitter in ihrer elektrischen Leitfähigkeit?",
+     "antwort": "Metalle leiten schon als Feststoff durch frei bewegliche Elektronen; Salze leiten als Feststoff NICHT, sondern erst geschmolzen oder gelöst durch frei bewegliche Ionen.",
+     "erklaerung": "Im festen Ionenkristall sitzen die Ionen starr auf Gitterplätzen.",
+     "topic": "ch-atom"
+    },
+    {
+     "id": "w8_ch12",
+     "typ": "anwendung",
+     "thema": "Katalyse & chemische Fachsprache vertieft",
+     "unterthema": "Nomenklatur",
+     "frage": "Wie heißt P₂O₅ systematisch mit griechischen Zahlwörtern, und wie heißt die Verbindung MgCl₂?",
+     "antwort": "P₂O₅ = Diphosphorpentaoxid · MgCl₂ = Magnesiumchlorid.",
+     "erklaerung": "Bei Nichtmetall-Nichtmetall nutzt man griechische Zahlwörter (di-, penta-); bei Salzen die Endung -id.",
+     "topic": "ch-katalyse"
+    },
+    {
+     "id": "w8_ch13",
+     "typ": "rechnen",
+     "thema": "Stoffumsatz, Mol & Alkane",
+     "unterthema": "Alkane",
+     "frage": "Wie lautet die allgemeine Summenformel der Alkane, und wie heißt das Alkan mit 6 C-Atomen?",
+     "antwort": "CₙH₂ₙ₊₂; mit 6 C-Atomen heißt es Hexan (C₆H₁₄).",
+     "erklaerung": "Reihe 1–8: Methan, Ethan, Propan, Butan, Pentan, Hexan, Heptan, Octan.",
+     "topic": "ch-stoffumsatz"
+    },
+    {
+     "id": "w8_ch14",
+     "typ": "rechnen",
+     "thema": "Stoffumsatz, Mol & Alkane",
+     "unterthema": "Stoffumsatz",
+     "frage": "Wie berechnet man die Stoffmenge n aus Masse m und molarer Masse M?",
+     "antwort": "n = m / M (Einheit: mol).",
+     "erklaerung": "Beispiel: 36 g Wasser (M = 18 g/mol) entsprechen n = 36 / 18 = 2 mol.",
+     "topic": "ch-stoffumsatz"
     }
    ]
   },
@@ -5827,7 +7060,39 @@
      "beispiel": "Ein Sinnangebot, das totale Unterordnung verlangt, scheitert am Kriterium Autonomie.",
      "grafik": "glueck",
      "dauer": 10,
-     "niveau": 2
+     "niveau": 2,
+     "tabellen": [
+      {
+       "titel": "Ethik Klasse 8: Grundbegriffe, Werte & Digitale Verantwortung",
+       "spalten": [
+        "Begriff",
+        "Definition",
+        "Alltagsbeispiel"
+       ],
+       "zeilen": [
+        [
+         "Goldene Regel",
+         "Behandle andere so, wie du selbst behandelt werden möchtest",
+         "Kein Cybermobbing, respektvoller Umgang im Klassenchat"
+        ],
+        [
+         "Menschenwürde (Art. 1 GG)",
+         "Jeder Mensch hat unantastbaren Wert — unabhängig von Leistung/Herkunft",
+         "Schutz vor Diskriminierung und Ausgrenzung"
+        ],
+        [
+         "Gewissen vs. Norm",
+         "Gewissen = innere moralische Instanz · Norm = gesellschaftliche Verhaltensregel",
+         "Zivilcourage zeigen, auch wenn die Gruppe schweigt"
+        ],
+        [
+         "Konsum & Nachhaltigkeit",
+         "Folgen eigener Kaufentscheidungen für Umwelt und Arbeiter abwägen",
+         "Reparieren, Fair-Trade-Siegel prüfen, bewusster Medienkonsum"
+        ]
+       ]
+      }
+     ]
     },
     {
      "id": "eth-grenzen",
@@ -5933,6 +7198,16 @@
      "erklaerung": "Beispiel: günstiger Preis vs. Transportweg und Arbeitsbedingungen.",
      "topic": "eth-digital",
      "unterthema": "Vertiefung"
+    },
+    {
+     "id": "w8_et11",
+     "typ": "merksatz",
+     "thema": "Sinn & Lebensgestaltung",
+     "unterthema": "Ethik Grundlagen",
+     "frage": "Was besagt die Goldene Regel, und wie hängt sie mit der Menschenwürde zusammen?",
+     "antwort": "„Behandle andere so, wie du selbst behandelt werden möchtest“ — sie fordert gegenseitige Achtung und Perspektivwechsel im Sinne der unantastbaren Menschenwürde.",
+     "erklaerung": "Grundprinzip vieler Kulturen und Religionen.",
+     "topic": "eth-sinn"
     }
    ]
   },
@@ -6006,7 +7281,44 @@
      "beispiel": "Vier edle Wahrheiten: Leid -> Ursache -> Aufhebung -> Weg dorthin.",
      "grafik": "quelle",
      "dauer": 10,
-     "niveau": 2
+     "niveau": 2,
+     "tabellen": [
+      {
+       "titel": "Die 5 Weltreligionen im Vergleich",
+       "spalten": [
+        "Religion",
+        "Ursprung / Schrift / Gotteshaus",
+        "Zentrale Kernaussage"
+       ],
+       "zeilen": [
+        [
+         "Judentum",
+         "Abraham/Mose · Tora (Tanach) · Synagoge",
+         "Monotheismus (ein Gott), Bund & Gebote (Schabbat)"
+        ],
+        [
+         "Christentum",
+         "Jesus von Nazareth · Bibel (AT + NT) · Kirche",
+         "Nächstenliebe, Vergebung, Erlösung (Ostern/Weihnachten)"
+        ],
+        [
+         "Islam",
+         "Mohammed · Koran · Moschee",
+         "Ein Gott (Allah), 5 Säulen (Glaubensbekenntnis, Gebet, Almosen, Fasten, Pilgerfahrt)"
+        ],
+        [
+         "Hinduismus",
+         "Indien (kein Einzelgründer) · Veden/Upanishaden · Tempel",
+         "Karma & Wiedergeburt (Samsara), Ziel Befreiung (Moksha)"
+        ],
+        [
+         "Buddhismus",
+         "Siddhartha Gautama (Buddha) · Palikanon · Stupa/Tempel",
+         "4 Edle Wahrheiten & Achtfacher Pfad zur Überwindung des Leids (Nirwana)"
+        ]
+       ]
+      }
+     ]
     }
    ],
    "quellen": [
@@ -6072,6 +7384,16 @@
      "erklaerung": "Karma bezeichnet die Wirkung der Taten auf diesen Kreislauf.",
      "topic": "rk-asien",
      "unterthema": "Vertiefung"
+    },
+    {
+     "id": "w8_et10",
+     "typ": "definition",
+     "thema": "Hinduismus & Buddhismus",
+     "unterthema": "Weltreligionen",
+     "frage": "Nenne die heiligen Schriften von Judentum, Christentum und Islam.",
+     "antwort": "Judentum: Tora (Tanach) · Christentum: Bibel (Altes und Neues Testament) · Islam: Koran.",
+     "erklaerung": "Alle drei sind abrahamitische, monotheistische Religionen.",
+     "topic": "rk-asien"
     }
    ]
   },
@@ -6134,7 +7456,44 @@
      "beispiel": "Drei Zufluchten: Buddha, Dharma (Lehre), Sangha (Gemeinschaft).",
      "grafik": "quelle",
      "dauer": 9,
-     "niveau": 2
+     "niveau": 2,
+     "tabellen": [
+      {
+       "titel": "Die 5 Weltreligionen im Vergleich",
+       "spalten": [
+        "Religion",
+        "Ursprung / Schrift / Gotteshaus",
+        "Zentrale Kernaussage"
+       ],
+       "zeilen": [
+        [
+         "Judentum",
+         "Abraham/Mose · Tora (Tanach) · Synagoge",
+         "Monotheismus (ein Gott), Bund & Gebote (Schabbat)"
+        ],
+        [
+         "Christentum",
+         "Jesus von Nazareth · Bibel (AT + NT) · Kirche",
+         "Nächstenliebe, Vergebung, Erlösung (Ostern/Weihnachten)"
+        ],
+        [
+         "Islam",
+         "Mohammed · Koran · Moschee",
+         "Ein Gott (Allah), 5 Säulen (Glaubensbekenntnis, Gebet, Almosen, Fasten, Pilgerfahrt)"
+        ],
+        [
+         "Hinduismus",
+         "Indien (kein Einzelgründer) · Veden/Upanishaden · Tempel",
+         "Karma & Wiedergeburt (Samsara), Ziel Befreiung (Moksha)"
+        ],
+        [
+         "Buddhismus",
+         "Siddhartha Gautama (Buddha) · Palikanon · Stupa/Tempel",
+         "4 Edle Wahrheiten & Achtfacher Pfad zur Überwindung des Leids (Nirwana)"
+        ]
+       ]
+      }
+     ]
     }
    ],
    "quellen": [
@@ -6239,7 +7598,44 @@
      "beispiel": "Wenn Temperatur > 30, dann Luefter an, sonst aus – eine zweiseitige Auswahl.",
      "grafik": "computer",
      "dauer": 12,
-     "niveau": 2
+     "niveau": 2,
+     "tabellen": [
+      {
+       "titel": "Algorithmen: Kontrollstrukturen, Datentypen & Logik (IT 8)",
+       "spalten": [
+        "Konstrukt",
+        "Bedeutung",
+        "Beispiel / Code-Muster"
+       ],
+       "zeilen": [
+        [
+         "Sequenz",
+         "Anweisungen werden exakt nacheinander ausgeführt",
+         "Eingabe → Berechnung → Ausgabe (EVA)"
+        ],
+        [
+         "Verzweigung (if / else)",
+         "Entscheidung anhand einer Bedingung (wahr/falsch)",
+         "wenn punkt >= 50 dann „bestanden“ sonst „üben“"
+        ],
+        [
+         "Zählschleife (for)",
+         "Wiederholt eine bekannte Anzahl an Durchläufen",
+         "für i von 1 bis 10 wiederhole …"
+        ],
+        [
+         "Bedingte Schleife (while)",
+         "Läuft, solange Bedingung wahr ist (kopfgesteuert)",
+         "solange rest > 0 wiederhole …"
+        ],
+        [
+         "Logische Operatoren",
+         "AND (beides wahr) · OR (mind. eins wahr) · NOT (kehrt um)",
+         "alter >= 14 AND einwilligung == true"
+        ]
+       ]
+      }
+     ]
     },
     {
      "id": "it-text",
@@ -6259,7 +7655,44 @@
      "beispiel": "=SUMME(B2:B10) in B11; kopiert nach C11 wird daraus =SUMME(C2:C10).",
      "grafik": "gerade",
      "dauer": 10,
-     "niveau": 2
+     "niveau": 2,
+     "tabellen": [
+      {
+       "titel": "Tabellenkalkulation: Zellbezüge & Kernfunktionen",
+       "spalten": [
+        "Formel / Bezug",
+        "Wirkung beim Kopieren / Berechnung",
+        "Beispiel"
+       ],
+       "zeilen": [
+        [
+         "Relativer Bezug (A1)",
+         "Passt Zeile und Spalte beim Herunter-/Seitwärtsziehen an",
+         "=B2*C2 in Zeile 3 wird =B3*C3"
+        ],
+        [
+         "Absoluter Bezug ($A$1)",
+         "Bleibt beim Kopieren exakt fest (Spalte & Zeile fixiert)",
+         "=B2*$E$1 (z. B. fester MwSt-Satz 19 %)"
+        ],
+        [
+         "SUMME / MITTELWERT",
+         "Addiert Bereich / berechnet Durchschnitt",
+         "=SUMME(B2:B10) · =MITTELWERT(B2:B10)"
+        ],
+        [
+         "WENN-Funktion",
+         "=WENN(Bedingung; DannWert; SonstWert)",
+         "=WENN(C2>=50; \"Bestanden\"; \"Noch üben\")"
+        ],
+        [
+         "ZÄHLENWENN / ANZAHL",
+         "Zählt Zellen mit Bedingung / zählt Zahlen im Bereich",
+         "=ZÄHLENWENN(D2:D20; \"Lücke\")"
+        ]
+       ]
+      }
+     ]
     },
     {
      "id": "it-netze",
@@ -6269,7 +7702,39 @@
      "beispiel": "Ein Foto enthaelt oft Standortdaten – das ist mehr als nur ein Bild.",
      "grafik": "computer",
      "dauer": 10,
-     "niveau": 2
+     "niveau": 2,
+     "tabellen": [
+      {
+       "titel": "Datennetze & IT-Sicherheit (IT 8)",
+       "spalten": [
+        "Begriff",
+        "Aufgabe / Bedeutung",
+        "Schutz / Praxis"
+       ],
+       "zeilen": [
+        [
+         "IP-Adresse & DNS",
+         "IP = eindeutige Netzadresse · DNS übersetzt Domain (z. B. schule.de) in IP",
+         "Ohne DNS müsste man Zahlenkolonnen tippen"
+        ],
+        [
+         "Switch vs. Router",
+         "Switch verbindet Geräte im lokalen LAN · Router verbindet verschiedene Netze (LAN ↔ Internet)",
+         "Heimrouter enthält oft Switch + WLAN-Access-Point"
+        ],
+        [
+         "HTTPS & Verschlüsselung",
+         "Verschlüsselt Übertragung zwischen Browser und Server (TLS)",
+         "Schützt Passwörter in öffentlichen WLANs"
+        ],
+        [
+         "Phishing & 2FA",
+         "Gefälschte Mails/Seiten zum Datendiebstahl · 2FA = zweiter Faktor zusätzlich zum Passwort",
+         "Absender & URL prüfen, niemals Passwort weitergeben"
+        ]
+       ]
+      }
+     ]
     },
     {
      "id": "it-grafik",
@@ -6445,6 +7910,36 @@
      "antwort": "Eingabe → Verarbeitung → Ausgabe: Daten werden eingelesen, vom Programm verarbeitet und als Ergebnis ausgegeben.",
      "erklaerung": "Gilt vom Taschenrechner bis zum Webbrowser.",
      "topic": "it-algorithmen"
+    },
+    {
+     "id": "w8_it10",
+     "typ": "anwendung",
+     "thema": "Tabellenkalkulation",
+     "unterthema": "Tabellenkalkulation",
+     "frage": "Wann verwendet man in Excel/Calc einen absoluten Zellbezug wie $B$1 statt B1?",
+     "antwort": "Wenn sich eine Zelle (z. B. fester Steuersatz oder Wechselkurs) beim Kopieren der Formel in andere Zeilen oder Spalten NICHT mitverschieben darf.",
+     "erklaerung": "Das $-Zeichen fixiert Spalte und/oder Zeile.",
+     "topic": "it-tabellen"
+    },
+    {
+     "id": "w8_it11",
+     "typ": "anwendung",
+     "thema": "Tabellenkalkulation",
+     "unterthema": "WENN-Funktion",
+     "frage": "Was berechnet die Formel =WENN(B2>=50; \"OK\"; \"Üben\")?",
+     "antwort": "Sie prüft, ob der Wert in B2 mindestens 50 beträgt; falls ja, gibt sie „OK“ aus, sonst „Üben“.",
+     "erklaerung": "Aufbau: =WENN(Prüfung; Dann_Wert; Sonst_Wert).",
+     "topic": "it-tabellen"
+    },
+    {
+     "id": "w8_it12",
+     "typ": "definition",
+     "thema": "Datennetze, Sicherheit & Datenschutz",
+     "unterthema": "Datennetze",
+     "frage": "Welche Aufgabe hat DNS (Domain Name System) im Internet?",
+     "antwort": "DNS übersetzt für Menschen lesbare Domainnamen (z. B. wikipedia.org) in numerische IP-Adressen.",
+     "erklaerung": "So finden Router den richtigen Zielserver.",
+     "topic": "it-netze"
     }
    ]
   },
