@@ -11,7 +11,7 @@ Bavarian Realschule, Grade 8 (`LehrplanPLUS`). All topics with short explanation
 | Geographie | 9 | 37 |
 | Biologie | 7 | 33 |
 | Chemie | 10 | 46 |
-| Englisch | 10 | 24 |
+| Englisch | 17 | 43 |
 | Französisch | 3 | 6 |
 | Wirtschaft & Recht | 5 | 10 |
 | BwR / Rechnungswesen | 4 | 7 |
@@ -27,7 +27,7 @@ Bavarian Realschule, Grade 8 (`LehrplanPLUS`). All topics with short explanation
 | Sozialwesen | 4 | 6 |
 | Sport | 4 | 6 |
 
-**Total:** 138 topics, 419 questions across 22 subjects
+**Total:** 145 topics, 438 questions across 22 subjects
 
 ---
 
@@ -137,6 +137,13 @@ Bavarian Realschule, Grade 8 (`LehrplanPLUS`). All topics with short explanation
 - **Subject/Object Questions, Negative Questions & Participles** — Fragen nach dem Subjekt ohne do/did bilden, verneinte Fragen verstehen und Partizipien (-ing/-ed) unterscheiden. _(2 questions, 8 min, level 2)_
 - **American vs. British English & Wortbildung** — Typische Unterschiede zwischen AE und BE in Wortschatz und Rechtschreibung erkennen und Wortfamilien nutzen. _(2 questions, 8 min, level 1)_
 - **Kanada, Nordamerika-Geschichte & Jugendliteratur** — Zentrale historische und kulturelle Themen zu den USA und Kanada auf Englisch sicher beschreiben. _(1 questions, 8 min, level 2)_
+- **Simple Present & Present Progressive (alle Formen)** — Jede Form (+ / − / ? / Kurzantwort), Rechtschreibregeln, Signalwörter und State Verbs sicher anwenden. _(5 questions, 12 min, level 2)_
+- **Simple Past & Past Progressive (+ unregelmäßige Verben)** — Simple Past und Past Progressive in jeder Form bilden, unregelmäßige Verben beherrschen und when/while unterscheiden. _(4 questions, 12 min, level 2)_
+- **Present Perfect & Past Perfect (+ since / for)** — Present Perfect (Simple/Progressive) und Past Perfect bilden sowie since/for und Abgrenzung zum Simple Past meistern. _(3 questions, 11 min, level 2)_
+- **Future Tenses: will, going to & Present Tenses for Future** — Alle drei Zukunftsformen unterscheiden und in Aussage, Verneinung und Frage korrekt bilden. _(1 questions, 9 min, level 2)_
+- **Modal Verbs & Ersatzformen (alle Zeiten)** — can, must, may, should samt Verneinungen und Ersatzformen in Vergangenheit/Zukunft korrekt nutzen. _(2 questions, 9 min, level 2)_
+- **Passive Voice (alle Zeitformen) & Personal Passive** — Aktivsätze in jeder Zeitform ins Passiv umformen und das Personal Passive bilden. _(1 questions, 10 min, level 2)_
+- **Phrasal Verbs, Verb + Infinitive/-ing & Linking Words** — Wichtige Phrasal Verbs, Verb-Konstruktionen und Textverknüpfer (Linking Words) sicher im Kontext einsetzen. _(3 questions, 10 min, level 2)_
 
 ## Französisch
 

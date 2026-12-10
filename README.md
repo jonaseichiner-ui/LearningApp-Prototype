@@ -84,6 +84,7 @@ tools/
   stoff3.py                15 additional subjects (English to Sport): 58 topics, 93 cards
   stoff4.py                Supplementary core curriculum topics: 15 topics, 41 cards
   stoff5.py                WPFG I Grade 8 full-year chapters (BEREICHE_MAP) + expansion (17 topics, 43 cards)
+  stoff6_englisch.py       Complete English tenses, all forms (+/-/ ?), irregular verbs, modals, passive & reference tables (+7 topics, +19 cards)
   build.py                 Generates index.html, data/karten.json, stoff/*.md, docs/
 data/karten.json           Machine-readable curriculum database (22 subjects)
 stoff/*.md                 Human-readable Markdown study modules

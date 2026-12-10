@@ -343,3 +343,280 @@ In der amerikanischen Jugendliteratur untersucht man Raum, Zeit, Handlung (plot)
 - **Erklärung:** Toronto ist die größte Stadt, Ottawa die Hauptstadt.
 
 ---
+
+## Simple Present & Present Progressive (alle Formen)
+
+**Lernziel:** Jede Form (+ / − / ? / Kurzantwort), Rechtschreibregeln, Signalwörter und State Verbs sicher anwenden.
+
+**Dauer:** ca. 12 Min · **Niveau:** 2/3 · **Grafik:** `englisch_grammar`
+
+### Kurz erklärt
+
+Das Simple Present benutzt man für Gewohnheiten, regelmäßige Abläufe, allgemeine Fakten und feste Fahrpläne.
+
+Bildung (+): Grundform (Infinitiv) — bei he / she / it kommt ein -s dran! Ausnahmen: nach Zischlaut (-ch, -sh, -s, -x, -o) → -es (watches, goes); nach Konsonant + y → -ies (tries, studies; aber plays!).
+
+Verneinung (−): don't (I/you/we/they) oder doesn't (he/she/it) + Grundform OHNE -s! Frage (?): Do / Does + Subjekt + Grundform OHNE -s? Ausnahme: to be (am/is/are, am not/isn't/aren't, Am I…?/Is she…?) braucht kein do/does.
+
+Das Present Progressive benutzt man für Handlungen, die genau JETZT passieren, vorübergehend sind oder fest mit jemandem verabredet wurden.
+
+Bildung: am / is / are + verb-ing. Schreibregeln: stummes -e fällt weg (make → making), kurzer betonter Vokal + einfacher Konsonant wird verdoppelt (sit → sitting, run → running), -ie wird zu -y (lie → lying).
+
+Wichtig: State Verbs (Zustandsverben wie know, believe, understand, love, like, hate, want, need, own, mean) stehen normalerweise NICHT im Progressive!
+
+**Beispiel:** Simple Present: She always studies at 5 p.m. — Does she study? — She doesn't study.
+Present Progressive: Look! She is studying right now. (Nicht: *I am knowing the answer.*)
+
+### Abfrage-Fragen (5)
+
+**[w8_en20 · merksatz]** Wie bildet man Aussage (+), Verneinung (−) und Frage (?) im Simple Present bei he/she/it?
+
+- **Antwort:** Aussage: Verb + -s/-es/-ies (he plays, watches, tries); Verneinung: doesn't + Infinitiv ohne -s; Frage: Does + Subjekt + Infinitiv ohne -s?
+- **Erklärung:** Das -s wandert in Frage und Verneinung ins Hilfsverb does/doesn't – niemals doppelt!
+
+**[w8_en21 · fehler]** Korrigiere den Satz: „Does she likes music? No, she don't.“
+
+- **Antwort:** Does she like music? No, she doesn't.
+- **Erklärung:** Nach Does steht der reine Infinitiv (like), und bei she heißt die Kurzantwort doesn't.
+
+**[w8_en22 · rechnen]** Bilde die 3. Person Singular (he/she) und die -ing-Form zu: study, watch, sit, make, lie.
+
+- **Antwort:** Simple Present: studies, watches, sits, makes, lies. Present Progressive: studying, watching, sitting, making, lying.
+- **Erklärung:** Konsonant+y → -ies; Zischlaut → -es; kurzer betonter Vokal → Verdopplung (sitting); stummes -e weg (making); -ie → -y (lying).
+
+**[w8_en23 · fehler]** Warum ist „I am knowing the answer right now“ falsch, und wie heißt es richtig?
+
+- **Antwort:** „know“ ist ein State Verb (Zustandsverb) und steht normalerweise nicht im Progressive → richtig: „I know the answer right now.“
+- **Erklärung:** Weitere State Verbs: believe, understand, love, like, hate, want, need, own.
+
+**[w8_en24 · anwendung]** Wohin gehört das Häufigkeitsadverb „always“ in den Sätzen „She is late“ und „He helps me“?
+
+- **Antwort:** She is always late (NACH to be) · He always helps me (VOR dem Vollverb).
+- **Erklärung:** Bei Hilfsverben (am/is/are/can/have) steht das Adverb dahinter, beim Vollverb davor.
+
+---
+
+## Simple Past & Past Progressive (+ unregelmäßige Verben)
+
+**Lernziel:** Simple Past und Past Progressive in jeder Form bilden, unregelmäßige Verben beherrschen und when/while unterscheiden.
+
+**Dauer:** ca. 12 Min · **Niveau:** 2/3 · **Grafik:** `englisch_grammar`
+
+### Kurz erklärt
+
+Das Simple Past steht für abgeschlossene Handlungen in der Vergangenheit (oft mit fester Zeitangabe: yesterday, last week, two years ago, in 2020, when).
+
+Regelmäßige Verben: Infinitiv + -ed (work → worked). Schreibregeln: -e → + -d (live → lived), Konsonant + y → -ied (try → tried), kurzer betonter Vokal + Konsonant → Verdopplung (stop → stopped, travel → travelled BE / traveled AE).
+
+Unregelmäßige Verben haben eine eigene 2. Verbform in Aussagen (+) — in Verneinung (didn't + Grundform!) und Frage (Did + Subjekt + Grundform?) steht wieder der Infinitiv!
+
+Ausnahme to be: I/he/she/it was (wasn't), we/you/they were (weren't) — kein did!
+
+Das Past Progressive (was / were + verb-ing) beschreibt eine Handlung, die zu einem Zeitpunkt in der Vergangenheit gerade im Gange war.
+
+Zusammenspiel: while + Past Progressive (längere Hintergrundhandlung) vs. when + Simple Past (plötzliche Unterbrechung).
+
+**Beispiel:** While Tom was cooking (Hintergrund), his phone rang (Unterbrechung). — Did he answer? — No, he didn't hear it.
+
+### Abfrage-Fragen (4)
+
+**[w8_en25 · merksatz]** Wie bildet man Verneinung (−) und Frage (?) im Simple Past bei Vollverben und bei „to be“?
+
+- **Antwort:** Vollverben: didn't + Infinitiv / Did + Subjekt + Infinitiv? Bei „to be“: wasn't / weren't / Was / Were + Subjekt?
+- **Erklärung:** Nach did/didn't steht wieder die 1. Form (Infinitiv), niemals die 2. Form!
+
+**[w8_en26 · rechnen]** Nenne 2. Form (Simple Past) und 3. Form (Past Participle) von: go, see, buy, write, know, speak.
+
+- **Antwort:** go–went–gone · see–saw–seen · buy–bought–bought · write–wrote–written · know–knew–known · speak–spoke–spoken.
+- **Erklärung:** Diese Grundverben braucht man ständig für Simple Past, Perfect und Passive.
+
+**[w8_en27 · rechnen]** Nenne 2. und 3. Form von: take, give, think, bring, catch, teach, leave, lose.
+
+- **Antwort:** take–took–taken · give–gave–given · think–thought–thought · bring–brought–brought · catch–caught–caught · teach–taught–taught · leave–left–left · lose–lost–lost.
+- **Erklärung:** Achte auf den Unterschied brought (bring) vs. bought (buy)!
+
+**[w8_en28 · anwendung]** Setze korrekt ein (Simple Past oder Past Progressive): „While we ____ (walk) home, it suddenly ____ (start) to rain.“
+
+- **Antwort:** While we were walking home, it suddenly started to rain.
+- **Erklärung:** Längere Hintergrundhandlung = Past Progressive (were walking); plötzliche Unterbrechung = Simple Past (started).
+
+---
+
+## Present Perfect & Past Perfect (+ since / for)
+
+**Lernziel:** Present Perfect (Simple/Progressive) und Past Perfect bilden sowie since/for und Abgrenzung zum Simple Past meistern.
+
+**Dauer:** ca. 11 Min · **Niveau:** 2/3 · **Grafik:** `englisch_grammar`
+
+### Kurz erklärt
+
+Das Present Perfect verbindet Vergangenheit und Gegenwart: Das Ergebnis zählt JETZT, oder eine Handlung hat in der Vergangenheit begonnen und dauert noch an.
+
+Bildung: have / has + past participle (3. Verbform). Verneinung: haven't / hasn't + 3. Form. Frage: Have / Has + Subjekt + 3. Form?
+
+Signalwörter: already (schon), just (gerade), yet (in Frage: schon / in Verneinung: noch nicht), ever, never, so far, recently.
+
+Zeitangaben: since + Zeitpunkt (since 2022, since Monday, since I was ten) vs. for + Zeitraum/Dauer (for two years, for ten minutes).
+
+Present Perfect Progressive (have/has + been + verb-ing) betont die lange Dauer bis jetzt (It has been raining for hours).
+
+Das Past Perfect (had + 3. Form, verneint hadn't + 3. Form) ist die Vorvergangenheit: Was schon VOR einem anderen Ereignis der Vergangenheit passiert war (mit after, before, when, by the time).
+
+**Beispiel:** I have lived here since 2020 / for six years. — Past Perfect: After Mia had finished her homework, she went out.
+
+### Abfrage-Fragen (3)
+
+**[w8_en29 · definition]** Wie unterscheidet man „since“ und „for“ beim Present Perfect? Gib je zwei Beispiele.
+
+- **Antwort:** since + Zeitpunkt (Beginn, z. B. since 2021, since Monday); for + Zeitraum/Dauer (z. B. for three years, for ten minutes).
+- **Erklärung:** Merksatz: since = Startpunkt, for = Frist/Dauer.
+
+**[w8_en30 · fehler]** Warum ist „I have seen him yesterday“ falsch, und wie heißt der Satz richtig?
+
+- **Antwort:** „yesterday“ ist ein fester Zeitpunkt in der abgeschlossenen Vergangenheit → Simple Past nötig: „I saw him yesterday.“
+- **Erklärung:** Signalwörter yesterday, last week, ago, in 2020 verlangen immer Simple Past.
+
+**[w8_en31 · merksatz]** Wann benutzt man das Past Perfect (had + 3. Form), und welche Signalwörter passen dazu?
+
+- **Antwort:** Für die Vorvergangenheit: eine Handlung, die schon VOR einem anderen Ereignis in der Vergangenheit stattfand (Signalwörter: after, before, by the time).
+- **Erklärung:** Beispiel: When we arrived at the cinema, the film had already started.
+
+---
+
+## Future Tenses: will, going to & Present Tenses for Future
+
+**Lernziel:** Alle drei Zukunftsformen unterscheiden und in Aussage, Verneinung und Frage korrekt bilden.
+
+**Dauer:** ca. 9 Min · **Niveau:** 2/3 · **Grafik:** `englisch_grammar`
+
+### Kurz erklärt
+
+Im Englischen wählt man die Zukunftsform nach der Situation:
+
+1) will-future (will / won't + Infinitiv): für spontane Entscheidungen im Gesprächsmoment, Versprechen, Angebote sowie Vermutungen/Vorhersagen ohne sichtbaren Beweis (I think, I hope, maybe, probably).
+
+2) going-to-future (am/is/are + going to + Infinitiv): für feste Absichten/Pläne (I'm going to study medicine) und Vorhersagen mit klarem Anzeichen JETZT (Look at the clouds — it's going to rain!).
+
+3) Present Progressive (am/is/are + -ing): für fest vereinbarte Termine mit Zeit/Ort/Personen (We're meeting at 5 p.m. tomorrow).
+
+4) Simple Present: für feste Fahrpläne, Stundenpläne und Öffnungszeiten (The bus leaves at 7:45).
+
+**Beispiel:** Phone rings: „I'll get it!“ (spontan) · „Next summer we're going to visit Vancouver.“ (Plan) · „The flight leaves at 9 a.m.“ (Flugplan).
+
+### Abfrage-Fragen (1)
+
+**[w8_en32 · anwendung]** Welche Zukunftsform passt jeweils: 1) spontane Hilfe an der Tür, 2) geplanter Kanada-Urlaub, 3) dunkle Wolken am Himmel, 4) Zugabfahrt um 8:15 Uhr?
+
+- **Antwort:** 1) will-future (I'll open it) · 2) going-to-future (we're going to visit) · 3) going-to-future (it's going to rain) · 4) Simple Present (the train leaves at 8:15).
+- **Erklärung:** Spontan/Vermutung → will; Plan/Anzeichen → going to; Termin → Present Progressive; Fahrplan → Simple Present.
+
+---
+
+## Modal Verbs & Ersatzformen (alle Zeiten)
+
+**Lernziel:** can, must, may, should samt Verneinungen und Ersatzformen in Vergangenheit/Zukunft korrekt nutzen.
+
+**Dauer:** ca. 9 Min · **Niveau:** 2/3 · **Grafik:** `englisch_grammar`
+
+### Kurz erklärt
+
+Modale Hilfsverben (can, could, may, might, must, should, will, would) haben drei Sonderregeln: kein -s bei he/she/it, kein to danach (außer ought to), und kein do/does/did!
+
+Da sie keinen Infinitiv und kein Past Participle haben, nutzt man in Vergangenheit, Zukunft und nach anderen Verben Ersatzformen:
+
+• can → be able to (I will be able to help / I was able to swim)
+
+• must → have to (I had to learn / I will have to wait)
+
+• may (dürfen) → be allowed to (We were allowed to stay / won't be allowed to)
+
+Riesige Falle bei der Verneinung: „mustn't“ bedeutet VERBOTEN (du darfst nicht!). „needn't“ oder „don't/doesn't have to“ bedeutet NICHT NÖTIG (du musst nicht).
+
+**Beispiel:** You mustn't use your phone in class (Verbot!) vs. You don't have to bring a dictionary (nicht nötig).
+
+### Abfrage-Fragen (2)
+
+**[w8_en33 · fehler]** Erkläre den Bedeutungsunterschied zwischen „You mustn't go“ und „You don't have to go (needn't go)“.
+
+- **Antwort:** „mustn't“ bedeutet Verbot (du darfst nicht gehen!); „don't have to / needn't“ bedeutet nicht nötig (du musst nicht gehen, darfst aber).
+- **Erklärung:** Die häufigste Übersetzungsfalle aus dem Deutschen („du musst nicht“ ≠ mustn't)!
+
+**[w8_en34 · rechnen]** Setze in die Vergangenheit (Simple Past) und Zukunft (will-future): „She must wait“ und „He can swim“.
+
+- **Antwort:** Past: She had to wait · He was able to swim (oder could). Future: She will have to wait · He will be able to swim.
+- **Erklärung:** Ersatzformen: must → have to, can → be able to, may → be allowed to.
+
+---
+
+## Passive Voice (alle Zeitformen) & Personal Passive
+
+**Lernziel:** Aktivsätze in jeder Zeitform ins Passiv umformen und das Personal Passive bilden.
+
+**Dauer:** ca. 10 Min · **Niveau:** 2/3 · **Grafik:** `englisch_grammar`
+
+### Kurz erklärt
+
+Beim Passiv steht die Handlung oder das Ergebnis im Vordergrund, nicht der Handelnde. Will man den Handelnden doch nennen, hängt man „by + Person/Sache“ an.
+
+Grundformel für ALLE Zeiten: Form von „to be“ (in der passenden Zeitform!) + past participle (3. Verbform).
+
+• Simple Present: is / are + V₃ (English is spoken here.)
+
+• Simple Past: was / were + V₃ (The bridge was built in 1937.)
+
+• Present Perfect: has / have been + V₃ (The letter has been sent.)
+
+• will-future: will be + V₃ (The results will be published tomorrow.)
+
+• Modalverb: can/must/should be + V₃ (This rule must be learned.)
+
+Verben mit zwei Objekten: Meist wird die Person Subjekt (I was offered a job). Personal Passive: He is said / believed / known to + Infinitiv (bzw. to have + V₃ für Vergangenheit).
+
+**Beispiel:** Active: Someone has repaired my bike. → Passive: My bike has been repaired.
+Personal Passive: People say Canada is huge. → Canada is said to be huge.
+
+### Abfrage-Fragen (1)
+
+**[w8_en35 · rechnen]** Setze ins Passiv: 1) They speak French in Québec. 2) Someone built this tower in 1890. 3) They will open the museum next week.
+
+- **Antwort:** 1) French is spoken in Québec. 2) This tower was built in 1890. 3) The museum will be opened next week.
+- **Erklärung:** Passiv-Formel in jeder Zeit: to be (in der passenden Zeit) + 3. Verbform.
+
+---
+
+## Phrasal Verbs, Verb + Infinitive/-ing & Linking Words
+
+**Lernziel:** Wichtige Phrasal Verbs, Verb-Konstruktionen und Textverknüpfer (Linking Words) sicher im Kontext einsetzen.
+
+**Dauer:** ca. 10 Min · **Niveau:** 2/3 · **Grafik:** `sprache`
+
+### Kurz erklärt
+
+Für gute Texte und Hör-/Leseverstehen in Klasse 8 braucht man mehr als Einzelvokabeln:
+
+1) Phrasal Verbs (Verb + Präposition/Adverb mit neuer Bedeutung): give up (aufgeben), look after (aufpassen auf), look forward to + -ing (sich freuen auf), find out (herausfinden), turn down (ablehnen/leiser stellen), run out of (etwas geht aus), put off (verschieben), get on with (auskommen mit).
+
+2) Verb + to-infinitive vs. Verb + -ing: Nach want, decide, hope, promise, plan, refuse, manage folgt to + Infinitiv (decided to go). Nach enjoy, avoid, mind, suggest, finish, keep, can't stand folgt -ing (enjoyed reading). Achtung bei remember/stop: stop smoking (aufhören zu rauchen) vs. stop to smoke (anhalten, um zu rauchen)!
+
+3) Linking Words für Aufsätze & Stellungnahmen: Addition (moreover, in addition, furthermore), Gegensatz (however, although, even though, despite + Nomen/-ing, on the one hand … on the other hand), Grund/Folge (because, because of + Nomen, therefore, as a result).
+
+**Beispiel:** Although it was raining, we went hiking. = Despite the rain, we went hiking. — I'm looking forward to seeing you!
+
+### Abfrage-Fragen (3)
+
+**[w8_en36 · definition]** Nenne die deutsche Bedeutung dieser 5 Phrasal Verbs: give up, look after, find out, put off, run out of.
+
+- **Antwort:** give up = aufgeben · look after = aufpassen auf / sich kümmern um · find out = herausfinden · put off = verschieben · run out of = etwas geht aus.
+- **Erklärung:** Phrasal Verbs kommen in Texten und Mediation-Aufgaben sehr häufig vor.
+
+**[w8_en37 · fehler]** Worin unterscheidet sich „I stopped smoking“ von „I stopped to smoke“?
+
+- **Antwort:** „stopped smoking“ = ich habe mit dem Rauchen aufgehört; „stopped to smoke“ = ich blieb stehen, um zu rauchen.
+- **Erklärung:** Nach stop + -ing beendet man eine Tätigkeit; stop + to-infinitive nennt den Zweck des Anhaltens.
+
+**[w8_en38 · anwendung]** Ergänze korrekt („although“ oder „despite“): 1) ____ the heavy rain, they played soccer. 2) ____ it rained heavily, they played soccer.
+
+- **Antwort:** 1) Despite the heavy rain (Nomen!) · 2) Although it rained heavily (ganzer Nebensatz!).
+- **Erklärung:** although + Subjekt + Verb; despite / in spite of + Nomen oder -ing-Form.
+
+---

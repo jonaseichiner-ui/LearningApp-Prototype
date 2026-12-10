@@ -128,7 +128,7 @@ tests/smoke_test.js           Node VM DOM regression & smoke test suite
 ## 8. STATUS (2026-12-10, Version 4)
 
 - **Fully built, hardened, and tested** (`python3 tools/build.py` + `node tests/smoke_test.js` passing, CI workflow in `.github/workflows/ci.yml`).
-- **Curriculum:** All 22 Bavarian Realschule Grade 8 subjects · 138 topics · 419 questions, with full-year WPFG I chapters (`BEREICHE_MAP` in `tools/stoff5.py`), 3-level navigation (`Fach -> Themenbereich -> Unterthemen & Modi`), Arena.ai Research Dark-Mode default (+ Light toggle), and interactive offline Mini-Erklärvideos.
+- **Curriculum:** All 22 Bavarian Realschule Grade 8 subjects · 145 topics · 438 questions, with full-year WPFG I chapters, complete English tenses/forms/tables (`stoff6_englisch.py`), mobile drawer & bottom bar, Arena.ai Research Dark-Mode default (+ Light toggle), and interactive offline Mini-Erklärvideos.
 - **Open:** Teacher-specific phrasing and formulas from the student's notebook/OneNote (must be supplied by the learner); upcoming exam dates noted in earlier sessions (Physics 11.12., German 14.12., Chemistry 18.12.).
 - **Next step:** Use daily (2 × 25 min), refine cards from class notebooks after exams.
 
